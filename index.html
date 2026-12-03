@@ -118,21 +118,53 @@ section.soft{background:var(--soft)}
 .gchip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
 .bands{display:flex;gap:10px;flex-wrap:wrap;font:700 13px var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
 .bands span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
-.gpanel{display:grid;grid-template-columns:.72fr 1.28fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
-.gpanel .pic{position:relative;background:var(--cs);min-height:320px}
-.gpanel .pic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.gpanel .pic .tag{position:absolute;left:18px;top:18px;background:var(--c);color:#fff;font:800 14px var(--head);letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:999px}
-.gpanel .body{padding:34px 36px 36px;border-top:6px solid var(--c)}
-.gpanel .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
-.gpanel h3{font-size:clamp(34px,4vw,46px);font-weight:800;margin:6px 0 8px}
-.gpanel .skills{color:var(--muted);font-size:16.5px;margin-bottom:18px}
-.gpanel ol{margin:0;padding:0;list-style:none;columns:1}
-.gpanel li{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-weight:600;font-size:16.5px;line-height:1.4}
-.gpanel li i{font:800 14px var(--head);font-style:normal;color:var(--c);min-width:22px;padding-top:2px}
-.gpanel li:last-child{border-bottom:0}
-.gpanel li em{font:700 11.5px var(--head);font-style:normal;background:var(--soft);border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:1px 6px;margin-left:6px;align-self:center;white-space:nowrap}
-.apply{margin-top:18px;background:var(--cs);border-radius:14px;padding:14px 16px;font-weight:600}
-.apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
+.gpanel{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
+.ghd{background:var(--cs);border-top:8px solid var(--c);padding:26px 30px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end;justify-content:space-between}
+.ghd .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.ghd h3{font-size:clamp(34px,4vw,48px);font-weight:800;margin:4px 0 6px}
+.ghd .skills{color:var(--ink);font-size:16.5px;margin:0}
+.ghd .apply{margin:12px 0 0;background:#fff;border-radius:12px;padding:10px 14px;font-weight:600;font-size:15.5px;display:inline-block}
+.ghd .apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
+.ghd .tools{display:flex;gap:8px;flex-wrap:wrap}
+.ghd .tools button{border:2px solid var(--c);background:#fff;color:var(--navy);border-radius:12px;padding:9px 16px;min-height:44px;font:700 14.5px var(--head);cursor:pointer}
+.ghd .tools button:hover{background:var(--c);color:#fff}
+.lessons{padding:14px 22px 24px}
+details.ls{border:1.5px solid var(--line);border-radius:18px;margin:10px 0;background:#fff;transition:border-color .15s}
+details.ls[open]{border-color:var(--c);box-shadow:0 14px 30px -24px rgba(10,42,94,.55)}
+details.ls summary{display:flex;align-items:center;gap:14px;padding:12px 18px 12px 14px;min-height:64px;font:700 18px/1.3 var(--head);color:var(--navy)}
+details.ls summary::after{background:var(--cs);color:var(--c)}
+details.ls .no{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--cs);color:var(--c);font:800 17px var(--head)}
+details.ls .tt{flex:1;min-width:0}
+details.ls .bd{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
+.pill{font:700 11.5px/1 var(--head);letter-spacing:.04em;border-radius:999px;padding:5px 9px;background:var(--soft);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.ph{background:var(--yellow-soft);border-color:#F3DE9B;color:#7A5200}
+.pill.op{background:var(--sky);border-color:#C9DCF6;color:var(--blue-d)}
+.lb{padding:4px 22px 22px;display:grid;grid-template-columns:1fr;gap:18px}
+.lb.hasp{grid-template-columns:1.25fr .75fr;align-items:start}
+.lb h4{font:800 13px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin:16px 0 6px}
+.lb h4:first-child{margin-top:0}
+.lb p,details.ls .lb p{margin:0 0 8px;padding:0;font-size:16.5px;color:var(--ink)}
+.lb .topic{font-weight:600;color:var(--navy);font-size:17.5px}
+.lb ul,.lb ol{margin:0;padding-left:20px}
+.lb li{margin:3px 0;font-size:16px}
+.lb ol.lv{list-style:none;padding:0;display:grid;gap:8px}
+.lb ol.lv li{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:10px 12px;margin:0}
+.lb ol.lv b{flex:none;font:800 12px var(--head);letter-spacing:.06em;text-transform:uppercase;background:var(--c);color:#fff;border-radius:999px;padding:5px 10px;margin-top:1px}
+.lpic{margin:0;border-radius:20px;overflow:hidden;border:5px solid #fff;box-shadow:0 18px 36px -22px rgba(10,42,94,.6);background:var(--cs)}
+.lpic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.lpic figcaption{padding:10px 14px;font:700 13.5px var(--head);color:var(--navy);background:#fff}
+.lpic figcaption span{display:block;font:700 11.5px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}
+.cards2>div{background:var(--soft);border-radius:14px;padding:12px 14px;border-left:5px solid var(--c)}
+.cards2 h4{margin:0 0 3px}
+.cards2 p,details.ls .cards2 p{margin:0;padding:0;font-size:15.5px;color:var(--ink)}
+.cards2 .warn{background:#FFF1EE;border-left-color:#D6452E}
+.cards2 .warn h4{color:#B53420}
+.lb ul.tl,.tl{padding:0}
+.tl{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.tl li{background:var(--sky);color:var(--navy);border-radius:999px;padding:6px 12px;font:600 14px/1.3 var(--head);margin:0}
+.joinn{margin-top:10px;background:var(--yellow-soft);border-radius:14px;padding:12px 14px;font-size:15.5px}
+.joinn b{font:800 12px var(--head);letter-spacing:.1em;text-transform:uppercase;color:#7A5200;display:block;margin-bottom:2px}
 .note{font-size:14px;color:var(--muted);margin-top:14px}
 .g1,.g4,.g6,.g9{--c:var(--green);--cs:var(--green-soft)}
 .g2,.g7{--c:var(--orange);--cs:var(--orange-soft)}
@@ -236,7 +268,8 @@ footer strong{color:var(--navy)}
 footer .fine{flex-basis:100%;font-size:13px}
 
 @media (max-width:1020px){
-  .hero .wrap,.hack,.founder,.contact,.cert,.gpanel,.two{grid-template-columns:1fr}
+  .hero .wrap,.hack,.founder,.contact,.cert,.two{grid-template-columns:1fr}
+  .lb.hasp{grid-template-columns:1fr}
   .why,.pillars{grid-template-columns:1fr 1fr}
   .more{grid-template-columns:1fr 1fr}
   .strip .wrap{grid-template-columns:1fr 1fr;gap:18px}
@@ -245,7 +278,6 @@ footer .fine{flex-basis:100%;font-size:13px}
   .hack .photo img{aspect-ratio:16/10}
   .founder .photo{max-width:420px}
   .bar nav a.hide-m{display:none}
-  .gpanel .pic{min-height:260px;aspect-ratio:16/10}
 }
 @media (max-width:640px){
   body{font-size:16.5px}
@@ -255,7 +287,11 @@ footer .fine{flex-basis:100%;font-size:13px}
   .brand small{display:none}
   .contact{padding:34px 22px;border-radius:24px}
   .cert{padding:26px 20px}
-  .gpanel .body{padding:24px 20px 26px}
+  .ghd{padding:22px 20px}
+  .lessons{padding:8px 12px 18px}
+  .lb{padding:2px 14px 18px}
+  .cards2{grid-template-columns:1fr}
+  details.ls summary{font-size:16.5px;gap:10px;padding:10px 12px 10px 10px}
   .exp{grid-template-columns:1fr}
   .tbc{grid-template-columns:1fr}
   .subj{display:flex}.subj button{flex:1;padding-inline:10px}
@@ -330,12 +366,12 @@ footer .fine{flex-basis:100%;font-size:13px}
 
 <section id="curriculum" class="soft">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Curriculum &middot; Grades 1&ndash;10</span><h2>See what every grade builds</h2><p>Pick a track and a grade. Grades 1&ndash;5 explore and build. Grades 6&ndash;10 create and innovate.</p></div>
+    <div class="head"><span class="eyebrow">Curriculum &middot; Grades 1&ndash;10</span><h2>See what every grade builds</h2><p>Pick a track and a grade, then open any lesson to see what students learn, the hands-on build, challenge levels and teacher tips. Grades 1&ndash;5 explore and build. Grades 6&ndash;10 create and innovate.</p></div>
     <div class="subj" role="group" aria-label="Track"><button type="button" data-s="robo" aria-pressed="true">Robotics</button><button type="button" data-s="cs" aria-pressed="false">Computer Science</button></div>
     <div class="gchips" id="gchips" role="group" aria-label="Grade"></div>
     <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
     <div class="gpanel" id="gpanel" aria-live="polite"></div>
-    <p class="note">* Optional extension. Grades 1&ndash;2 headings are adapted from the integrated foundation plan. Early AI is teacher-led. Project photos are illustrative.</p>
+    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. The photo on each grade shows its featured project and is illustrative.</p>
   </div>
 </section>
 
@@ -478,55 +514,47 @@ footer .fine{flex-basis:100%;font-size:13px}
   </div>
 </footer>
 
+<script src="/curriculum.js"></script>
 <script>
-const D = {
-robo: [
- {n:"Little Explorer",s:"Observation + creative thinking",a:"Explore movement, forces and structures.",l:["Meet Robo-Pup: Sense, Think, Act","Can Robo-Pup Pull the Toy Cart?","See-Saw Helpers: Levers","The Magic Magnet Maze","Directions for Robo-Pup","A Bridge for Robo-Pup: Strong Shapes","Zoom, Robo-Pup! Balloon & Rubber-Band Power","Capstone: Robo-Pup's Delivery Day"]},
- {n:"Little Builder",s:"Cause and effect + problem solving",a:"Lift, sort and deliver with simple machines.",l:["Can the Marble Reach the Bell?","Robo-Recycler: Magnetic Sorting","Lift the Parcel!","Robo-Pup's Air Arm: Squeeze to Lift","Capstone: The Robo-Post Office Opens Today"]},
- {n:"Young Maker",s:"Logical thinking + troubleshooting",a:"Build alarms and a car that stops on contact.",l:["Pragyan Needs a Brain: Sense, Think, Act","Why Won't the Bulb Glow?","Guard the Treasure Box","Who Powers Robo-Pup? Sun, Hand or Battery","Stop When You Bump: Robot Decisions","The Car That Stops Itself"]},
- {n:"Circuit Builder",s:"Critical thinking + circuit design",a:"Automate a model home's lights and alarms.",l:["What Makes the Bulb Glow? Current, Voltage and Resistance","The Buzz-Wire Showdown","Why Did the LED Go Pop?","The Secret Map of a Circuit","Lights in the Model House","Why Does the Lamp Fade Slowly?*","The Lamp That Switches Itself On","Teach the Smart House to Think","Can the House Look After Itself?"]},
- {n:"First Coder",s:"Coding + computational thinking",a:"Program lights, counters and reaction games.",l:["Wake Up the Tiny Brain","Traffic Light for Robo-Pup's Road","Press to Answer: The Quiz Buzzer","Count the Visitors","Mix a Mood Light","Is It Dark Yet? The Light Meter","Beat the Buzzer: The Reaction Game"]},
- {n:"Robot Builder",s:"Problem solving + design thinking",a:"Build rovers that steer, sense and follow lines.",l:["Make Robo-Car Roll","Steer Without a Steering Wheel","Measure Twice, Cut Once: A Mount for Robo-Dog's Sensors","Can Robo-Dog Win the Race?","Dodge the Obstacle","Follow the Black Line","Robo-Dog Rescue Run"]},
- {n:"Roboteer",s:"Teamwork + data analysis",a:"Control, race and improve a rover.",l:["How Does Robo-Car Go Slow?","Take the Wheel: A Remote-Controlled Rover","Race Day: Build the Racer","What Did the Rover Record? A Python Lap Report","Push It Out: Sumo Ring","Goal! Soccer with a Servo Kicker","Match Day Challenge"]},
- {n:"Connected Maker",s:"Systems thinking + data literacy",a:"Monitor plants and classroom conditions.",l:["Meet the Wi-Fi Brain","Is the Classroom Too Hot?","Tank Full! Water-Level Alert","Posture Buddy: A Wearable Alert","Switch the Lamp From Your Phone","Save the Plant","The Helping Hand: A Robot Arm You Control From a Page*","The Home That Reports Back"]},
- {n:"Systems Engineer",s:"Critical thinking + ethical reasoning",a:"Build connected systems that detect faults.",l:["The Door Remembers: State Machines","Who Goes There? The RFID Door","What If Wi-Fi Drops? Timeouts and Recovery","Light the Street, Count the Walkers","Teach It by Example: A Simple AI","Is the AI Fair? Count Its Mistakes","Can the Camera Tell Red From Green?*","How Does a Drone Stay Up? A Safe Flight Study*","Secure Society Gate"]},
- {n:"Young Engineer",s:"Design thinking + entrepreneurship",a:"Prototype, test and defend a solution.",l:["Can You Trust the Reading?","Can We Predict Tomorrow? The Roof Weather Station","What Time Is It, Really? The Internet Clock","Keep the Room Cool: A Feedback Fan","Find a Problem Worth Solving","Cost It, Test It, Defend It","Mission Control: Plan a Safe Flight*","Pitch Day: Defend Your Own Robot"]}
-],
-cs: [
- {n:"Byte Explorer",s:"Digital literacy + sequencing",a:"Use digital tools, sequencing and graphs.",l:["Meet Byte: Computer Parts, Input & Output","Mouse Skills: Point, Click & Drag","One Step at a Time: Sequencing","Count It, Chart It: Byte's Picture Graphs","Ask Byte, Then Test It","Capstone: Robo-Pup's Digital ID Card"]},
- {n:"Byte Builder",s:"Pattern recognition + creativity",a:"Create pixel art, posters and ordered steps.",l:["Keyboard Friends: Type Robo-Pup's Name Tag","Robo-Recycler: Sort by a Rule, Sort by Examples","Say It Twice: Patterns, Loops & Blocks","Byte's Pixel Pictures: Pictures Made of Squares","Our Robot Poster: Canva & Safe Sharing","Byte Sends a Message: How Messages Travel","Capstone: Robo-Post Office Labels, Routes & Showcase"]},
- {n:"Young Coder",s:"Logical thinking + problem solving",a:"Create games, documents and project posters.",l:["Byte Goes to Work: Documents That Last","Byte Draws with Blocks","Byte Makes Things Happen","Bye Bye Bugs","Byte's Poster Power: Design Basics","Ask Byte Nicely: Prompting ChatGPT","Capstone: Byte's Project Showcase"]},
- {n:"Digital Maker",s:"Spatial reasoning + creativity",a:"Design 3D objects and explain ideas.",l:["A Short History of Byte","Slide Decks That Pop: PowerPoint, Blank and Designed","Shapes, Real and Digital","Tinkercad: Byte Goes 3D","Design, Print, Imagine","Byte the Science Buddy: ChatGPT for Curious Minds","Capstone: My 3D-Printed Idea"]},
- {n:"App Creator",s:"Problem solving + design thinking",a:"Build apps that classify, remember and act.",l:["What's Really Inside Byte?","Byte Stays Safe: Passwords and Scams","Numbers That Talk: Excel and an Infographic","Byte Builds an App: App Inventor Basics","Teach Byte to See: My First AI App","An App With a Memory","Ask Byte Anything, Carefully","Capstone: Pitch Your App"]},
- {n:"Web Developer",s:"Computational thinking + creativity",a:"Build and publish interactive websites.",l:["How the Web Really Works","Byte's First Web Page: HTML Elements","Building My Site: A Multi-Page Project","Making It Beautiful: CSS Basics","Layouts That Flex","Graphics for the Web: Inkscape and Favicons","Byte Comes Alive: JavaScript Basics","Going Live: Publishing on the School Server","Capstone: My Personal Website"]},
- {n:"Python Programmer",s:"Logical reasoning + abstraction",a:"Create Python tools that save and use data.",l:["Byte Speaks Python","Byte Makes Choices","Byte Repeats Itself","Byte Organizes a Job: Functions","Byte's Filing Cabinet","Save Your Work Like a Pro: Git and Forgejo","ChatGPT: Prompting, Ethics and Limits","Capstone: A Python Tool With a Memory"]},
- {n:"Game Developer",s:"Creativity + problem solving",a:"Develop a game with saved scores.",l:["Byte Thinks in Objects","Byte Opens a Window: Pygame Basics","Byte Reacts: Events and Collisions","Building Space Hunter: Player and Enemy","Building Space Hunter: Bullets, Lives and Score","Art for Your Game: AI and Krita Assets","Byte Remembers: Intro to Databases","Vibe Coding: Build With AI, Then Prove It","Capstone: Ship Your Game"]},
- {n:"Software Engineer",s:"Analytical thinking + collaboration",a:"Build web apps and test AI models.",l:["Byte Talks to the World: APIs","Byte Goes Full-Stack: Python Web Apps with Flask","Data Byte Can Learn From: Pandas Basics","A Proper Database: SQL","Teach Byte to Decide: Intro to Machine Learning","Byte's Safety Net: Cybersecurity and Ethical Hacking Basics","Working Like a Team: Git, Branches and Pull Requests","Capstone: Smart Attendance with AI"]},
- {n:"Tech Innovator",s:"Critical thinking + design thinking",a:"Research, prototype, deploy and defend.",l:["Byte Finds a Problem Worth Solving","Design Before You Build: Wireframes and Penpot Prototypes","Byte Under Attack: Security Testing Your Own Project","Byte in the Cloud: Deploying for Real","Generative AI, Responsibly","Cost It, Test It, Defend It","Careers Beyond the Code","Capstone: Tech Showcase"]}
-]};
-const ALT = {
- robo:["a balloon-powered cart","a cardboard crane arm lifting a block","a treasure box with an alarm circuit","a model house with lights wired up","a traffic light on a breadboard","a line-following rover","a soccer-playing rover with a kicker","a plant with a moisture sensor and phone","a gate controlled by an RFID reader","a rooftop weather station"],
- cs:["a laptop showing a Robo-Pup ID card","a pixel-art robot beside a paper grid","a block-coding game on a laptop","a 3D-designed phone stand","a phone app recognising a pencil","a personal website project on a laptop and phone","Python code on a laptop","a Space Hunter game on a laptop","an attendance app with a QR scan","an app prototype with paper wireframes"]
-};
+const D = window.CURR || {robo:[],cs:[]};
 const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let subj = 'robo', gr = 1;
 function chips(){
   $('#gchips').innerHTML = D[subj].map((_, i) => `<button type="button" class="gchip g${i+1}" aria-pressed="${i+1===gr}" aria-label="Grade ${i+1}" data-g="${i+1}">${i+1}</button>`).join('');
   $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gr = +b.dataset.g; chips(); panel(); }));
 }
+const list = a => a && a.length ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+function lesson(l, i, x){
+  const open = l.photo ? ' open' : '';
+  const sess = l.sessions ? `<span class="pill">${l.sessions} session${l.sessions>1?'s':''}</span>` : '';
+  const left = [
+    l.topic ? `<p class="topic">${esc(l.topic)}</p>` : '',
+    l.obj && l.obj.length ? `<h4>Students will</h4>${list(l.obj)}` : '',
+    l.build ? `<h4>Hands-on build</h4><p>${esc(l.build)}</p>` : '',
+    l.lvl && l.lvl.length ? `<h4>Challenge levels</h4><ol class="lv">${l.lvl.map((t,k) => `<li><b>Level ${k+1}</b><span>${esc(t)}</span></li>`).join('')}</ol>` : ''
+  ].join('');
+  const card = (h, t, cls) => t ? `<div class="${cls||''}"><h4>${h}</h4><p>${esc(t)}</p></div>` : '';
+  const cards = card('Real-life link', l.real) + card('Idea as a story', l.story) + card('If it goes wrong', l.fix) + card('Reflect', l.reflect) + card('Safety', l.safe, 'warn');
+  const pic = l.photo ? `<figure class="lpic"><img src="${l.photo}" width="480" height="480" loading="lazy" alt="Featured project photo for ${esc(l.t)}"><figcaption><span>Featured project</span>${esc(l.t)}</figcaption></figure>` : '';
+  const tools = l.tools && l.tools.length ? `<h4>Tools and materials</h4><ul class="tl">${l.tools.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
+  const join = l.join ? `<div class="joinn"><b>How robotics and computer science join here</b>${esc(l.join)}</div>` : '';
+  return `<details class="ls"${open}><summary><span class="no">${i+1}</span><span class="tt">${esc(l.t)}<span class="bd">${l.opt ? '<span class="pill op">Optional</span>' : ''}${l.photo ? '<span class="pill ph">Featured project</span>' : ''}${sess}</span></span></summary>
+  <div class="lb${l.photo ? ' hasp' : ''}"><div>${left}${cards ? `<div class="cards2">${cards}</div>` : ''}${tools}${join}</div>${pic}</div></details>`;
+}
 function panel(){
-  const x = D[subj][gr-1], label = subj === 'robo' ? 'Robotics' : 'Computer Science';
+  const x = D[subj][gr-1]; if (!x) return;
+  const label = subj === 'robo' ? 'Robotics' : 'Computer Science';
   $('#gpanel').className = `gpanel g${gr}`;
-  $('#gpanel').innerHTML = `<div class="pic"><img src="/img/${subj}-g${gr}.jpg" width="480" height="480" alt="Project photo: ${esc(ALT[subj][gr-1])}"><span class="tag">${label} &middot; Grade ${gr}</span></div>
-  <div class="body"><div class="gn">Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills"><b>Skills:</b> ${esc(x.s)}</p>
-  <ol>${x.l.map((t,i) => { const opt = t.endsWith('*'); return `<li><i>${i+1}</i><span>${esc(opt ? t.slice(0,-1) : t)}${opt ? '<em>Optional</em>' : ''}</span></li>`; }).join('')}</ol>
-  <div class="apply"><b>APPLY</b>${esc(x.a)}</div></div>`;
+  $('#gpanel').innerHTML = `<div class="ghd"><div><div class="gn">${label} &middot; Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills"><b>Skills:</b> ${esc(x.s)}</p><p class="apply"><b>APPLY</b>${esc(x.a)}</p></div>
+  <div class="tools"><button type="button" data-a="open">Expand all</button><button type="button" data-a="close">Collapse all</button></div></div>
+  <div class="lessons">${x.l.map((l, i) => lesson(l, i, x)).join('')}</div>`;
+  $('#gpanel').querySelectorAll('.tools button').forEach(b => b.addEventListener('click', () => $('#gpanel').querySelectorAll('details.ls').forEach(d => { d.open = b.dataset.a === 'open'; })));
 }
 document.querySelectorAll('.subj button').forEach(b => b.addEventListener('click', () => { subj = b.dataset.s; document.querySelectorAll('.subj button').forEach(x => x.setAttribute('aria-pressed', x === b)); chips(); panel(); }));
 chips(); panel();
 const total = D.robo.concat(D.cs).reduce((a, g) => a + g.l.length, 0);
-$('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
+if (total) $('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
 </script>
 </body>
 </html>
