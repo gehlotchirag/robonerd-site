@@ -121,7 +121,16 @@ section.soft{background:var(--soft)}
 .gpanel{display:grid;grid-template-columns:330px 1fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
 .gpanel .pic{background:var(--cs);padding:22px}
 .gpanel .pic .pf{position:sticky;top:96px}
-.gpanel .pic img{width:100%;height:auto;aspect-ratio:1/1;border-radius:20px;border:5px solid #fff;box-shadow:0 14px 30px -18px rgba(10,42,94,.6);display:block}
+.gpanel .project-photo{margin:0}
+.gpanel .project-photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:20px;border:5px solid #fff;box-shadow:0 14px 30px -18px rgba(10,42,94,.6);display:block}
+.gpanel .project-photo figcaption{font-size:14px;line-height:1.45;color:var(--navy);margin-top:10px}
+.gpanel .project-photo figcaption strong{display:block;font-weight:700}
+.gpanel .parts-label{font:700 14px var(--head);color:var(--navy);margin:20px 0 10px}
+.course-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.course-part{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--navy);text-decoration:none}
+.course-part:hover{border-color:var(--c)}
+.course-part img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.course-part span{display:block;padding:8px 10px;font-size:14px;font-weight:600;line-height:1.35}
 .gpanel .pic .tag{display:inline-block;margin-bottom:12px;background:var(--c);color:#fff;font:800 13px var(--head);letter-spacing:.08em;text-transform:uppercase;padding:8px 13px;border-radius:999px}
 .gpanel .body{padding:34px 36px 30px;border-top:6px solid var(--c)}
 .gpanel .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
@@ -147,6 +156,15 @@ details.ls .lb b{color:var(--c);font:800 12px var(--head);letter-spacing:.08em;t
 .g2,.g7{--c:var(--orange);--cs:var(--orange-soft)}
 .g3,.g8{--c:var(--purple);--cs:var(--purple-soft)}
 .g5,.g10{--c:var(--teal);--cs:var(--teal-soft)}
+
+/* component gallery */
+.components{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.component{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:#fff;scroll-margin-top:100px}
+.component img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.component figcaption{padding:20px 22px 22px;border-top:1px solid var(--line)}
+.component h3{font-size:24px;margin:7px 0 10px}
+.component p{font-size:16px;line-height:1.5;color:var(--muted);margin:0}
+.component .part-band{font:700 14px var(--head);color:var(--blue)}
 
 /* beyond */
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -263,7 +281,7 @@ footer .fine{flex-basis:100%;font-size:13px}
 
 @media (max-width:1020px){
   .hero .wrap,.hack,.founder,.contact,.cert,.gpanel,.two{grid-template-columns:1fr}
-  .why,.pillars{grid-template-columns:1fr 1fr}
+  .why,.pillars,.components{grid-template-columns:1fr 1fr}
   .price{grid-template-columns:1fr 1fr}
   .more{grid-template-columns:1fr 1fr}
   .strip .wrap{grid-template-columns:1fr 1fr;gap:18px}
@@ -289,6 +307,10 @@ footer .fine{flex-basis:100%;font-size:13px}
   .tbc{grid-template-columns:1fr}
   .subj{display:flex}.subj button{flex:1;padding-inline:10px}
   .ct div{grid-template-columns:1fr;gap:2px}
+  .components{gap:14px}
+  .component figcaption{padding:14px}
+  .component h3{font-size:21px}
+  .component p{font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -365,7 +387,22 @@ footer .fine{flex-basis:100%;font-size:13px}
     <div class="gchips" id="gchips" role="group" aria-label="Grade"></div>
     <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
     <div class="gpanel" id="gpanel" aria-live="polite"></div>
-    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. Project photos are illustrative.</p>
+    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. Project and component images are AI-generated illustrations of the activities, not photographs of supplied kits.</p>
+  </div>
+</section>
+
+<section id="components">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Inside the kit</span><h2>Meet the parts behind the projects</h2><p>From wheels and pulleys to programmable boards and sensors, students discover new tools as their projects grow.</p></div>
+    <div class="components">
+      <figure class="component" id="part-mechanisms"><img src="/img/components/mechanisms.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Toy wheels, axles, a pulley, craft sticks, needle-free syringes, a magnet and paper clips"><figcaption><span class="part-band">Early exploration</span><h3>Wheels, pulleys &amp; mechanisms</h3><p>Explore forces and movement with carts, lifts, magnetic sorters and air-powered arms.</p></figcaption></figure>
+      <figure class="component" id="part-circuits"><img src="/img/components/circuits.jpg" width="720" height="720" loading="lazy" decoding="async" alt="A breadboard, coloured LEDs, resistors, buzzer, push button and jumper wires"><figcaption><span class="part-band">First circuits</span><h3>Circuits &amp; breadboards</h3><p>Connect LEDs, resistors, switches and buzzers to build lights, alarms and simple games.</p></figcaption></figure>
+      <figure class="component" id="part-controllers"><img src="/img/components/controllers.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Arduino Uno-style and Nano-style boards beside an ESP32 development board"><figcaption><span class="part-band">Code meets hardware</span><h3>Programmable boards</h3><p>Arduino Uno/Nano and ESP32 bring code, inputs and outputs together in student projects.</p></figcaption></figure>
+      <figure class="component" id="part-sensors"><img src="/img/components/sensors.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Ultrasonic distance, temperature, soil-moisture and light sensors"><figcaption><span class="part-band">Sense the world</span><h3>Sensors</h3><p>Measure distance, light, temperature and soil moisture, then make a project respond.</p></figcaption></figure>
+      <figure class="component" id="part-motion"><img src="/img/components/motion.jpg" width="720" height="720" loading="lazy" decoding="async" alt="Yellow geared motors, rubber wheels, a blue micro servo and a motor driver"><figcaption><span class="part-band">Make it move</span><h3>Motors &amp; movement</h3><p>Geared motors, wheels, servos and motor drivers power rovers, steering and kickers.</p></figcaption></figure>
+      <figure class="component" id="part-electives"><img src="/img/components/electives.jpg" width="720" height="720" loading="lazy" decoding="async" alt="A Raspberry Pi-style single-board computer and a small camera module with ribbon cable"><figcaption><span class="part-band">Optional electives</span><h3>Raspberry Pi &amp; camera</h3><p>Explore single-board computing and camera-based projects in selected elective activities.</p></figcaption></figure>
+    </div>
+    <p class="note">Illustrative component examples. The school&rsquo;s agreed equipment plan confirms models, quantities and compatibility. Elective equipment is an add-on.</p>
   </div>
 </section>
 
@@ -524,8 +561,10 @@ footer .fine{flex-basis:100%;font-size:13px}
 </footer>
 
 <script src="/curriculum.js"></script>
+<script src="/course-media.js"></script>
 <script>
 const D = window.CURR || {robo:[],cs:[]};
+const media = window.COURSE_MEDIA || {robo:[],cs:[],parts:{}};
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let subj = 'robo', gr = 1;
@@ -540,8 +579,12 @@ function lesson(l, i){
 function panel(){
   const x = D[subj][gr-1]; if (!x) return;
   const label = subj === 'robo' ? 'Robotics' : 'Computer Science';
+  const photo = media[subj][gr-1];
+  const parts = photo && photo.parts ? photo.parts.filter(key => media.parts[key]) : [];
+  const photoSrc = photo ? `/img/courses/${subj}-g${gr}.jpg` : `/img/${subj}-g${gr}.jpg`;
+  const componentPhotos = parts.length ? `<p class="parts-label">Explore the components</p><div class="course-parts">${parts.map(key => `<a class="course-part" href="#part-${key}"><img src="/img/components/${key}.jpg" width="720" height="720" loading="lazy" decoding="async" alt="${esc(media.parts[key].alt)}"><span>${esc(media.parts[key].title)}</span></a>`).join('')}</div>` : '';
   $('#gpanel').className = `gpanel g${gr}`;
-  $('#gpanel').innerHTML = `<div class="pic"><div class="pf"><span class="tag">${label} &middot; Grade ${gr}</span><img src="/img/${subj}-g${gr}.jpg" width="360" height="360" alt="Featured project photo for ${label} Grade ${gr}"></div></div>
+  $('#gpanel').innerHTML = `<div class="pic"><div class="pf"><span class="tag">${label} &middot; Grade ${gr}</span><figure class="project-photo"><img src="${photoSrc}" width="720" height="720" loading="lazy" decoding="async" alt="${esc(photo ? photo.alt : `Featured project for ${label} Grade ${gr}`)}">${photo ? `<figcaption><strong>${esc(photo.title)}</strong>Project illustration</figcaption>` : ''}</figure>${componentPhotos}</div></div>
   <div class="body"><div class="gn">Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills">${esc(x.s)}</p>
   <div class="ls-list">${x.l.map(lesson).join('')}</div><div class="apply"><b>APPLY</b>${esc(x.a)}</div></div>`;
 }
