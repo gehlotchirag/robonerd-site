@@ -1,0 +1,138 @@
+{
+  "generator": "OpenAI built-in imagegen",
+  "generatedOn": "2026-12-03",
+  "purpose": "Photorealistic, illustrative curriculum and component images; not photographs of supplied kits.",
+  "export": "JPEG, maximum edge 720px, quality 78 via macOS sips; original generated PNGs retained outside the repository.",
+  "assets": [
+    {
+      "name": "robo-g1",
+      "file": "img/courses/robo-g1.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A simple handmade balloon-powered toy car: blue inflated balloon fixed to a drinking straw on a corrugated cardboard chassis with four round plastic wheels and wooden axles. A loose rubber band and ruler lie nearby. The build looks child-made but neatly functional."
+    },
+    {
+      "name": "robo-g2",
+      "file": "img/courses/robo-g2.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A school pulley lift: stable upright frame built from craft sticks and card, a small pulley wheel fixed at the top, a string routed over the wheel carrying a little paper cup with two wooden blocks. A tiny cardboard parcel sits nearby. Simple mechanisms visible clearly."
+    },
+    {
+      "name": "robo-g3",
+      "file": "img/courses/robo-g3.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A small open cardboard treasure box with a simple touch alarm circuit neatly beside it: 9V battery with snap connector, black round piezo buzzer, small lever microswitch near the lid and insulated red and black wires. The box contains a few colored wooden shapes."
+    },
+    {
+      "name": "robo-g4",
+      "file": "img/courses/robo-g4.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A handmade cardboard house with warm yellow miniature LED lights visible in two windows. A white solderless breadboard outside holds a simple low voltage light-sensor circuit with resistors and a photoresistor, wired to a small AA battery holder. No mains power."
+    },
+    {
+      "name": "robo-g5",
+      "file": "img/courses/robo-g5.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. An educational miniature traffic light built on white breadboard with three individual 5mm LEDs: red, yellow and green in a row, each with its own resistor; green LED lit. Insulated jumper wires connect to a blue Arduino Uno-shaped microcontroller board. A small paper road with a zebra crossing in foreground."
+    },
+    {
+      "name": "robo-g6",
+      "file": "img/courses/robo-g6.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A homemade two-wheel obstacle-avoiding rover on a compact transparent acrylic chassis, yellow geared DC motors with black rubber wheels, blue microcontroller board, small motor driver and tidy wiring. Two round metal ultrasonic transducers face forward like eyes on a straight sensor mount. A small cardboard obstacle in front on a classroom testing mat."
+    },
+    {
+      "name": "robo-g7",
+      "file": "img/courses/robo-g7.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A compact student-built two-wheel rover with yellow geared motors, blue microcontroller and tidy wires on a classroom track. Beside it is a small black infrared remote control. Include a simple small blue micro servo on the front with a white horn for a soccer kicker and a small foam ball nearby."
+    },
+    {
+      "name": "robo-g8",
+      "file": "img/courses/robo-g8.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A small green potted plant being monitored by a capacitive soil moisture probe in the soil, connected with three jumper wires to a black ESP32 development board on a white breadboard. A smartphone standing next to it shows a very simple moisture gauge in blue and green, with no paragraph text. Clearly visible plant, probe, controller and cable connections."
+    },
+    {
+      "name": "robo-g9",
+      "file": "img/courses/robo-g9.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A working scale model access gate: cardboard house entrance, horizontal craft-stick barrier mounted to a blue micro servo. A small blue RFID reader board, white RFID card, and black ESP32 controller with tidy jumper wires sit on the model base. Clear low-voltage school prototype, realistic small electronic components."
+    },
+    {
+      "name": "robo-g10",
+      "file": "img/courses/robo-g10.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A tabletop school weather-station prototype: black ESP32 microcontroller on a white breadboard, small blue perforated temperature humidity sensor, tiny OLED display showing simple temperature numerals, jumper leads. A notebook with hand-drawn weather plots and a small battery holder next to it. All equipment is compact low-voltage student hardware."
+    },
+    {
+      "name": "cs-g1",
+      "file": "img/courses/cs-g1.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A desktop computer, full keyboard and mouse on a school desk. On the monitor is a child's simple digital robot ID card with a friendly robot made of geometric shapes and colored shapes around it. A matching small paper robot drawing rests by the keyboard. Focus on learning computer input and output; screen graphic is flat, recognizably inside the real monitor."
+    },
+    {
+      "name": "cs-g2",
+      "file": "img/courses/cs-g2.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop on a school desk showing a simple pixel-art editor with a large pixel robot made of blue and yellow squares on a grid. Beside it graph paper contains the same small robot designed in colored pencils. A compact keyboard and colorful pencils nearby."
+    },
+    {
+      "name": "cs-g3",
+      "file": "img/courses/cs-g3.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. An open laptop showing a children's block coding environment: colored interlocking code blocks on the left and a small illustrated scene with a cat sprite on the right. A notebook with simple arrow sequence sketches and pencil beside it. Camera nearly straight on so screen and physical laptop are sharp and recognizable."
+    },
+    {
+      "name": "cs-g4",
+      "file": "img/courses/cs-g4.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop displaying a simple 3D CAD workspace with a small bright blue name-tag shape with a hole, and beside the laptop a physical blue 3D-printed tag with visible fine filament layers. A ruler, pencil and paper design sketch nearby. Desktop fabrication lesson without impossible floating geometry."
+    },
+    {
+      "name": "cs-g5",
+      "file": "img/courses/cs-g5.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop showing a simple visual app builder with colored blocks, beside a smartphone on a small stand. The phone shows a camera view of an orange pencil on the desk with one clean blue detection rectangle around the pencil. Realistic student object-classification app demo, no branding or invented complex text."
+    },
+    {
+      "name": "cs-g6",
+      "file": "img/courses/cs-g6.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. An open laptop on a school desk showing a split view: readable looking HTML and CSS code on the left and a clean simple student portfolio website preview with blue heading and three project thumbnails on the right. Beside it a paper website wireframe, pencil, and small color swatches."
+    },
+    {
+      "name": "cs-g7",
+      "file": "img/courses/cs-g7.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop on a classroom desk with a dark code editor showing short Python code and a simple terminal pane below. A notebook with a hand-drawn flowchart of a number guessing game and a pencil beside the laptop. No brand names or large title text, real screen reflections, professional sharp photograph."
+    },
+    {
+      "name": "cs-g8",
+      "file": "img/courses/cs-g8.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop displaying a student-created 2D space shooter game, a little turquoise spaceship near bottom of a dark starfield, several small red enemy ships above, simple pixel-style game art. Beside it a notebook with hand-drawn spaceship and game mechanic sketches and a wired mouse. This is a photograph of real laptop displaying game software."
+    },
+    {
+      "name": "cs-g9",
+      "file": "img/courses/cs-g9.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop displaying a simple school attendance web application: blue navigation bar, clean green and blue bar chart and an anonymized row table; beside it a smartphone on a stand showing one QR code and a notebook with a simple database relationship diagram. A student software project, no face recognition and no real names or personal information."
+    },
+    {
+      "name": "cs-g10",
+      "file": "img/courses/cs-g10.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A laptop showing a clean three-screen app prototype layout with blue and white UI cards. In foreground neatly arranged paper wireframes of the same three screens, a small stack of sticky notes and a pencil. Realistic school technology capstone design review workspace, sharp and natural."
+    },
+    {
+      "name": "components-mechanisms",
+      "file": "img/components/mechanisms.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography of a neatly spaced educational simple-machines kit: four plastic toy wheels, two wooden axles, small pulley wheel, string, wooden craft sticks, two needle-free plastic syringes joined by clear flexible tubing, small bar magnet and a few paper clips. Flat lay on light cool gray background, each component fully visible, no people, no lettering."
+    },
+    {
+      "name": "components-circuits",
+      "file": "img/components/circuits.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography flat lay of a white solderless breadboard, red green yellow 5mm LEDs with two metal legs each, several beige axial resistors with colored bands, black round piezo buzzer, little push button, red-black battery snap lead and a small bundle of colorful jumper wires. Precise recognizable real electronic components, neatly spaced on light cool gray background, no text or labels."
+    },
+    {
+      "name": "components-controllers",
+      "file": "img/components/controllers.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography of a blue Arduino Uno-format microcontroller board with large silver USB-B socket and black barrel power jack alongside a slim blue Nano-format microcontroller and a black ESP32 development board with silver RF shield and printed antenna. Three distinct real-looking circuit boards fully visible, crisp solder joints and components, laid neatly on a light cool gray surface. No added logos, captions or text."
+    },
+    {
+      "name": "components-sensors",
+      "file": "img/components/sensors.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography flat lay of four recognizable school robotics sensors: blue HC-SR04-style ultrasonic board with TWO round silver transducers, a blue perforated DHT11-style temperature humidity sensor, a slim black capacitive soil moisture probe with gold sensing area, and a small light dependent resistor with a round zigzag face and two wire legs. Neatly separated on light cool gray background, no text or labels."
+    },
+    {
+      "name": "components-motion",
+      "file": "img/components/motion.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography flat lay of two yellow TT geared DC motors, two black rubber wheels with yellow hubs, one transparent blue micro servo with white horn, and a small red motor-driver circuit board with black heatsink. Neatly spaced, all separate pieces fully visible on a pale cool gray background, realistic scale and materials, no text."
+    },
+    {
+      "name": "components-electives",
+      "file": "img/components/electives.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. Product photography of a green Raspberry Pi-format single-board computer with USB and Ethernet ports and a black dual-row GPIO header, next to a tiny camera module with a black camera lens on a green square circuit board and a flat white ribbon cable. Pale cool gray surface, crisp realistic electronic details, all objects fully visible, no branding or added text."
+    }
+  ]
+}
