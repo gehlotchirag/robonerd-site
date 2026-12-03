@@ -201,6 +201,23 @@ details.ls .lb b{color:var(--c);font:800 12px var(--head);letter-spacing:.08em;t
 .ct span{font-size:15.5px;line-height:1.45}
 .cbse{margin-top:16px;font-size:13.5px;color:var(--muted)}
 
+
+/* pricing */
+.price{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.pr{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 20px 20px;display:flex;flex-direction:column;gap:6px;box-shadow:0 14px 34px -26px rgba(10,42,94,.45)}
+.pr::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:var(--c)}
+.pr .gl{font:800 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.pr h3{font-size:24px}
+.pr .amt{font:800 clamp(38px,3.6vw,46px)/1 var(--head);font-stretch:75%;color:var(--navy);margin:6px 0 0}
+.pr .amt small{display:block;font:600 14px var(--head);color:var(--muted);letter-spacing:0;margin:6px 0 4px}
+.pr p{margin:0;font-size:14.5px;color:var(--muted)}
+.pr .chip2{align-self:flex-start;margin-top:8px;background:var(--cs);color:var(--c);font:700 12.5px var(--head);border-radius:999px;padding:5px 10px}
+.addon{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:var(--yellow-soft);border:1px solid #F3DE9B;border-radius:20px;padding:20px 26px}
+.addon b{font:800 22px var(--head);font-stretch:80%;color:var(--navy)}
+.addon span{color:var(--ink);font-size:16px}
+.addon .amt2{font:800 36px/1 var(--head);font-stretch:75%;color:var(--navy)}
+.pnote{margin-top:14px;font-size:14px;color:var(--muted)}
+
 /* founder */
 .founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
 .founder .photo{border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px -30px rgba(10,42,94,.55)}
@@ -247,6 +264,7 @@ footer .fine{flex-basis:100%;font-size:13px}
 @media (max-width:1020px){
   .hero .wrap,.hack,.founder,.contact,.cert,.gpanel,.two{grid-template-columns:1fr}
   .why,.pillars{grid-template-columns:1fr 1fr}
+  .price{grid-template-columns:1fr 1fr}
   .more{grid-template-columns:1fr 1fr}
   .strip .wrap{grid-template-columns:1fr 1fr;gap:18px}
   .shots{grid-template-columns:1fr 1fr}
@@ -260,7 +278,7 @@ footer .fine{flex-basis:100%;font-size:13px}
 @media (max-width:640px){
   body{font-size:16.5px}
   section{padding-block:56px}
-  .why,.pillars,.more,.shots{grid-template-columns:1fr}
+  .why,.pillars,.more,.shots,.price{grid-template-columns:1fr}
   .bar nav a:not(.btn){display:none}
   .brand small{display:none}
   .contact{padding:34px 22px;border-radius:24px}
@@ -285,6 +303,7 @@ footer .fine{flex-basis:100%;font-size:13px}
     </a>
     <nav aria-label="Main">
       <a href="#curriculum">Curriculum</a>
+      <a href="#pricing" class="hide-m">Pricing</a>
       <a href="#teachers" class="hide-m">Teacher training</a>
       <a href="#hackathon" class="hide-m">Hackathon</a>
       <a href="#faq" class="hide-m">FAQ</a>
@@ -347,6 +366,21 @@ footer .fine{flex-basis:100%;font-size:13px}
     <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
     <div class="gpanel" id="gpanel" aria-live="polite"></div>
     <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. Project photos are illustrative.</p>
+  </div>
+</section>
+
+<section id="pricing" style="background:#FFFBEF">
+  <div class="wrap">
+    <div class="head center"><span class="eyebrow">Pricing</span><h2>Simple kit prices, books included</h2><p>One price per grade band for the kit and the printed books.</p></div>
+    <div class="price">
+      <article class="pr g1"><span class="gl">Grades 1 &amp; 2</span><div class="amt">&#8377;890<small>per student</small></div><p>Kit with the combined Robotics + Computer Science book.</p><span class="chip2">Kit + book</span></article>
+      <article class="pr g3"><span class="gl">Grades 3 &amp; 4</span><div class="amt">&#8377;1,750<small>per student</small></div><p>Circuits, alarms and first digital projects.</p><span class="chip2">Kit + books</span></article>
+      <article class="pr g5"><span class="gl">Grade 5</span><div class="amt">&#8377;1,950<small>per student</small></div><p>Programmable board, sensors and first apps.</p><span class="chip2">Kit + books</span></article>
+      <article class="pr g2"><span class="gl">Grades 6 &amp; 7</span><div class="amt">&#8377;2,550<small>per student</small></div><p>Rovers, remote control, web and Python.</p><span class="chip2">Kit + books</span></article>
+      <article class="pr g8"><span class="gl">Grades 8, 9 &amp; 10</span><div class="amt">&#8377;2,650<small>per student</small></div><p>Connected systems, AI, software and projects.</p><span class="chip2">Kit + books</span></article>
+    </div>
+    <div class="addon"><div><b>Electives, Grades 7&ndash;10</b><br><span>Robot arms, computer vision, Raspberry Pi and more, added on top of the grade kit.</span></div><div class="amt2">+&#8377;900 <span style="font:600 14px var(--head)">per student</span></div></div>
+    <p class="pnote">Prices are in Indian rupees. Teacher training, the kids hackathon and lab set-up are agreed with each school.</p>
   </div>
 </section>
 
@@ -459,7 +493,7 @@ footer .fine{flex-basis:100%;font-size:13px}
       <details><summary>Which controllers and platforms are used?</summary><p>Arduino Uno/Nano and ESP32 in the core curriculum; Raspberry Pi in electives. Other platforms can be considered against learning goals and compatibility. The agreed equipment list names the controller models and components supplied.</p></details>
       <details><summary>Can schools customise extra components?</summary><p>Yes. Schools can choose extra components we provide to suit their requirements and project interests. The equipment plan confirms compatibility, quantities and any additional costs.</p></details>
       <details><summary>How do situation-based learning and assessment work?</summary><p>Lessons begin with a practical situation. Students predict, build, test and improve a solution. Assessment asks them to diagnose faults, compare choices and justify decisions through demonstrations, explanations and reflection.</p><p class="sit" style="margin:0 22px 18px"><b>A situation that makes thinking visible</b>A rover stops too late. What would you measure or change first, and how would you check whether it worked?</p></details>
-      <details><summary>How is pricing decided?</summary><p>Pricing is quoted for your school, by grades, learner numbers and the equipment you choose. You receive an itemised written quote before anything is paid.</p></details>
+      <details><summary>What does it cost?</summary><p>Kit and book prices are listed in the Pricing section, per student, by grade band. Electives for Grades 7&ndash;10 are &#8377;900 extra. Teacher training, the hackathon and lab set-up are agreed with each school.</p></details>
     </div>
   </div>
 </section>
