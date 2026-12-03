@@ -3,187 +3,265 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Robonerd | Robotics curriculum, kit and workbook for schools</title>
-<meta name="description" content="A full robotics year for every grade, 1 to 10. Robonerd gives schools 40 sessions a year, a kit of everyday parts for every child and a printed workbook, in one order.">
+<title>Robonerd | Robotics, coding and AI for schools, Grades 1-10</title>
+<meta name="description" content="Robonerd gives schools a Grades 1-10 robotics and computer science programme with kits, teacher training and certificate, and a kids hackathon. Students build, test and explain real projects.">
 <link rel="canonical" href="https://robonerd.in/">
-<meta name="theme-color" content="#0B1B2B">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Robonerd">
-<meta property="og:title" content="Robonerd: robotics curriculum, kit and workbook for schools">
-<meta property="og:description" content="40 sessions a year for every grade from 1 to 10, a kit of everyday parts for every child and a printed workbook, in one order.">
+<meta property="og:title" content="Robonerd: a generation ready to create">
+<meta property="og:description" content="Robotics, coding and AI for schools, Grades 1-10. Curriculum, kits, teacher training and a kids hackathon.">
 <meta property="og:url" content="https://robonerd.in/">
 <meta property="og:image" content="https://robonerd.in/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,400..800&display=swap">
 <style>
-/* Design plan. Colour: ink navy, graph-paper pale blue, one safety orange for actions, electric blue for diagrams.
-   Type: Space Grotesk for headings, IBM Plex Sans for text, IBM Plex Mono for labels and numbers.
-   Layout: an engineering-notebook page: ruled grid behind the hero, numbered sections, wide tables kept in their own scroll box. */
 :root{
-  --bg:#F3F6FA; --surface:#FFFFFF; --surface-2:#E8EEF5; --ink:#0B1B2B; --muted:#4A5E72; --line:#CBD7E4; --grid:#DCE5EF;
-  --accent:#D63F0C; --accent-ink:#FFFFFF; --accent-soft:#FDE6DC; --blue:#1F5BFF; --blue-soft:#E1EAFF; --ok:#177245; --ok-soft:#DDF3E6;
-  --hero:#0B1B2B; --hero-ink:#EAF2FA; --hero-muted:#A9BDD0; --hero-line:#27425C; --hero-accent:#FF7A4D;
-  --font-display:'Space Grotesk',system-ui,sans-serif; --font-body:'IBM Plex Sans',system-ui,sans-serif; --font-mono:'IBM Plex Mono',ui-monospace,monospace;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#08121D; --surface:#0E1D2D; --surface-2:#142A3F; --ink:#E8F0F8; --muted:#9DB1C5; --line:#24394E; --grid:#12263A;
-    --accent:#FF7A4D; --accent-ink:#1B0A02; --accent-soft:#3A1D10; --blue:#7DA2FF; --blue-soft:#15264F; --ok:#6FD39B; --ok-soft:#10301F;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#08121D; --surface:#0E1D2D; --surface-2:#142A3F; --ink:#E8F0F8; --muted:#9DB1C5; --line:#24394E; --grid:#12263A;
-  --accent:#FF7A4D; --accent-ink:#1B0A02; --accent-soft:#3A1D10; --blue:#7DA2FF; --blue-soft:#15264F; --ok:#6FD39B; --ok-soft:#10301F;
-  color-scheme:dark;
+  --navy:#0A2A5E; --blue:#0B63B8; --blue-d:#084C8E; --sky:#EAF2FD; --bg:#FFFFFF; --soft:#F6F9FE;
+  --ink:#14213D; --muted:#4F5F7A; --line:#DCE6F3;
+  --yellow:#FFC93C; --yellow-soft:#FFF4D2;
+  --green:#2E8B57; --green-soft:#E5F4EB; --orange:#E8731C; --orange-soft:#FDEBDC;
+  --purple:#7547C0; --purple-soft:#EFE8FA; --teal:#0C868C; --teal-soft:#DAF2F2;
+  --head:'Open Sans',system-ui,sans-serif;
+  --r:20px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16.5px;line-height:1.6;-webkit-text-size-adjust:100%}
-.wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-a{color:inherit}
-h1,h2,h3{font-family:var(--font-display);line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance}
-h2{font-size:clamp(28px,4vw,42px)}
-h3{font-size:20px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 'Open Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);font-stretch:75%;color:var(--navy);line-height:1.08;margin:0;letter-spacing:-.005em;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,84px);font-weight:800}
+h2{font-size:clamp(34px,4.6vw,54px);font-weight:800}
+h3{font-size:25px;font-weight:700;font-stretch:80%}
 p{margin:0 0 14px}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.mono{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:8px 12px;border-radius:6px;z-index:20}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;border-radius:8px;z-index:50}
 .skip:focus{left:8px}
+.eyebrow{display:inline-block;font:700 13px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);background:var(--sky);padding:9px 14px;border-radius:999px;margin-bottom:18px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:14px 24px;min-height:52px;font:700 16.5px var(--head);text-decoration:none;cursor:pointer;background:var(--navy);color:#fff;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(10,42,94,.6)}
+.btn.yellow{background:var(--yellow);color:var(--navy)}
+.btn.line{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.small{min-height:44px;padding:10px 18px;font-size:15px}
 
 /* header */
-header.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(8px);color:var(--hero-ink);padding-top:env(safe-area-inset-top,0px)}
-.bar .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:21px;text-decoration:none;color:var(--hero-ink)}
-.bar nav{display:flex;gap:22px;margin-left:auto;align-items:center}
-.bar nav a{font-size:14.5px;text-decoration:none;color:var(--hero-muted)}
-.bar nav a:hover{color:var(--hero-ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:13px 20px;font:600 16px var(--font-body);text-decoration:none;cursor:pointer;min-height:48px}
-.btn:hover{filter:brightness(1.07)}
-.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
-.btn.small{padding:8px 14px;min-height:40px;font-size:14.5px}
-.bar .btn{background:var(--hero-accent);color:#1B0A02}
+header.bar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand img{width:46px;height:46px}
+.brand b{display:block;font:800 28px/1 var(--head);font-stretch:75%;letter-spacing:.01em}
+.brand small{display:block;font:700 11.5px/1.2 var(--head);color:var(--blue);letter-spacing:.04em;margin-top:2px}
+.bar nav{display:flex;gap:26px;margin-left:auto;align-items:center}
+.bar nav a:not(.btn){font:600 15.5px var(--head);text-decoration:none;color:var(--ink)}
+.bar nav a:not(.btn):hover{color:var(--blue)}
 
 /* hero */
-.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden;border-bottom:1px solid var(--hero-line)}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--hero-line) 1px,transparent 1px),linear-gradient(90deg,var(--hero-line) 1px,transparent 1px);background-size:40px 40px;opacity:.38;mask-image:linear-gradient(180deg,#000 40%,transparent)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding-block:56px 48px}
-.hero h1{font-size:clamp(36px,5.4vw,62px)}
-.hero h1 em{font-style:normal;color:var(--hero-accent)}
-.hero p.lead{font-size:19px;color:var(--hero-muted);max-width:560px;margin:20px 0 28px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn.ghost{color:var(--hero-ink)}
-.hero .btn:not(.ghost){background:var(--hero-accent);color:#1B0A02}
-.blueprint{width:100%;height:auto;display:block}
-.bp-l{fill:none;stroke:var(--hero-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.bp-d{fill:none;stroke:var(--hero-accent);stroke-width:2;stroke-dasharray:5 5}
-.bp-f{fill:#12304A;stroke:var(--hero-ink);stroke-width:2}
-.bp-o{fill:var(--hero-accent);stroke:var(--hero-ink);stroke-width:2}
-.bp-t{font:500 12px var(--font-mono);fill:var(--hero-accent);letter-spacing:.1em}
-.statrow{position:relative;border-top:1px solid var(--hero-line)}
-.statrow .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-block:0}
-.stat{padding:20px 18px;border-left:1px solid var(--hero-line)}
-.stat:first-child{border-left:0;padding-left:0}
-.stat b{display:block;font:700 30px var(--font-display);color:var(--hero-ink)}
-.stat span{font-size:14px;color:var(--hero-muted)}
+.hero{background:linear-gradient(180deg,#F2F7FE 0%,#FFFFFF 100%);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--yellow-soft),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:44px;align-items:center;padding-block:64px 54px}
+.hero h1 span{color:var(--blue)}
+.hero .sub{font:700 clamp(26px,3vw,36px)/1.1 var(--head);font-stretch:80%;color:var(--blue);margin:16px 0 18px}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.tbc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:560px}
+.tbc div{border-radius:16px;padding:14px 16px}
+.tbc b{display:block;font:800 22px/1.1 var(--head);font-stretch:75%;color:var(--navy);letter-spacing:.02em}
+.tbc span{font-size:14px;color:var(--ink);line-height:1.35;display:block;margin-top:4px}
+.tbc .t1{background:var(--sky)} .tbc .t2{background:var(--yellow-soft)} .tbc .t3{background:var(--green-soft)}
+.shots{position:relative;display:grid;gap:16px}
+.shot{margin:0;position:relative;border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(10,42,94,.55);border:6px solid #fff}
+.shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.shot span{position:absolute;left:14px;bottom:14px;background:var(--navy);color:#fff;font:700 12.5px/1 var(--head);letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border-radius:999px}
+.shots .s2{margin-left:12%}
+.shots .s1{margin-right:12%}
+
+/* stat strip */
+.strip{background:var(--navy);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-block:26px}
+.strip div{text-align:center;padding:4px 10px}
+.strip b{display:block;font:800 clamp(34px,4vw,48px)/1 var(--head);font-stretch:75%;color:var(--yellow)}
+.strip span{font-size:14.5px;color:#D6E3F7}
 
 /* sections */
-section{padding-block:76px}
-section.alt{background:var(--surface-2)}
-.head{max-width:720px;margin-bottom:36px}
-.head .mono{display:block;margin-bottom:10px}
-.head p{color:var(--muted);font-size:18px;margin-top:14px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card svg{width:44px;height:44px;margin-bottom:14px}
-.card h3{margin-bottom:8px}
-.card p{color:var(--muted);font-size:15.5px;margin:0}
-.ic{fill:none;stroke:var(--blue);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.ic-o{stroke:var(--accent)}
+section{padding-block:84px}
+section.soft{background:var(--soft)}
+.head{max-width:760px;margin-bottom:42px}
+.head.center{margin-inline:auto;text-align:center}
+.head p{color:var(--muted);font-size:19px;margin-top:16px}
 
-/* grades */
-.gtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.gtab{background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 15px;font:600 15px var(--font-body);color:var(--ink);cursor:pointer;min-width:48px}
-.gtab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.gpanel{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
-.gpanel h3{font-size:28px;margin:6px 0 12px}
-.gpanel ol{margin:0;padding:0;list-style:none;counter-reset:m}
-.gpanel li{counter-increment:m;display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
-.gpanel li::before{content:counter(m,decimal-leading-zero);font:500 13px var(--font-mono);color:var(--accent);padding-top:3px;min-width:22px}
+/* why cards */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 34px -26px rgba(10,42,94,.45)}
+.wc img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.wc .b{padding:22px 24px 24px;border-top:5px solid var(--c)}
+.wc .n{font:800 14px var(--head);color:var(--c);letter-spacing:.1em}
+.wc h3{margin:6px 0 10px}
+.wc p{color:var(--muted);font-size:16px;margin:0}
+.wc em{display:block;margin-top:14px;font:700 13.5px var(--head);font-style:normal;color:var(--c)}
+.c-g{--c:var(--green)} .c-o{--c:var(--orange)} .c-p{--c:var(--purple)} .c-t{--c:var(--teal)} .c-b{--c:var(--blue)}
+
+/* curriculum */
+.subj{display:inline-flex;background:#fff;border:2px solid var(--navy);border-radius:16px;padding:5px;gap:4px;margin-bottom:18px}
+.subj button{border:0;background:transparent;border-radius:11px;padding:12px 22px;min-height:48px;font:700 16.5px var(--head);color:var(--navy);cursor:pointer}
+.subj button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.gchip{min-width:54px;min-height:54px;border:2px solid var(--line);background:#fff;border-radius:14px;font:800 20px var(--head);color:var(--navy);cursor:pointer;padding:6px 14px}
+.gchip:hover{border-color:var(--c)}
+.gchip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.bands{display:flex;gap:10px;flex-wrap:wrap;font:700 13px var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+.bands span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.gpanel{display:grid;grid-template-columns:.72fr 1.28fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
+.gpanel .pic{position:relative;background:var(--cs);min-height:320px}
+.gpanel .pic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.gpanel .pic .tag{position:absolute;left:18px;top:18px;background:var(--c);color:#fff;font:800 14px var(--head);letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:999px}
+.gpanel .body{padding:34px 36px 36px;border-top:6px solid var(--c)}
+.gpanel .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.gpanel h3{font-size:clamp(34px,4vw,46px);font-weight:800;margin:6px 0 8px}
+.gpanel .skills{color:var(--muted);font-size:16.5px;margin-bottom:18px}
+.gpanel ol{margin:0;padding:0;list-style:none;columns:1}
+.gpanel li{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-weight:600;font-size:16.5px;line-height:1.4}
+.gpanel li i{font:800 14px var(--head);font-style:normal;color:var(--c);min-width:22px;padding-top:2px}
 .gpanel li:last-child{border-bottom:0}
-.keeps{margin-top:18px;background:var(--blue-soft);border-radius:10px;padding:14px 16px;font-size:15px}
-.keeps b{display:block;font:500 12.5px var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
-.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.stage{border-top:4px solid var(--blue);background:var(--surface);border-radius:0 0 12px 12px;padding:16px 18px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stage:nth-child(2){border-top-color:var(--accent)} .stage:nth-child(3){border-top-color:var(--ok)}
-.stage h3{font-size:18px;margin:4px 0 6px}
-.stage p{font-size:15px;color:var(--muted);margin:0}
+.gpanel li em{font:700 11.5px var(--head);font-style:normal;background:var(--soft);border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:1px 6px;margin-left:6px;align-self:center;white-space:nowrap}
+.apply{margin-top:18px;background:var(--cs);border-radius:14px;padding:14px 16px;font-weight:600}
+.apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.g1,.g4,.g6,.g9{--c:var(--green);--cs:var(--green-soft)}
+.g2,.g7{--c:var(--orange);--cs:var(--orange-soft)}
+.g3,.g8{--c:var(--purple);--cs:var(--purple-soft)}
+.g5,.g10{--c:var(--teal);--cs:var(--teal-soft)}
 
-/* planner */
-.plan{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:start}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fields label{display:block;font-weight:600;font-size:14.5px}
-.fields select,.fields input{display:block;width:100%;margin-top:6px;min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:10px 12px;font:16px var(--font-body)}
-.seg{display:flex;gap:8px;margin-top:6px}
-.seg button{flex:1;min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:600 15px var(--font-body);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.out{background:var(--hero);color:var(--hero-ink);border-radius:16px;padding:26px}
-.out .mono{color:var(--hero-muted)}
-.out ul{list-style:none;margin:14px 0 18px;padding:0}
-.out li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--hero-line)}
-.out li b{font:700 26px var(--font-display);color:var(--hero-accent);font-variant-numeric:tabular-nums}
-.out .btn{background:var(--hero-accent);color:#1B0A02;width:100%}
-.out small{display:block;margin-top:12px;color:var(--hero-muted);font-size:13.5px}
-.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
-table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{font:500 12.5px var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--surface-2)}
-tr:last-child td{border-bottom:0}
-.yes{color:var(--ok);font-weight:600}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s;list-style:none;padding:0;margin:0}
-.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 16px var(--font-display);margin-bottom:12px}
-.steps h3{font-size:17px;margin-bottom:6px}
-.steps p{font-size:14.5px;color:var(--muted);margin:0}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.trust .card h3{font-size:18px}
-.status{margin-top:22px;border:1.5px dashed var(--accent);border-radius:14px;padding:18px 22px;background:var(--accent-soft);font-size:15.5px}
-.status b{font-family:var(--font-display)}
-details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:52px;align-items:center}
+/* beyond */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pl{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;position:relative;overflow:hidden}
+.pl::before{content:"";position:absolute;left:0;top:0;right:0;height:7px;background:var(--c)}
+.pl .ico{width:60px;height:60px;border-radius:18px;background:var(--cs);display:grid;place-items:center;margin-bottom:16px}
+.pl .ico svg{width:34px;height:34px;stroke:var(--c);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pl h3{font-size:30px;margin-bottom:10px}
+.pl p{color:var(--muted);font-size:16.5px}
+.pl ul{list-style:none;margin:16px 0 0;padding:0}
+.pl li{position:relative;padding:7px 0 7px 30px;font-weight:600;font-size:16px;line-height:1.45}
+.pl li::before{content:"";position:absolute;left:0;top:11px;width:20px;height:20px;border-radius:50%;background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.cert{margin-top:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;background:var(--navy);color:#fff;border-radius:28px;padding:40px}
+.cert h3{color:#fff;font-size:clamp(30px,3.6vw,42px);font-weight:800;margin-bottom:14px}
+.cert p{color:#D6E3F7}
+.cert ol{list-style:none;margin:0;padding:0;counter-reset:c}
+.cert li{counter-increment:c;display:flex;gap:14px;align-items:flex-start;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-weight:600}
+.cert li:last-child{border-bottom:0}
+.cert li::before{content:counter(c);flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--yellow);color:var(--navy);font:800 15px var(--head)}
+.cert li small{display:block;font-weight:400;color:#BFD0EA;font-size:14.5px}
+.badge{display:inline-flex;gap:10px;align-items:center;background:var(--yellow);color:var(--navy);font:800 14px var(--head);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:9px 16px;margin-bottom:16px}
+
+/* hackathon */
+.hack{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.hack .photo{border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px -30px rgba(10,42,94,.55)}
+.hack .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.tracks{display:grid;gap:12px;margin:22px 0}
+.track{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-left:7px solid var(--c);border-radius:16px;padding:14px 18px}
+.track b{font:800 26px var(--head);font-stretch:75%;color:var(--c);min-width:64px}
+.track span{font-size:16px;line-height:1.45}
+.track strong{display:block;font:700 17px var(--head);color:var(--navy)}
+.judge{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.judge li{background:var(--yellow-soft);border-radius:999px;padding:8px 14px;font:700 14.5px var(--head);color:var(--navy)}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.mc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px}
+.mc .ico{width:48px;height:48px;border-radius:14px;background:var(--cs);display:grid;place-items:center;margin-bottom:12px}
+.mc .ico svg{width:28px;height:28px;stroke:var(--c);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mc h3{font-size:22px;margin-bottom:6px}
+.mc p{font-size:15.5px;color:var(--muted);margin:0}
+
+/* kits + ai */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.box h3{font-size:30px;margin-bottom:10px}
+.box p,.box li{color:var(--muted);font-size:16.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
+.chips li{background:var(--sky);color:var(--navy);font:700 14.5px var(--head);border-radius:999px;padding:8px 14px}
+.chips.y li{background:var(--yellow-soft)}
+.ct{margin-top:18px;display:grid;gap:10px}
+.ct div{display:grid;grid-template-columns:96px 1fr;gap:14px;background:var(--soft);border-radius:14px;padding:12px 16px;align-items:center}
+.ct b{font:800 14px var(--head);letter-spacing:.06em;color:var(--blue)}
+.ct span{font-size:15.5px;line-height:1.45}
+.cbse{margin-top:16px;font-size:13.5px;color:var(--muted)}
+
+/* founder */
+.founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.founder .photo{border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px -30px rgba(10,42,94,.55)}
+.founder .photo img{aspect-ratio:1/1;width:100%;object-fit:cover;object-position:50% 45%}
+.who{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.founder h2{font-size:clamp(40px,5vw,62px)}
+.founder .tag{font:700 24px/1.2 var(--head);font-stretch:85%;color:var(--navy);margin:10px 0 16px}
+.exp{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.exp div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 12px}
+.exp b{display:block;font:800 17px var(--head);font-stretch:80%;color:var(--navy)}
+.exp span{font-size:12.5px;color:var(--muted);line-height:1.3;display:block}
+
+/* faq */
+.faq{max-width:860px;margin-inline:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;min-height:60px;font:700 18px var(--head);color:var(--navy)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:500 22px var(--font-mono);color:var(--accent)}
+summary::after{content:"+";display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--sky);color:var(--blue);font:700 22px var(--head)}
 details[open] summary::after{content:"\2013"}
-details p{padding:0 20px 16px;margin:0;color:var(--muted)}
-.final{background:var(--hero);color:var(--hero-ink);text-align:center;padding-block:72px}
-.final h2{max-width:760px;margin:0 auto 16px}
-.final p{color:var(--hero-muted);max-width:560px;margin:0 auto 26px;font-size:18px}
-.final .btn{background:var(--hero-accent);color:#1B0A02}
-footer{background:var(--hero);color:var(--hero-muted);border-top:1px solid var(--hero-line);padding-block:30px calc(30px + env(safe-area-inset-bottom,0px));font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-footer a{color:var(--hero-ink)}
-@media (max-width:980px){
-  .hero .wrap{grid-template-columns:1fr;padding-block:40px 32px}
-  .cards{grid-template-columns:1fr 1fr}
-  .gpanel,.plan{grid-template-columns:1fr}
-  .stages,.trust{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .statrow .wrap{grid-template-columns:1fr 1fr}
-  .stat:nth-child(3){border-left:0;padding-left:0}
-  .bar nav a.hide-s{display:none}
+details[open]{border-color:var(--blue)}
+details p{padding:0 22px 18px;margin:0;color:var(--muted)}
+.sit{margin-top:22px;background:var(--yellow-soft);border-radius:18px;padding:20px 24px}
+.sit b{display:block;font:800 13px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:4px}
+
+/* contact */
+.contact{background:linear-gradient(135deg,var(--navy),#0B4C95);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;right:-90px;bottom:-110px;width:340px;height:340px;border-radius:50%;background:rgba(255,201,60,.18)}
+.contact h2{color:#fff;font-size:clamp(36px,4.6vw,56px)}
+.contact h2 span{color:var(--yellow)}
+.contact p{color:#D6E3F7;font-size:18.5px;margin-top:14px}
+.cbox{position:relative;z-index:1;display:grid;gap:12px}
+.cbox a{display:flex;align-items:center;gap:14px;background:#fff;color:var(--navy);text-decoration:none;border-radius:16px;padding:16px 18px;font:700 18px var(--head);min-height:64px}
+.cbox a small{display:block;font:600 12.5px var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.cbox a svg{flex:none;width:30px;height:30px;stroke:var(--blue);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cbox a:hover{background:var(--yellow)}
+.cbox a:hover svg,.cbox a:hover small{stroke:var(--navy);color:var(--navy)}
+.cbox .btn{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding-block:30px calc(30px + env(safe-area-inset-bottom,0px));font-size:14.5px;color:var(--muted);background:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer strong{color:var(--navy)}
+footer .fine{flex-basis:100%;font-size:13px}
+
+@media (max-width:1020px){
+  .hero .wrap,.hack,.founder,.contact,.cert,.gpanel,.two{grid-template-columns:1fr}
+  .why,.pillars{grid-template-columns:1fr 1fr}
+  .more{grid-template-columns:1fr 1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr;gap:18px}
+  .shots{grid-template-columns:1fr 1fr}
+  .shots .s1,.shots .s2{margin:0}
+  .hack .photo img{aspect-ratio:16/10}
+  .founder .photo{max-width:420px}
+  .bar nav a.hide-m{display:none}
+  .gpanel .pic{min-height:260px;aspect-ratio:16/10}
 }
-@media (max-width:620px){
-  body{font-size:16px}
-  section{padding-block:52px}
-  .cards,.steps,.fields{grid-template-columns:1fr}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  section{padding-block:56px}
+  .why,.pillars,.more,.shots{grid-template-columns:1fr}
   .bar nav a:not(.btn){display:none}
-  .gpanel{padding:20px}
+  .brand small{display:none}
+  .contact{padding:34px 22px;border-radius:24px}
+  .cert{padding:26px 20px}
+  .gpanel .body{padding:24px 20px 26px}
+  .exp{grid-template-columns:1fr 1fr}
+  .tbc{grid-template-columns:1fr}
+  .subj{display:flex}.subj button{flex:1;padding-inline:10px}
+  .ct div{grid-template-columns:1fr;gap:2px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
@@ -191,14 +269,15 @@ footer a{color:var(--hero-ink)}
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Robonerd home">
-      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="9" width="22" height="17" rx="4" fill="none" stroke="#EAF2FA" stroke-width="2.4"/><circle cx="12" cy="17" r="2.6" fill="#FF7A4D"/><circle cx="20" cy="17" r="2.6" fill="#FF7A4D"/><path d="M16 9V4M13 4h6M12 22h8" stroke="#EAF2FA" stroke-width="2.4" stroke-linecap="round"/></svg>
-      Robonerd
+      <img src="/img/logo.png" alt="" width="46" height="46">
+      <span><b>ROBONERD</b><small>Learn &middot; Build &middot; Innovate</small></span>
     </a>
     <nav aria-label="Main">
-      <a href="#offer" class="hide-s">What you get</a>
-      <a href="#grades">Grades</a>
-      <a href="#order">How it works</a>
-      <a href="#quote" class="btn small">Get a quote</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#teachers" class="hide-m">Teacher training</a>
+      <a href="#hackathon" class="hide-m">Hackathon</a>
+      <a href="#faq" class="hide-m">FAQ</a>
+      <a href="#contact" class="btn small yellow">Plan for your school</a>
     </nav>
   </div>
 </header>
@@ -207,191 +286,244 @@ footer a{color:var(--hero-ink)}
 <section class="hero" style="padding:0">
   <div class="wrap">
     <div>
-      <span class="mono" style="color:var(--hero-muted)">Robotics for schools, Grades 1 to 10</span>
-      <h1 style="margin-top:14px">A full robotics year for every grade. <em>Curriculum, kit and workbook</em> in one order.</h1>
-      <p class="lead">Robonerd gives your school 40 sessions a year for each grade, a kit of everyday parts that every child keeps, and a printed workbook that matches the lessons. No imported classroom robot to buy.</p>
-      <div class="cta"><a class="btn" href="#quote">Plan a school order</a><a class="btn ghost" href="#grades">See what each grade builds</a></div>
+      <span class="eyebrow">For schools &middot; Grades 1&ndash;10</span>
+      <h1>A generation <span>ready to create.</span></h1>
+      <p class="sub">Robotics. Coding. AI.</p>
+      <p class="lead">Bring real technology creation into the classroom through purposeful projects, clear progression and thoughtful use of AI. We train your teachers, equip your students and celebrate what they build.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Book a school demo</a>
+        <a class="btn line" href="#curriculum">Explore the curriculum</a>
+      </div>
+      <div class="tbc" aria-label="Our learning loop">
+        <div class="t1"><b>THINK</b><span>Ask better questions.</span></div>
+        <div class="t2"><b>BUILD</b><span>Turn ideas into projects.</span></div>
+        <div class="t3"><b>EXPLAIN</b><span>Test, improve and share.</span></div>
+      </div>
     </div>
-    <svg class="blueprint" viewBox="0 0 440 360" role="img" aria-label="Blueprint of a small rover with labels sense, think and act">
-      <rect x="1" y="1" width="438" height="358" rx="14" fill="none" stroke="#27425C" stroke-width="2"/>
-      <g class="bp-l"><circle cx="110" cy="120" r="26" class="bp-f"/><circle cx="330" cy="120" r="26" class="bp-f"/><circle cx="110" cy="262" r="26" class="bp-f"/><circle cx="330" cy="262" r="26" class="bp-f"/></g>
-      <rect x="120" y="100" width="200" height="180" rx="22" class="bp-f"/>
-      <rect x="150" y="176" width="140" height="80" rx="8" fill="none" stroke="#EAF2FA" stroke-width="2"/>
-      <g class="bp-l"><rect x="164" y="190" width="40" height="28"/><circle cx="270" cy="204" r="9"/><path d="M164 234h112M164 244h70" stroke-dasharray="2 5"/></g>
-      <circle cx="170" cy="126" r="16" class="bp-o"/><circle cx="270" cy="126" r="16" class="bp-o"/><circle cx="170" cy="126" r="5" fill="#12304A"/><circle cx="270" cy="126" r="5" fill="#12304A"/>
-      <path class="bp-d" d="M170 110V52M270 110V52"/><path class="bp-d" d="M220 216H396"/><path class="bp-d" d="M80 262H34"/>
-      <text class="bp-t" x="170" y="38" text-anchor="middle">SENSE</text><text class="bp-t" x="270" y="38" text-anchor="middle">SENSE</text>
-      <text class="bp-t" x="396" y="236" text-anchor="end">THINK</text><text class="bp-t" x="34" y="288">ACT</text>
-      <text class="bp-t" x="220" y="332" text-anchor="middle" fill="#A9BDD0">ROVER, GRADE 6</text>
-    </svg>
-  </div>
-  <div class="statrow"><div class="wrap">
-    <div class="stat"><b>10</b><span>grades, 1 to 10</span></div>
-    <div class="stat"><b>40</b><span>sessions a year per grade</span></div>
-    <div class="stat"><b>8 x 5</b><span>eight chapters of five sessions</span></div>
-    <div class="stat"><b>1:1</b><span>kit and workbook for every child</span></div>
-  </div></div>
-</section>
-
-<section id="offer">
-  <div class="wrap">
-    <div class="head"><span class="mono">01 What a school gets</span><h2>Everything a robotics period needs, in the same box</h2><p>Schools supply the computers and a teacher. Robonerd supplies the course, the parts and the book.</p></div>
-    <div class="cards">
-      <article class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ic" cx="22" cy="22" r="7"/><path class="ic" d="M22 5v6M22 33v6M5 22h6M33 22h6M10 10l4 4M30 30l4 4M34 10l-4 4M14 30l-4 4"/></svg><h3>A 40-session course</h3><p>Eight chapters of five sessions in every grade. Each chapter ends with something the child builds and can explain.</p></article>
-      <article class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><rect class="ic ic-o" x="6" y="12" width="32" height="22" rx="4"/><path class="ic ic-o" d="M14 12V8h16v4M16 23h12"/></svg><h3>A kit every child keeps</h3><p>Everyday parts from common Indian sources. Only the costly controller can be shared, one per four or two children, or one each.</p></article>
-      <article class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><path class="ic" d="M8 8h13a3 3 0 0 1 3 3v26a3 3 0 0 0-3-3H8ZM36 8H23a3 3 0 0 0-3 3v26a3 3 0 0 1 3-3h13Z"/></svg><h3>A printed workbook</h3><p>A grade-specific workbook with the same lessons, records and project guides as the app, so work continues without a screen.</p></article>
-      <article class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><path class="ic ic-o" d="M8 10h28a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H20l-8 7v-7H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3Z"/><path class="ic ic-o" d="M14 19h16M14 25h9"/></svg><h3>An AI coach for practice</h3><p>The AiCoach app lets children practise each lesson, check a build with a photo and ask for help. For the Arduino grades it includes an in-browser simulator.</p></article>
+    <div class="shots">
+      <figure class="shot s1"><img src="/img/hero-drone.jpg" width="1000" height="667" alt="Two students and their teacher building a small drone together in a bright classroom"><span>Build the physical world</span></figure>
+      <figure class="shot s2"><img src="/img/hero-code.jpg" width="1000" height="667" alt="Students showing their teacher an object-recognition project running on a laptop and tablet"><span>Create the digital world</span></figure>
     </div>
   </div>
 </section>
 
-<section id="grades" class="alt">
+<div class="strip"><div class="wrap">
+  <div><b>10</b><span>grades, from Grade 1 to Grade 10</span></div>
+  <div><b>2</b><span>tracks: Robotics and Computer Science</span></div>
+  <div><b id="n-proj">150+</b><span>guided lessons and projects</span></div>
+  <div><b>1</b><span>programme, from curriculum to events</span></div>
+</div></div>
+
+<section id="why">
   <div class="wrap">
-    <div class="head"><span class="mono">02 Grade by grade</span><h2>One level for every grade, each ending in a working build</h2><p>Choose a grade to see its chapters and what the child keeps.</p></div>
-    <div class="gtabs" role="tablist" aria-label="Grades" id="gtabs"></div>
-    <div class="gpanel" id="gpanel" role="tabpanel" aria-live="polite"></div>
-    <div class="stages">
-      <div class="stage"><span class="mono">Grades 1 to 4</span><h3>Mechanisms and circuits</h3><p>Wheels, magnets, switches, motors, LEDs and the breadboard. No controller is needed; every part is personal.</p></div>
-      <div class="stage"><span class="mono">Grades 5 to 7</span><h3>Programming and rovers</h3><p>An Uno R3-compatible board, first code, buttons, sensors, a two-motor rover, servos and measuring evidence.</p></div>
-      <div class="stage"><span class="mono">Grades 8 to 10</span><h3>Connected sensors and data</h3><p>An ESP32 board, environmental sensors, a local dashboard, Python for data, access control and a community project.</p></div>
+    <div class="head center"><span class="eyebrow">How we are different</span><h2>Learning designed for real creation</h2><p>Six ideas shape every lesson, from the first sorting game in Grade 1 to the pitch day in Grade 10.</p></div>
+    <div class="why">
+      <article class="wc c-g"><img src="/img/robo-g3.jpg" width="480" height="480" loading="lazy" alt="A cardboard treasure box with an alarm circuit, built by Grade 3 students"><div class="b"><span class="n">01</span><h3>Curiosity starts the lesson</h3><p>Questions and stories give students a reason to investigate, then connect each idea to a challenge they can build, discuss and explain.</p><em>Guard the Treasure Box &middot; Grade 3 Robotics</em></div></article>
+      <article class="wc c-o"><img src="/img/robo-g1.jpg" width="480" height="480" loading="lazy" alt="A balloon-powered cart on a classroom table"><div class="b"><span class="n">02</span><h3>Progression with purpose</h3><p>Learning grows from simple mechanisms and digital foundations to connected systems, software and independent projects. Every grade has a clear purpose.</p><em>From mechanisms to engineered solutions &middot; Grades 1&ndash;10</em></div></article>
+      <article class="wc c-p"><img src="/img/robo-g8.jpg" width="480" height="480" loading="lazy" alt="A potted plant with a moisture sensor and a phone showing the water level"><div class="b"><span class="n">03</span><h3>Physical and digital creation</h3><p>Students solve problems with circuits, sensors and movement, and with code, data and software. The two subjects are complementary ways to create.</p><em>Save the Plant &middot; Grade 8 Robotics</em></div></article>
+      <article class="wc c-b"><img src="/img/cs-g7.jpg" width="480" height="480" loading="lazy" alt="A laptop showing code beside a notebook"><div class="b"><span class="n">04</span><h3>Practices developers use</h3><p>Later grades introduce version control, APIs, databases and deployment. Students practise developing, testing and improving working software.</p><em>Git, Branches and Pull Requests &middot; Grade 9 CS</em></div></article>
+      <article class="wc c-t"><img src="/img/cs-g5.jpg" width="480" height="480" loading="lazy" alt="A phone camera app identifying a pencil next to a laptop"><div class="b"><span class="n">05</span><h3>AI with critical thinking</h3><p>Students test predictions and question answers. Later work explores errors, bias and responsible generation, so they understand the limits of AI.</p><em>Teach Byte to See: My First AI App &middot; Grade 5 CS</em></div></article>
+      <article class="wc c-g"><img src="/img/cs-g10.jpg" width="480" height="480" loading="lazy" alt="A laptop showing an app prototype beside paper wireframes"><div class="b"><span class="n">06</span><h3>Projects students can defend</h3><p>Students test, improve and explain their work. Older learners investigate a need, consider costs and defend their design decisions.</p><em>Cost It, Test It, Defend It &middot; Grade 10</em></div></article>
     </div>
   </div>
 </section>
 
-<section id="quote">
+<section id="curriculum" class="soft">
   <div class="wrap">
-    <div class="head"><span class="mono">03 Plan your order</span><h2>See how many sets, books and kits your grade needs</h2><p>Pick a grade, a tier and how you want to share the costly controller. Every order gets a written, itemised quote before you pay. This planner shows counts only, not prices.</p></div>
-    <div class="plan">
-      <div class="panel">
-        <div class="fields">
-          <label>Grade<select id="pg"></select></label>
-          <label>Learners in this grade<input id="pn" type="number" min="1" max="2000" value="120" inputmode="numeric"></label>
-          <div><label id="tl">Tier</label><div class="seg" role="group" aria-labelledby="tl" id="pt"><button type="button" data-v="explore" aria-pressed="true">Explore</button><button type="button" data-v="innovate" aria-pressed="false">Innovate</button></div></div>
-          <div><label id="rl">Controller sharing</label><div class="seg" role="group" aria-labelledby="rl" id="pr"><button type="button" data-v="4" aria-pressed="true">1 per 4</button><button type="button" data-v="2" aria-pressed="false">1 per 2</button><button type="button" data-v="1" aria-pressed="false">One each</button></div></div>
+    <div class="head"><span class="eyebrow">Curriculum &middot; Grades 1&ndash;10</span><h2>See what every grade builds</h2><p>Pick a track and a grade. Grades 1&ndash;5 explore and build. Grades 6&ndash;10 create and innovate.</p></div>
+    <div class="subj" role="group" aria-label="Track"><button type="button" data-s="robo" aria-pressed="true">Robotics</button><button type="button" data-s="cs" aria-pressed="false">Computer Science</button></div>
+    <div class="gchips" id="gchips" role="group" aria-label="Grade"></div>
+    <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
+    <div class="gpanel" id="gpanel" aria-live="polite"></div>
+    <p class="note">* Optional extension. Grades 1&ndash;2 headings are adapted from the integrated foundation plan. Early AI is teacher-led. Project photos are illustrative.</p>
+  </div>
+</section>
+
+<section id="teachers">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Beyond the lesson plan</span><h2>Everything a school needs to run it well</h2><p>A curriculum only works when teachers feel confident and students have something to aim for. So Robonerd comes with both.</p></div>
+    <div class="pillars">
+      <article class="pl g1"><div class="ico"><svg viewBox="0 0 34 34"><path d="M17 5 3 12l14 7 14-7-14-7Z"/><path d="M8 15.5V23c0 2 4 4.5 9 4.5s9-2.500 9-4.500v-7.500"/><path d="M31 12v9"/></svg></div><h3>Teacher training and certificate</h3><p>Your teachers do not need a robotics background. Hands-on training builds the confidence to run every lesson, and finishes with a certificate.</p><ul><li>Kit set-up and safety walk-through</li><li>Teaching the lessons and guiding investigations</li><li>Debugging and troubleshooting practice</li><li>Teacher guides for every lesson</li></ul></article>
+      <article class="pl g2"><div class="ico"><svg viewBox="0 0 34 34"><path d="M10 4h14v8a7 7 0 0 1-14 0V4Z"/><path d="M10 7H5v2a5 5 0 0 0 5 5M24 7h5v2a5 5 0 0 1-5 5"/><path d="M17 19v6M11 30h12M13 25h8"/></svg></div><h3>Kids hackathon</h3><p>A build-and-pitch day where teams solve a real problem in a few hours, then test, improve and explain what they made. Shared with families and the whole school.</p><ul><li>Team challenges for every age band</li><li>Judged on testing and explaining, not just looks</li><li>Medals and certificates for every team</li><li>Optional inter-school round</li></ul></article>
+      <article class="pl g3"><div class="ico"><svg viewBox="0 0 34 34"><rect x="4" y="8" width="26" height="20" rx="3"/><path d="M11 8V5h12v3M4 17h26M15 17v3h4v-3"/></svg></div><h3>Kits and lab set-up</h3><p>Consistent component sets match each chosen activity. Reusable parts carry forward while new sensors and controllers support progression.</p><ul><li>Individual kits, group sets and shared equipment</li><li>Arduino Uno/Nano and ESP32 in the core course</li><li>Raspberry Pi and drone studies as electives</li><li>Extra components chosen by your school</li></ul></article>
+    </div>
+
+    <div class="cert" id="certificate">
+      <div>
+        <span class="badge">Robonerd Certified Teacher</span>
+        <h3>From first workshop to a certified Robonerd teacher</h3>
+        <p>Teachers earn a certificate once they have completed the training and taught a practical session in their own classroom. Schools get a clear record of who is ready to teach which grade band.</p>
+        <p style="margin:0">Training format, duration and follow-up support are agreed with each school as part of the programme.</p>
+      </div>
+      <ol>
+        <li><span>Set up and learn the kit<small>Build the models, learn the safety rules, meet the tools.</small></span></li>
+        <li><span>Teach with the lesson plans<small>Practise the situation, predict, build, test and improve loop.</small></span></li>
+        <li><span>Debug together<small>Fix real faults: loose wires, wrong logic, silent sensors.</small></span></li>
+        <li><span>Teach a practical class<small>Run one lesson with students and reflect on it.</small></span></li>
+        <li><span>Receive your certificate<small>Issued to the teacher and recorded for the school.</small></span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="hackathon" class="soft">
+  <div class="wrap">
+    <div class="hack">
+      <div class="photo"><img src="/img/lab.jpg" width="900" height="1270" loading="lazy" alt="Students with a drone, remote controls and a cardboard robot in a bright classroom"></div>
+      <div>
+        <span class="eyebrow">Kids hackathon</span>
+        <h2>Build day: where students show what they can make</h2>
+        <p style="color:var(--muted);font-size:18.5px;margin-top:16px">A rover stops too late. What would you measure or change first, and how would you check it worked? Teams get a challenge like this, then build, test, improve and pitch it to judges, teachers and parents.</p>
+        <div class="tracks">
+          <div class="track g1"><b>1&ndash;3</b><span><strong>Junior Showcase</strong>Build a simple machine or digital project and tell its story.</span></div>
+          <div class="track g2"><b>4&ndash;7</b><span><strong>Builders&rsquo; Challenge</strong>Work in a team to design, build and improve a robot or app.</span></div>
+          <div class="track g5"><b>8&ndash;10</b><span><strong>Innovators&rsquo; Pitch</strong>Solve a real school problem, cost it and defend your design.</span></div>
         </div>
-        <p style="margin:18px 0 0;color:var(--muted);font-size:15px" id="pnote"></p>
-      </div>
-      <div class="out">
-        <span class="mono">Your order, in counts</span>
-        <ul id="pout"></ul>
-        <a class="btn" id="plink" href="https://aicoach.guru/robotics-orders?school=true" rel="noopener">Send this as a school request</a>
-        <small>Opens AiCoach, where a school coordinator signs in and sends the request. Sending a request takes no payment.</small>
+        <ul class="judge" aria-label="What judges look for"><li>Testing evidence</li><li>Clear explanation</li><li>Teamwork</li><li>Responsible AI use</li></ul>
+        <a class="btn" href="#contact">Bring a hackathon to our school</a>
       </div>
     </div>
 
-    <div class="head" style="margin-top:64px"><h2 style="font-size:clamp(24px,3vw,32px)">Explore or Innovate</h2><p>Both tiers teach the same 40 sessions. Innovate adds specified studio equipment and extra challenges.</p></div>
-    <div class="scroll"><table>
-      <tr><th>Included</th><th>Explore</th><th>Innovate</th></tr>
-      <tr><td>40 sessions in eight chapters</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-      <tr><td>Eight assessed builds and four project guides</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-      <tr><td>Printed grade workbook for every child</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-      <tr><td>Personal kit of everyday parts</td><td>Core workbench</td><td>Core plus expansion parts</td></tr>
-      <tr><td>Studio equipment and extra challenges</td><td>&ndash;</td><td class="yes">Yes</td></tr>
-      <tr><td>Supervised drone lab, Grades 9 and 10</td><td>Optional, quoted separately</td><td>Optional, quoted separately</td></tr>
-      <tr><td>Price</td><td>Quoted for your school</td><td>Quoted for your school</td></tr>
-    </table></div>
-  </div>
-</section>
-
-<section id="order" class="alt">
-  <div class="wrap">
-    <div class="head"><span class="mono">04 How it works</span><h2>From enquiry to a class building robots</h2></div>
-    <ol class="steps">
-      <li><h3>Choose</h3><p>Grades, tier, learner numbers and how to share the controller. Each grade is its own request.</p></li>
-      <li><h3>Get a written quote</h3><p>The quote lists every item, the book edition, the delivery charge and the dispatch date. Nothing is charged at this step.</p></li>
-      <li><h3>Pay online</h3><p>Accept the quote and pay through verified online checkout. The amount is checked on our server, never taken from your browser.</p></li>
-      <li><h3>Receive at school</h3><p>Shared equipment goes straight to the school. Books and personal kits go to school or to each home.</p></li>
-      <li><h3>Teach and practise</h3><p>The school gets a private enrolment code. Parents use it to link their own child, and children practise in AiCoach.</p></li>
-    </ol>
-    <div class="head" style="margin-top:56px"><h2 style="font-size:clamp(24px,3vw,32px)">A worked example</h2><p>1,000 learners in one grade with a controller shared 1 per 4 means 250 controllers, 1,000 personal kits and 1,000 printed workbooks. Books and kits always follow the number of children. Only the controller follows the sharing choice.</p></div>
-  </div>
-</section>
-
-<section id="trust">
-  <div class="wrap">
-    <div class="head"><span class="mono">05 What we promise, and what we do not</span><h2>Plain about the details</h2></div>
-    <div class="trust">
-      <article class="card"><h3>Original course</h3><p>Written for this programme. It is not a copy of any school&rsquo;s book, and no CBSE, ICSE or Cambridge endorsement is claimed.</p></article>
-      <article class="card"><h3>Low-voltage and supervised</h3><p>Everything children build runs from batteries or USB, never the mains. Drone flight is optional, supervised and quoted separately.</p></article>
-      <article class="card"><h3>Safe for children</h3><p>Children&rsquo;s accounts sit behind a parent gate. Orders and payments are made by a grown-up or the school coordinator.</p></article>
+    <div class="more">
+      <article class="mc g1"><div class="ico"><svg viewBox="0 0 28 28"><circle cx="14" cy="11" r="6"/><path d="m10.500 16.500-2 7 5.500-3 5.500 3-2-7"/></svg></div><h3>Student certificates</h3><p>Every child gets a certificate and a project portfolio at the end of the year.</p></article>
+      <article class="mc g2"><div class="ico"><svg viewBox="0 0 28 28"><path d="M4 22V6M4 22h20"/><path d="m8 17 5-5 4 3 6-8"/></svg></div><h3>Assessment and reports</h3><p>Diagnose faults, compare choices and justify decisions, mapped to Bloom&rsquo;s levels and grade expectations.</p></article>
+      <article class="mc g3"><div class="ico"><svg viewBox="0 0 28 28"><rect x="3" y="5" width="22" height="15" rx="2"/><path d="M9 24h10M14 20v4"/></svg></div><h3>Parent showcase</h3><p>Family showcase days, so parents see working projects and hear children explain them.</p></article>
+      <article class="mc g5"><div class="ico"><svg viewBox="0 0 28 28"><path d="M14 3 4 8v6c0 5.500 4 9.500 10 11 6-1.500 10-5.500 10-11V8L14 3Z"/><path d="m10 14 3 3 5-6"/></svg></div><h3>Safe by design</h3><p>Low-voltage builds, clear safety guidance, and supervised drone studies for older grades.</p></article>
     </div>
-    <div class="status"><b>Pilot edition.</b> We are testing every kit and workbook with teachers and a physical kit build before large deliveries. Quotes say what is confirmed and what is not. Schools that want to pilot a grade are welcome to start a request above.</div>
   </div>
 </section>
 
-<section class="alt" id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="head"><span class="mono">06 Questions schools ask</span><h2>FAQ</h2></div>
-    <details><summary>Do we have to buy a classroom robot?</summary><p>No. The kit is built from everyday parts, and children assemble their own models. No imported floor robot is required.</p></details>
-    <details><summary>What boards are used?</summary><p>Grades 1 to 4 need no controller. Grades 5 to 7 use an Uno R3-compatible board with a data cable. Grades 8 to 10 use an ESP32-WROOM board with a data cable and school-computer tools.</p></details>
-    <details><summary>What do we need to provide?</summary><p>Classroom computers and a teacher. The course, the lesson goals, the practice and the workbook come with it.</p></details>
-    <details><summary>How is the price decided?</summary><p>By grade, tier, sharing choice and the number of learners. You get a written quote that itemises every line before you pay, so there is nothing to guess at.</p></details>
-    <details><summary>Can families order too?</summary><p>Yes. A parent can order a child&rsquo;s kit and book in the AiCoach app, with school collection or home delivery.</p></details>
-    <details><summary>Does it follow a board syllabus?</summary><p>It is an original progression built around observation, building, measuring and explaining. We do not claim board certification.</p></details>
-    <details><summary>When will an order arrive?</summary><p>The quote confirms the dispatch date. We do not promise one before the quote.</p></details>
-  </div>
-</section>
-
-<section class="final">
+<section id="ai">
   <div class="wrap">
-    <h2>Tell us your grades and how many learners. We will send an itemised quote.</h2>
-    <p>Start a school request in AiCoach. It takes a few minutes and takes no payment.</p>
-    <a class="btn" href="#quote">Plan a school order</a>
+    <div class="two">
+      <div class="box">
+        <span class="eyebrow">Responsible AI</span>
+        <h3>What students do with AI</h3>
+        <p>Activities progress from teacher-led questioning and answer checking to object classification and tested AI-assisted creation. Students explore how examples and prompts affect results, question outputs, investigate errors and discuss bias, privacy and responsible use at an age-appropriate level.</p>
+        <ul class="chips"><li>Ask and check</li><li>Classify</li><li>Test predictions</li><li>Spot bias</li><li>Credit AI use</li></ul>
+      </div>
+      <div class="box">
+        <span class="eyebrow">Computational thinking, Grades 3&ndash;8</span>
+        <h3>Built for today&rsquo;s CT and AI direction</h3>
+        <p style="margin-bottom:0">Break problems into parts, spot patterns, select relevant information, plan steps and debug.</p>
+        <div class="ct">
+          <div><b>GRADES 3&ndash;4</b><span>Patterns, sequencing and debugging through games and 3D design; teacher-led AI questions with answer checks.</span></div>
+          <div><b>GRADES 5&ndash;6</b><span>Data, decisions, flowcharts and system logic. Object classification in Grade 5; web and robotics solutions in Grade 6.</span></div>
+          <div><b>GRADES 7&ndash;8</b><span>Python, data and project design; students test AI-suggested fixes, explain code and credit AI use.</span></div>
+        </div>
+        <p class="cbse">Complements CBSE&rsquo;s 2026&ndash;27 CT &amp; AI direction for Classes 3&ndash;8 (Acad-15/2026 and Acad-18/2026). No board endorsement is claimed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="founder" class="soft">
+  <div class="wrap">
+    <div class="founder">
+      <div class="photo"><img src="/img/hero-code.jpg" width="1000" height="667" loading="lazy" alt="Students showing their teacher a coding project"></div>
+      <div>
+        <div class="who">Authored &amp; developed by</div>
+        <h2>Chirag Gehlot</h2>
+        <p class="tag">Technology experience. A purpose for schools.</p>
+        <p style="color:var(--muted)">Chirag brings more than a decade of engineering and technology leadership to Robonerd, across HDFC, Navneet, Edelweiss and SMAAASH. His education work includes AiCoach, focused on AI-powered school management and learning assistance.</p>
+        <p style="color:var(--muted)">With Robonerd, his aim is to help students build, test and explain their own projects, and develop the judgement to create with technology and use AI thoughtfully.</p>
+        <div class="exp"><div><b>HDFC</b><span>Former Vice President</span></div><div><b>Navneet</b><span>Former Vice President</span></div><div><b>Edelweiss</b><span>Former Director of Engineering</span></div><div><b>SMAAASH</b><span>Former Vice President</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head center"><span class="eyebrow">Questions schools ask</span><h2>Good to know</h2></div>
+    <div class="faq">
+      <details open><summary>How much practical work does the curriculum include?</summary><p>Practical work is woven in. Students build, code, test and improve models or digital projects through a sequence of activities. Challenges develop from guided tasks to problem-solving, with learners explaining what works, what fails and how to improve it.</p></details>
+      <details><summary>What do teachers get, and is there a certificate?</summary><p>Lesson plans contain learning objectives, activities, materials, graded challenges, troubleshooting and safety guidance. Teachers attend training on set-up, lesson delivery, guiding investigations and debugging, and receive a Robonerd Certified Teacher certificate after teaching a practical class. Format, duration and follow-up support are agreed with each school.</p></details>
+      <details><summary>What is the kids hackathon?</summary><p>A build-and-pitch event run in your school, with age-banded challenges for Grades 1&ndash;3, 4&ndash;7 and 8&ndash;10. Teams build, test, improve and explain their work to judges and families. Dates, format and any inter-school round are agreed with the school.</p></details>
+      <details><summary>What activities are available beyond the core chapters?</summary><p>Optional chapters and electives, including robot arms, computer vision, Raspberry Pi and drone studies. Schools choose extensions to suit student readiness, learning goals, time and equipment.</p></details>
+      <details><summary>How do kits support progression across grades?</summary><p>Consistent component sets support each activity. Reusable parts carry forward, while new sensors, mechanisms and controllers support progression. The equipment plan distinguishes individual kits, group resources and shared school equipment.</p></details>
+      <details><summary>Which controllers and platforms are used?</summary><p>Arduino Uno/Nano and ESP32 in the core curriculum; Raspberry Pi in electives. Other platforms can be considered against learning goals and compatibility. The agreed equipment list names the controller models and components supplied.</p></details>
+      <details><summary>Can schools customise extra components?</summary><p>Yes. Schools can choose extra components we provide to suit their requirements and project interests. The equipment plan confirms compatibility, quantities and any additional costs.</p></details>
+      <details><summary>How do situation-based learning and assessment work?</summary><p>Lessons begin with a practical situation. Students predict, build, test and improve a solution. Assessment asks them to diagnose faults, compare choices and justify decisions through demonstrations, explanations and reflection.</p><p class="sit" style="margin:0 22px 18px"><b>A situation that makes thinking visible</b>A rover stops too late. What would you measure or change first, and how would you check whether it worked?</p></details>
+      <details><summary>How is pricing decided?</summary><p>Pricing is quoted for your school, by grades, learner numbers and the equipment you choose. You receive an itemised written quote before anything is paid.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div style="position:relative;z-index:1">
+        <h2>Let&rsquo;s plan Robonerd <span>for your school.</span></h2>
+        <p>Tell us your grades and roughly how many students. We will share a plan and an itemised quote, and can arrange a demo session.</p>
+      </div>
+      <div class="cbox">
+        <a href="mailto:chirag@robonerd.in?subject=Robonerd%20for%20our%20school&body=School%20name%3A%0AGrades%3A%0AApprox.%20students%3A%0ACity%3A%0A"><svg viewBox="0 0 30 30"><rect x="3" y="6" width="24" height="18" rx="3"/><path d="m4 9 11 8 11-8"/></svg><span><small>Email us</small>chirag@robonerd.in</span></a>
+        <a href="tel:+919820272106"><svg viewBox="0 0 30 30"><path d="M8 4h4l2 6-3 2a14 14 0 0 0 7 7l2-3 6 2v4a3 3 0 0 1-3 3A20 20 0 0 1 5 7a3 3 0 0 1 3-3Z"/></svg><span><small>Call us</small>+91 982 027 2106</span></a>
+        <a href="https://wa.me/919820272106?text=Hi%20Robonerd%2C%20we%20would%20like%20to%20know%20more%20for%20our%20school." rel="noopener"><svg viewBox="0 0 30 30"><path d="M5 25l1.500-5A11 11 0 1 1 11 23.500L5 25Z"/><path d="M11 12c0 4 3 7 7 7l1.500-2-3-1.500-1 1c-1.500-.5-2.500-1.500-3-3l1-1L11.500 10 11 12Z"/></svg><span><small>WhatsApp</small>Chat with us</span></a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Robonerd &middot; robonerd.in</span>
+    <span><strong>ROBONERD</strong> &middot; Learn &middot; Build &middot; Innovate &middot; robonerd.in</span>
     <span>Delivered with <a href="https://aicoach.guru" rel="noopener">AiCoach</a> &middot; <a href="https://aicoach.guru/privacy" rel="noopener">Privacy</a> &middot; <a href="https://aicoach.guru/terms" rel="noopener">Terms</a></span>
+    <span class="fine">&copy; 2026 Robonerd. Classroom visuals are illustrative.</span>
   </div>
 </footer>
 
 <script>
-const GRADES = [{"g": 1, "name": "Machines and Movement", "outcome": "Build a straight-rolling cart and improve its movement. Guide a magnetic maze and explain the non-contact pull.", "modules": ["Meet Machines and Robots", "Push and Pull", "Wheels and Axles", "Magnets and a Moving Maze", "A Switch and a Light", "Motors and Batteries", "Give a Robot Clear Instructions", "Capstone: Battery Car Across the Room"]}, {"g": 2, "name": "Signals and Simple Machines", "outcome": "Build a working light, switch and buzzer circuit. Raise a paper load with a stable pulley or motorised lift.", "modules": ["Circuits Are Loops", "Switches and Buzzers", "Let There Be Light: LEDs", "Pulleys: Lift a Load", "Belts Carry Movement", "A Motorised Lift", "Patterns, Repeats and Robot Signals", "Delivery Station Challenge"]}, {"g": 3, "name": "Energy and Reactive Models", "outcome": "Build a winch and a stable bumper-stop rover. Compare a solar model with a teacher-checked generator.", "modules": ["Robots Around Us: Sense, Think, Act", "Geared Motors: Slow and Strong", "Wheels, Axles and a Strong Chassis", "Solar Energy into Movement", "Generate and Compare", "Switches: A Robot's Sense of Touch", "Block Decisions and Bumper Logic", "Capstone: The Bump-and-Stop Car"]}, {"g": 4, "name": "Circuits and Automatic Models", "outcome": "Trace breadboard groups and a current-limited LED circuit. Compare conductor samples and series/parallel models.", "modules": ["Breadboard Connections", "LEDs and Resistors", "Conductors and Insulators", "Series and Parallel", "Automatic Switches with a Transistor", "Sensors: Switches the World Presses", "Design a Useful Robot Attachment", "Capstone: Night Lamp and Door Alarm"]}, {"g": 5, "name": "Programming and Interactive Builds", "outcome": "Write and trace setup, loop, variables and decisions. Build an event counter and a reaction game.", "modules": ["Hello, Microcontroller", "Breadboards and LED Circuits", "Talking to the Computer: Serial and Variables", "Buttons and Decisions", "Loops, Tunes and Countdowns", "Knobs and Light: Analog Inputs", "A Display That Explains", "Reaction Game Challenge"]}, {"g": 6, "name": "Rovers: Sense, Move and Stop", "outcome": "Assemble and diagnose a two-motor rover. Calibrate IR and distance inputs.", "modules": ["Circuits on Wheels", "Small Signal, Controlled Motor Power", "Light That Bounces: The IR Sensor", "Distance, Echoes and Calibration", "Steering with Two Motors", "Capstone: The Line-Following Car", "Obstacle-Avoiding Rover", "Boundary and Rescue Challenge"]}, {"g": 7, "name": "Measurement, Motion and Evidence", "outcome": "Build and test a bounded servo mechanism and event counter. Calibrate distance and use responsive timing.", "modules": ["Back at the Bench", "Time, Feedback and Clear Signals", "Servo Motion and Mechanisms", "Distance, Echoes and Calibration", "Events and Counting", "Python for Robot Data", "Measure Rover Performance", "Robot Challenge: Design and Defend"]}, {"g": 8, "name": "Connected Sensors and Plant Monitoring", "outcome": "Set up the checked 3.3V ESP32 platform using external tools. Measure temperature, humidity and relative soil response.", "modules": ["Meet the ESP32 Workbench", "Environmental Sensors", "Connected Sensors: An ESP32 Lab", "A Local Sensor Dashboard", "Python Data and Responsible Decisions", "Control a Low-Voltage Output", "Water-Level Alert", "Plant Monitor Challenge"]}, {"g": 9, "name": "Access, Data and Sorting", "outcome": "Read anonymous RFID test tokens and control a model gate. Count model passages and log incomplete events.", "modules": ["RFID: Identify a Model Token", "State Machines", "Count Events and Keep a Log", "Timeouts and Recovery", "Python AI: Examples, Errors and Fairness", "Evaluate an Example-Based Classifier", "Access Gate Integration", "Rule-Based Sorting Challenge"]}, {"g": 10, "name": "Community Automation Studio", "outcome": "Turn a local need into measurable engineering requirements. Build a labelled environmental station and feedback model.", "modules": ["A Useful Community Problem", "Measurement and Data Quality", "Connected Automation and Data Contracts", "A Local Weather Station", "Feedback and a Model Fan", "Model Level Controller", "Prototype, Cost and Evidence", "Engineering Showcase and Independent Challenge"]}];
+const D = {
+robo: [
+ {n:"Little Explorer",s:"Observation + creative thinking",a:"Explore movement, forces and structures.",l:["Meet Robo-Pup: Sense, Think, Act","Can Robo-Pup Pull the Toy Cart?","See-Saw Helpers: Levers","The Magic Magnet Maze","Directions for Robo-Pup","A Bridge for Robo-Pup: Strong Shapes","Zoom, Robo-Pup! Balloon & Rubber-Band Power","Capstone: Robo-Pup's Delivery Day"]},
+ {n:"Little Builder",s:"Cause and effect + problem solving",a:"Lift, sort and deliver with simple machines.",l:["Can the Marble Reach the Bell?","Robo-Recycler: Magnetic Sorting","Lift the Parcel!","Robo-Pup's Air Arm: Squeeze to Lift","Capstone: The Robo-Post Office Opens Today"]},
+ {n:"Young Maker",s:"Logical thinking + troubleshooting",a:"Build alarms and a car that stops on contact.",l:["Pragyan Needs a Brain: Sense, Think, Act","Why Won't the Bulb Glow?","Guard the Treasure Box","Who Powers Robo-Pup? Sun, Hand or Battery","Stop When You Bump: Robot Decisions","The Car That Stops Itself"]},
+ {n:"Circuit Builder",s:"Critical thinking + circuit design",a:"Automate a model home's lights and alarms.",l:["What Makes the Bulb Glow? Current, Voltage and Resistance","The Buzz-Wire Showdown","Why Did the LED Go Pop?","The Secret Map of a Circuit","Lights in the Model House","Why Does the Lamp Fade Slowly?*","The Lamp That Switches Itself On","Teach the Smart House to Think","Can the House Look After Itself?"]},
+ {n:"First Coder",s:"Coding + computational thinking",a:"Program lights, counters and reaction games.",l:["Wake Up the Tiny Brain","Traffic Light for Robo-Pup's Road","Press to Answer: The Quiz Buzzer","Count the Visitors","Mix a Mood Light","Is It Dark Yet? The Light Meter","Beat the Buzzer: The Reaction Game"]},
+ {n:"Robot Builder",s:"Problem solving + design thinking",a:"Build rovers that steer, sense and follow lines.",l:["Make Robo-Car Roll","Steer Without a Steering Wheel","Measure Twice, Cut Once: A Mount for Robo-Dog's Sensors","Can Robo-Dog Win the Race?","Dodge the Obstacle","Follow the Black Line","Robo-Dog Rescue Run"]},
+ {n:"Roboteer",s:"Teamwork + data analysis",a:"Control, race and improve a rover.",l:["How Does Robo-Car Go Slow?","Take the Wheel: A Remote-Controlled Rover","Race Day: Build the Racer","What Did the Rover Record? A Python Lap Report","Push It Out: Sumo Ring","Goal! Soccer with a Servo Kicker","Match Day Challenge"]},
+ {n:"Connected Maker",s:"Systems thinking + data literacy",a:"Monitor plants and classroom conditions.",l:["Meet the Wi-Fi Brain","Is the Classroom Too Hot?","Tank Full! Water-Level Alert","Posture Buddy: A Wearable Alert","Switch the Lamp From Your Phone","Save the Plant","The Helping Hand: A Robot Arm You Control From a Page*","The Home That Reports Back"]},
+ {n:"Systems Engineer",s:"Critical thinking + ethical reasoning",a:"Build connected systems that detect faults.",l:["The Door Remembers: State Machines","Who Goes There? The RFID Door","What If Wi-Fi Drops? Timeouts and Recovery","Light the Street, Count the Walkers","Teach It by Example: A Simple AI","Is the AI Fair? Count Its Mistakes","Can the Camera Tell Red From Green?*","How Does a Drone Stay Up? A Safe Flight Study*","Secure Society Gate"]},
+ {n:"Young Engineer",s:"Design thinking + entrepreneurship",a:"Prototype, test and defend a solution.",l:["Can You Trust the Reading?","Can We Predict Tomorrow? The Roof Weather Station","What Time Is It, Really? The Internet Clock","Keep the Room Cool: A Feedback Fan","Find a Problem Worth Solving","Cost It, Test It, Defend It","Mission Control: Plan a Safe Flight*","Pitch Day: Defend Your Own Robot"]}
+],
+cs: [
+ {n:"Byte Explorer",s:"Digital literacy + sequencing",a:"Use digital tools, sequencing and graphs.",l:["Meet Byte: Computer Parts, Input & Output","Mouse Skills: Point, Click & Drag","One Step at a Time: Sequencing","Count It, Chart It: Byte's Picture Graphs","Ask Byte, Then Test It","Capstone: Robo-Pup's Digital ID Card"]},
+ {n:"Byte Builder",s:"Pattern recognition + creativity",a:"Create pixel art, posters and ordered steps.",l:["Keyboard Friends: Type Robo-Pup's Name Tag","Robo-Recycler: Sort by a Rule, Sort by Examples","Say It Twice: Patterns, Loops & Blocks","Byte's Pixel Pictures: Pictures Made of Squares","Our Robot Poster: Canva & Safe Sharing","Byte Sends a Message: How Messages Travel","Capstone: Robo-Post Office Labels, Routes & Showcase"]},
+ {n:"Young Coder",s:"Logical thinking + problem solving",a:"Create games, documents and project posters.",l:["Byte Goes to Work: Documents That Last","Byte Draws with Blocks","Byte Makes Things Happen","Bye Bye Bugs","Byte's Poster Power: Design Basics","Ask Byte Nicely: Prompting ChatGPT","Capstone: Byte's Project Showcase"]},
+ {n:"Digital Maker",s:"Spatial reasoning + creativity",a:"Design 3D objects and explain ideas.",l:["A Short History of Byte","Slide Decks That Pop: PowerPoint, Blank and Designed","Shapes, Real and Digital","Tinkercad: Byte Goes 3D","Design, Print, Imagine","Byte the Science Buddy: ChatGPT for Curious Minds","Capstone: My 3D-Printed Idea"]},
+ {n:"App Creator",s:"Problem solving + design thinking",a:"Build apps that classify, remember and act.",l:["What's Really Inside Byte?","Byte Stays Safe: Passwords and Scams","Numbers That Talk: Excel and an Infographic","Byte Builds an App: App Inventor Basics","Teach Byte to See: My First AI App","An App With a Memory","Ask Byte Anything, Carefully","Capstone: Pitch Your App"]},
+ {n:"Web Developer",s:"Computational thinking + creativity",a:"Build and publish interactive websites.",l:["How the Web Really Works","Byte's First Web Page: HTML Elements","Building My Site: A Multi-Page Project","Making It Beautiful: CSS Basics","Layouts That Flex","Graphics for the Web: Inkscape and Favicons","Byte Comes Alive: JavaScript Basics","Going Live: Publishing on the School Server","Capstone: My Personal Website"]},
+ {n:"Python Programmer",s:"Logical reasoning + abstraction",a:"Create Python tools that save and use data.",l:["Byte Speaks Python","Byte Makes Choices","Byte Repeats Itself","Byte Organizes a Job: Functions","Byte's Filing Cabinet","Save Your Work Like a Pro: Git and Forgejo","ChatGPT: Prompting, Ethics and Limits","Capstone: A Python Tool With a Memory"]},
+ {n:"Game Developer",s:"Creativity + problem solving",a:"Develop a game with saved scores.",l:["Byte Thinks in Objects","Byte Opens a Window: Pygame Basics","Byte Reacts: Events and Collisions","Building Space Hunter: Player and Enemy","Building Space Hunter: Bullets, Lives and Score","Art for Your Game: AI and Krita Assets","Byte Remembers: Intro to Databases","Vibe Coding: Build With AI, Then Prove It","Capstone: Ship Your Game"]},
+ {n:"Software Engineer",s:"Analytical thinking + collaboration",a:"Build web apps and test AI models.",l:["Byte Talks to the World: APIs","Byte Goes Full-Stack: Python Web Apps with Flask","Data Byte Can Learn From: Pandas Basics","A Proper Database: SQL","Teach Byte to Decide: Intro to Machine Learning","Byte's Safety Net: Cybersecurity and Ethical Hacking Basics","Working Like a Team: Git, Branches and Pull Requests","Capstone: Smart Attendance with AI"]},
+ {n:"Tech Innovator",s:"Critical thinking + design thinking",a:"Research, prototype, deploy and defend.",l:["Byte Finds a Problem Worth Solving","Design Before You Build: Wireframes and Penpot Prototypes","Byte Under Attack: Security Testing Your Own Project","Byte in the Cloud: Deploying for Real","Generative AI, Responsibly","Cost It, Test It, Defend It","Careers Beyond the Code","Capstone: Tech Showcase"]}
+]};
+const ALT = {
+ robo:["a balloon-powered cart","a cardboard crane arm lifting a block","a treasure box with an alarm circuit","a model house with lights wired up","a traffic light on a breadboard","a line-following rover","a soccer-playing rover with a kicker","a plant with a moisture sensor and phone","a gate controlled by an RFID reader","a rooftop weather station"],
+ cs:["a laptop showing a Robo-Pup ID card","a pixel-art robot beside a paper grid","a block-coding game on a laptop","a 3D-designed phone stand","a phone app recognising a pencil","a personal website project on a laptop and phone","Python code on a laptop","a Space Hunter game on a laptop","an attendance app with a QR scan","an app prototype with paper wireframes"]
+};
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function band(g){ return g <= 4 ? 'none' : g <= 7 ? 'uno' : 'esp'; }
-const KEEP = {
-  none: 'No controller is needed. Every part is personal and the child keeps it, with the printed workbook.',
-  uno: 'The child keeps the everyday parts and the workbook. The Uno R3-compatible board with data cable can be shared 1 per 4, 1 per 2, or bought one each.',
-  esp: 'The child keeps the everyday parts and the workbook. The ESP32-WROOM board with data cable can be shared 1 per 4, 1 per 2, or bought one each, and a school computer runs the tools.'
-};
-let sel = 1;
-function tabs(){
-  $('#gtabs').innerHTML = GRADES.map(g => `<button class="gtab" role="tab" id="t${g.g}" aria-selected="${g.g === sel}" aria-controls="gpanel" data-g="${g.g}">${g.g}</button>`).join('');
-  $('#gtabs').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { sel = +b.dataset.g; tabs(); panel(); }));
+let subj = 'robo', gr = 1;
+function chips(){
+  $('#gchips').innerHTML = D[subj].map((_, i) => `<button type="button" class="gchip g${i+1}" aria-pressed="${i+1===gr}" aria-label="Grade ${i+1}" data-g="${i+1}">${i+1}</button>`).join('');
+  $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gr = +b.dataset.g; chips(); panel(); }));
 }
 function panel(){
-  const g = GRADES.find(x => x.g === sel);
-  $('#gpanel').setAttribute('aria-labelledby', 't' + sel);
-  $('#gpanel').innerHTML = `<div><span class="mono">Grade ${g.g} &middot; 40 sessions</span><h3>${esc(g.name)}</h3><p>${esc(g.outcome)}</p><div class="keeps"><b>What the child keeps</b>${esc(KEEP[band(g.g)])}</div></div>
-    <div><span class="mono">Eight chapters of five sessions</span><ol>${g.modules.map(m => `<li>${esc(m)}</li>`).join('')}</ol></div>`;
+  const x = D[subj][gr-1], label = subj === 'robo' ? 'Robotics' : 'Computer Science';
+  $('#gpanel').className = `gpanel g${gr}`;
+  $('#gpanel').innerHTML = `<div class="pic"><img src="/img/${subj}-g${gr}.jpg" width="480" height="480" alt="Project photo: ${esc(ALT[subj][gr-1])}"><span class="tag">${label} &middot; Grade ${gr}</span></div>
+  <div class="body"><div class="gn">Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills"><b>Skills:</b> ${esc(x.s)}</p>
+  <ol>${x.l.map((t,i) => { const opt = t.endsWith('*'); return `<li><i>${i+1}</i><span>${esc(opt ? t.slice(0,-1) : t)}${opt ? '<em>Optional</em>' : ''}</span></li>`; }).join('')}</ol>
+  <div class="apply"><b>APPLY</b>${esc(x.a)}</div></div>`;
 }
-tabs(); panel();
-
-// planner
-const st = { tier: 'explore', ratio: 4 };
-$('#pg').innerHTML = GRADES.map(g => `<option value="${g.g}">Grade ${g.g}: ${esc(g.name)}</option>`).join('');
-$('#pg').value = '6';
-function plan(){
-  const g = +$('#pg').value;
-  let n = Math.floor(+$('#pn').value); if (!(n >= 1)) n = 1; if (n > 2000) n = 2000;
-  const shared = g >= 5, sets = Math.ceil(n / st.ratio);
-  const ctrl = g <= 7 ? 'Uno R3-compatible controllers' : 'ESP32-WROOM controllers';
-  const rows = [[`Printed workbooks`, n], [`Personal kits of everyday parts`, n]];
-  rows.push(shared ? [ctrl, sets] : ['Controllers to share', 'None needed']);
-  $('#pout').innerHTML = rows.map(r => `<li><span>${r[0]}</span><b>${r[1]}</b></li>`).join('');
-  $('#pnote').textContent = shared
-    ? (st.tier === 'innovate' ? 'Innovate adds studio equipment, itemised in your quote.' : 'Explore covers the core workbench.') + ' The controller count rounds up, so five learners at 1 per 4 need two controllers.'
-    : 'Grades 1 to 4 have no shared controller, so the sharing choice does not change this order.' + (st.tier === 'innovate' ? ' Innovate adds expansion parts, itemised in your quote.' : '');
-  $('#plink').href = `https://aicoach.guru/robotics-orders?school=true&grade=${g}&students=${n}&ratio=${st.ratio}&tier=${st.tier}`;
-}
-document.querySelectorAll('#pt button').forEach(b => b.addEventListener('click', () => { st.tier = b.dataset.v; document.querySelectorAll('#pt button').forEach(x => x.setAttribute('aria-pressed', x === b)); plan(); }));
-document.querySelectorAll('#pr button').forEach(b => b.addEventListener('click', () => { st.ratio = +b.dataset.v; document.querySelectorAll('#pr button').forEach(x => x.setAttribute('aria-pressed', x === b)); plan(); }));
-$('#pg').addEventListener('change', plan); $('#pn').addEventListener('input', plan);
-plan();
+document.querySelectorAll('.subj button').forEach(b => b.addEventListener('click', () => { subj = b.dataset.s; document.querySelectorAll('.subj button').forEach(x => x.setAttribute('aria-pressed', x === b)); chips(); panel(); }));
+chips(); panel();
+const total = D.robo.concat(D.cs).reduce((a, g) => a + g.l.length, 0);
+$('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
 </script>
 </body>
 </html>
