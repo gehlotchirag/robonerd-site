@@ -143,8 +143,14 @@ details.ls[open]{border-color:var(--line)}
 details.ls summary{display:flex;align-items:center;gap:12px;padding:10px 0;min-height:48px;font:600 16.5px/1.35 'Open Sans',system-ui,sans-serif;color:var(--ink)}
 details.ls summary::after{width:26px;height:26px;font-size:18px;background:var(--cs);color:var(--c);margin-left:auto}
 details.ls .no{flex:none;font:800 14px var(--head);color:var(--c);min-width:22px}
+details.ls .lesson-thumb{flex:none;width:64px;height:64px;object-fit:cover;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+details.ls .lesson-title{flex:1;min-width:0;overflow-wrap:anywhere}
 details.ls .op{font:700 11px var(--head);background:var(--sky);color:var(--blue-d);border-radius:6px;padding:2px 7px;margin-left:8px;white-space:nowrap}
 details.ls .lb{padding:0 0 14px 34px}
+details.ls .lesson-detail{display:grid;grid-template-columns:160px minmax(0,1fr);gap:18px;align-items:start}
+details.ls .lesson-preview{margin:0}
+details.ls .lesson-preview img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+details.ls .lesson-preview figcaption{margin-top:6px;font-size:13px;line-height:1.4;color:var(--muted)}
 details.ls .lb p{margin:6px 0 0;padding:0;font-size:15.5px;color:var(--muted)}
 details.ls .lb ul{margin:0;padding-left:18px;font-size:15.5px;color:var(--ink)}
 details.ls .lb li{margin:2px 0}
@@ -303,6 +309,10 @@ footer .fine{flex-basis:100%;font-size:13px}
   .cert{padding:26px 20px}
   .gpanel .body{padding:24px 20px 22px}
   details.ls .lb{padding-left:0}
+  details.ls summary{gap:8px}
+  details.ls .lesson-thumb{width:56px;height:56px}
+  details.ls .lesson-detail{grid-template-columns:1fr;gap:14px}
+  details.ls .lesson-preview{max-width:180px}
   .exp{grid-template-columns:1fr}
   .tbc{grid-template-columns:1fr}
   .subj{display:flex}.subj button{flex:1;padding-inline:10px}
@@ -562,9 +572,11 @@ footer .fine{flex-basis:100%;font-size:13px}
 
 <script src="/curriculum.js"></script>
 <script src="/course-media.js"></script>
+<script src="/lesson-media.js"></script>
 <script>
 const D = window.CURR || {robo:[],cs:[]};
 const media = window.COURSE_MEDIA || {robo:[],cs:[],parts:{}};
+const lessonMedia = window.LESSON_MEDIA || {};
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let subj = 'robo', gr = 1;
@@ -573,8 +585,13 @@ function chips(){
   $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gr = +b.dataset.g; chips(); panel(); }));
 }
 function lesson(l, i){
+  const candidate = lessonMedia[subj]?.[gr]?.[l.t];
+  const image = candidate && candidate.build === l.b ? candidate : null;
+  const thumbnail = image ? `<img class="lesson-thumb" src="${esc(image.src)}" width="384" height="384" loading="lazy" decoding="async" alt="">` : '';
+  const preview = image ? `<figure class="lesson-preview"><img src="${esc(image.src)}" width="384" height="384" loading="lazy" decoding="async" alt="${esc(image.alt)}"><figcaption>Activity illustration</figcaption></figure>` : '';
   const body = (l.o && l.o.length ? `<b>Students will</b><ul>${l.o.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') + (l.b ? `<p><b>Build</b> &nbsp;${esc(l.b)}</p>` : '');
-  return `<details class="ls"><summary><span class="no">${i+1}</span><span>${esc(l.t)}${l.opt ? '<span class="op">Optional</span>' : ''}</span></summary><div class="lb">${body}</div></details>`;
+  const content = image ? `<div class="lesson-detail">${preview}<div>${body}</div></div>` : body;
+  return `<details class="ls"><summary><span class="no">${i+1}</span>${thumbnail}<span class="lesson-title">${esc(l.t)}${l.opt ? '<span class="op">Optional</span>' : ''}</span></summary><div class="lb">${content}</div></details>`;
 }
 function panel(){
   const x = D[subj][gr-1]; if (!x) return;
