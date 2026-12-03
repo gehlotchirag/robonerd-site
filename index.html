@@ -118,53 +118,29 @@ section.soft{background:var(--soft)}
 .gchip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
 .bands{display:flex;gap:10px;flex-wrap:wrap;font:700 13px var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
 .bands span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
-.gpanel{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
-.ghd{background:var(--cs);border-top:8px solid var(--c);padding:26px 30px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end;justify-content:space-between}
-.ghd .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
-.ghd h3{font-size:clamp(34px,4vw,48px);font-weight:800;margin:4px 0 6px}
-.ghd .skills{color:var(--ink);font-size:16.5px;margin:0}
-.ghd .apply{margin:12px 0 0;background:#fff;border-radius:12px;padding:10px 14px;font-weight:600;font-size:15.5px;display:inline-block}
-.ghd .apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
-.ghd .tools{display:flex;gap:8px;flex-wrap:wrap}
-.ghd .tools button{border:2px solid var(--c);background:#fff;color:var(--navy);border-radius:12px;padding:9px 16px;min-height:44px;font:700 14.5px var(--head);cursor:pointer}
-.ghd .tools button:hover{background:var(--c);color:#fff}
-.lessons{padding:14px 22px 24px}
-details.ls{border:1.5px solid var(--line);border-radius:18px;margin:10px 0;background:#fff;transition:border-color .15s}
-details.ls[open]{border-color:var(--c);box-shadow:0 14px 30px -24px rgba(10,42,94,.55)}
-details.ls summary{display:flex;align-items:center;gap:14px;padding:12px 18px 12px 14px;min-height:64px;font:700 18px/1.3 var(--head);color:var(--navy)}
-details.ls summary::after{background:var(--cs);color:var(--c)}
-details.ls .no{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--cs);color:var(--c);font:800 17px var(--head)}
-details.ls .tt{flex:1;min-width:0}
-details.ls .bd{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
-.pill{font:700 11.5px/1 var(--head);letter-spacing:.04em;border-radius:999px;padding:5px 9px;background:var(--soft);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
-.pill.ph{background:var(--yellow-soft);border-color:#F3DE9B;color:#7A5200}
-.pill.op{background:var(--sky);border-color:#C9DCF6;color:var(--blue-d)}
-.lb{padding:4px 22px 22px;display:grid;grid-template-columns:1fr;gap:18px}
-.lb.hasp{grid-template-columns:1.25fr .75fr;align-items:start}
-.lb h4{font:800 13px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin:16px 0 6px}
-.lb h4:first-child{margin-top:0}
-.lb p,details.ls .lb p{margin:0 0 8px;padding:0;font-size:16.5px;color:var(--ink)}
-.lb .topic{font-weight:600;color:var(--navy);font-size:17.5px}
-.lb ul,.lb ol{margin:0;padding-left:20px}
-.lb li{margin:3px 0;font-size:16px}
-.lb ol.lv{list-style:none;padding:0;display:grid;gap:8px}
-.lb ol.lv li{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:10px 12px;margin:0}
-.lb ol.lv b{flex:none;font:800 12px var(--head);letter-spacing:.06em;text-transform:uppercase;background:var(--c);color:#fff;border-radius:999px;padding:5px 10px;margin-top:1px}
-.lpic{margin:0;border-radius:20px;overflow:hidden;border:5px solid #fff;box-shadow:0 18px 36px -22px rgba(10,42,94,.6);background:var(--cs)}
-.lpic img{width:100%;aspect-ratio:1/1;object-fit:cover}
-.lpic figcaption{padding:10px 14px;font:700 13.5px var(--head);color:var(--navy);background:#fff}
-.lpic figcaption span{display:block;font:700 11.5px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
-.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}
-.cards2>div{background:var(--soft);border-radius:14px;padding:12px 14px;border-left:5px solid var(--c)}
-.cards2 h4{margin:0 0 3px}
-.cards2 p,details.ls .cards2 p{margin:0;padding:0;font-size:15.5px;color:var(--ink)}
-.cards2 .warn{background:#FFF1EE;border-left-color:#D6452E}
-.cards2 .warn h4{color:#B53420}
-.lb ul.tl,.tl{padding:0}
-.tl{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
-.tl li{background:var(--sky);color:var(--navy);border-radius:999px;padding:6px 12px;font:600 14px/1.3 var(--head);margin:0}
-.joinn{margin-top:10px;background:var(--yellow-soft);border-radius:14px;padding:12px 14px;font-size:15.5px}
-.joinn b{font:800 12px var(--head);letter-spacing:.1em;text-transform:uppercase;color:#7A5200;display:block;margin-bottom:2px}
+.gpanel{display:grid;grid-template-columns:.72fr 1.28fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(10,42,94,.5)}
+.gpanel .pic{position:relative;background:var(--cs);min-height:340px}
+.gpanel .pic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.gpanel .pic .tag{position:absolute;left:18px;top:18px;background:var(--c);color:#fff;font:800 14px var(--head);letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:999px}
+.gpanel .body{padding:34px 36px 30px;border-top:6px solid var(--c)}
+.gpanel .gn{font:700 14px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.gpanel h3{font-size:clamp(34px,4vw,46px);font-weight:800;margin:6px 0 6px}
+.gpanel .skills{color:var(--muted);font-size:16.5px;margin:0 0 14px}
+.gpanel .ls-list{margin:0}
+details.ls{border:0;border-bottom:1px dashed var(--line);border-radius:0;margin:0;background:none}
+details.ls:last-child{border-bottom:0}
+details.ls[open]{border-color:var(--line)}
+details.ls summary{display:flex;align-items:center;gap:12px;padding:10px 0;min-height:48px;font:600 16.5px/1.35 'Open Sans',system-ui,sans-serif;color:var(--ink)}
+details.ls summary::after{width:26px;height:26px;font-size:18px;background:var(--cs);color:var(--c);margin-left:auto}
+details.ls .no{flex:none;font:800 14px var(--head);color:var(--c);min-width:22px}
+details.ls .op{font:700 11px var(--head);background:var(--sky);color:var(--blue-d);border-radius:6px;padding:2px 7px;margin-left:8px;white-space:nowrap}
+details.ls .lb{padding:0 0 14px 34px}
+details.ls .lb p{margin:6px 0 0;padding:0;font-size:15.5px;color:var(--muted)}
+details.ls .lb ul{margin:0;padding-left:18px;font-size:15.5px;color:var(--ink)}
+details.ls .lb li{margin:2px 0}
+details.ls .lb b{color:var(--c);font:800 12px var(--head);letter-spacing:.08em;text-transform:uppercase}
+.apply{margin-top:16px;background:var(--cs);border-radius:14px;padding:12px 16px;font-weight:600}
+.apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
 .note{font-size:14px;color:var(--muted);margin-top:14px}
 .g1,.g4,.g6,.g9{--c:var(--green);--cs:var(--green-soft)}
 .g2,.g7{--c:var(--orange);--cs:var(--orange-soft)}
@@ -268,8 +244,7 @@ footer strong{color:var(--navy)}
 footer .fine{flex-basis:100%;font-size:13px}
 
 @media (max-width:1020px){
-  .hero .wrap,.hack,.founder,.contact,.cert,.two{grid-template-columns:1fr}
-  .lb.hasp{grid-template-columns:1fr}
+  .hero .wrap,.hack,.founder,.contact,.cert,.gpanel,.two{grid-template-columns:1fr}
   .why,.pillars{grid-template-columns:1fr 1fr}
   .more{grid-template-columns:1fr 1fr}
   .strip .wrap{grid-template-columns:1fr 1fr;gap:18px}
@@ -278,6 +253,7 @@ footer .fine{flex-basis:100%;font-size:13px}
   .hack .photo img{aspect-ratio:16/10}
   .founder .photo{max-width:420px}
   .bar nav a.hide-m{display:none}
+  .gpanel .pic{min-height:240px;aspect-ratio:16/10}
 }
 @media (max-width:640px){
   body{font-size:16.5px}
@@ -287,11 +263,8 @@ footer .fine{flex-basis:100%;font-size:13px}
   .brand small{display:none}
   .contact{padding:34px 22px;border-radius:24px}
   .cert{padding:26px 20px}
-  .ghd{padding:22px 20px}
-  .lessons{padding:8px 12px 18px}
-  .lb{padding:2px 14px 18px}
-  .cards2{grid-template-columns:1fr}
-  details.ls summary{font-size:16.5px;gap:10px;padding:10px 12px 10px 10px}
+  .gpanel .body{padding:24px 20px 22px}
+  details.ls .lb{padding-left:0}
   .exp{grid-template-columns:1fr}
   .tbc{grid-template-columns:1fr}
   .subj{display:flex}.subj button{flex:1;padding-inline:10px}
@@ -366,12 +339,12 @@ footer .fine{flex-basis:100%;font-size:13px}
 
 <section id="curriculum" class="soft">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Curriculum &middot; Grades 1&ndash;10</span><h2>See what every grade builds</h2><p>Pick a track and a grade, then open any lesson to see what students learn, the hands-on build, challenge levels and teacher tips. Grades 1&ndash;5 explore and build. Grades 6&ndash;10 create and innovate.</p></div>
+    <div class="head"><span class="eyebrow">Curriculum &middot; Grades 1&ndash;10</span><h2>See what every grade builds</h2><p>Pick a track and a grade, then tap a lesson to see what students will do. Grades 1&ndash;5 explore and build. Grades 6&ndash;10 create and innovate.</p></div>
     <div class="subj" role="group" aria-label="Track"><button type="button" data-s="robo" aria-pressed="true">Robotics</button><button type="button" data-s="cs" aria-pressed="false">Computer Science</button></div>
     <div class="gchips" id="gchips" role="group" aria-label="Grade"></div>
     <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
     <div class="gpanel" id="gpanel" aria-live="polite"></div>
-    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. The photo on each grade shows its featured project and is illustrative.</p>
+    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. Project photos are illustrative.</p>
   </div>
 </section>
 
@@ -524,32 +497,17 @@ function chips(){
   $('#gchips').innerHTML = D[subj].map((_, i) => `<button type="button" class="gchip g${i+1}" aria-pressed="${i+1===gr}" aria-label="Grade ${i+1}" data-g="${i+1}">${i+1}</button>`).join('');
   $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gr = +b.dataset.g; chips(); panel(); }));
 }
-const list = a => a && a.length ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-function lesson(l, i, x){
-  const open = l.photo ? ' open' : '';
-  const sess = l.sessions ? `<span class="pill">${l.sessions} session${l.sessions>1?'s':''}</span>` : '';
-  const left = [
-    l.topic ? `<p class="topic">${esc(l.topic)}</p>` : '',
-    l.obj && l.obj.length ? `<h4>Students will</h4>${list(l.obj)}` : '',
-    l.build ? `<h4>Hands-on build</h4><p>${esc(l.build)}</p>` : '',
-    l.lvl && l.lvl.length ? `<h4>Challenge levels</h4><ol class="lv">${l.lvl.map((t,k) => `<li><b>Level ${k+1}</b><span>${esc(t)}</span></li>`).join('')}</ol>` : ''
-  ].join('');
-  const card = (h, t, cls) => t ? `<div class="${cls||''}"><h4>${h}</h4><p>${esc(t)}</p></div>` : '';
-  const cards = card('Real-life link', l.real) + card('Idea as a story', l.story) + card('If it goes wrong', l.fix) + card('Reflect', l.reflect) + card('Safety', l.safe, 'warn');
-  const pic = l.photo ? `<figure class="lpic"><img src="${l.photo}" width="480" height="480" loading="lazy" alt="Featured project photo for ${esc(l.t)}"><figcaption><span>Featured project</span>${esc(l.t)}</figcaption></figure>` : '';
-  const tools = l.tools && l.tools.length ? `<h4>Tools and materials</h4><ul class="tl">${l.tools.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
-  const join = l.join ? `<div class="joinn"><b>How robotics and computer science join here</b>${esc(l.join)}</div>` : '';
-  return `<details class="ls"${open}><summary><span class="no">${i+1}</span><span class="tt">${esc(l.t)}<span class="bd">${l.opt ? '<span class="pill op">Optional</span>' : ''}${l.photo ? '<span class="pill ph">Featured project</span>' : ''}${sess}</span></span></summary>
-  <div class="lb${l.photo ? ' hasp' : ''}"><div>${left}${cards ? `<div class="cards2">${cards}</div>` : ''}${tools}${join}</div>${pic}</div></details>`;
+function lesson(l, i){
+  const body = (l.o && l.o.length ? `<b>Students will</b><ul>${l.o.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') + (l.b ? `<p><b>Build</b> &nbsp;${esc(l.b)}</p>` : '');
+  return `<details class="ls"><summary><span class="no">${i+1}</span><span>${esc(l.t)}${l.opt ? '<span class="op">Optional</span>' : ''}</span></summary><div class="lb">${body}</div></details>`;
 }
 function panel(){
   const x = D[subj][gr-1]; if (!x) return;
   const label = subj === 'robo' ? 'Robotics' : 'Computer Science';
   $('#gpanel').className = `gpanel g${gr}`;
-  $('#gpanel').innerHTML = `<div class="ghd"><div><div class="gn">${label} &middot; Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills"><b>Skills:</b> ${esc(x.s)}</p><p class="apply"><b>APPLY</b>${esc(x.a)}</p></div>
-  <div class="tools"><button type="button" data-a="open">Expand all</button><button type="button" data-a="close">Collapse all</button></div></div>
-  <div class="lessons">${x.l.map((l, i) => lesson(l, i, x)).join('')}</div>`;
-  $('#gpanel').querySelectorAll('.tools button').forEach(b => b.addEventListener('click', () => $('#gpanel').querySelectorAll('details.ls').forEach(d => { d.open = b.dataset.a === 'open'; })));
+  $('#gpanel').innerHTML = `<div class="pic"><img src="/img/${subj}-g${gr}.jpg" width="480" height="480" alt="Featured project photo for ${label} Grade ${gr}"><span class="tag">${label} &middot; Grade ${gr}</span></div>
+  <div class="body"><div class="gn">Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills">${esc(x.s)}</p>
+  <div class="ls-list">${x.l.map(lesson).join('')}</div><div class="apply"><b>APPLY</b>${esc(x.a)}</div></div>`;
 }
 document.querySelectorAll('.subj button').forEach(b => b.addEventListener('click', () => { subj = b.dataset.s; document.querySelectorAll('.subj button').forEach(x => x.setAttribute('aria-pressed', x === b)); chips(); panel(); }));
 chips(); panel();
