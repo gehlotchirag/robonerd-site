@@ -806,8 +806,8 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Take the Wheel: A Remote-Controlled Rover. Grade: 7. Build: Build a remote-controlled rover. Outcomes: Send commands from a remote; Map each button to an action; Steer and change speed. Specific scene: A two-wheel rover beside a small infrared remote, with arrows on the test mat showing forward, reverse and turns.\nHardware correction: the rover must use a BLUE Arduino UNO controller with its large black USB socket and long black header strips. No micro:bit, no 5x5 LED matrix, no gold circular edge pads. Retain the infrared remote and direction arrows.",
       "refinement": "Hardware correction: the rover must use a BLUE Arduino UNO controller with its large black USB socket and long black header strips. No micro:bit, no 5x5 LED matrix, no gold circular edge pads. Retain the infrared remote and direction arrows.",
-      "status": "pending",
-      "pendingReason": "Final visual refinement deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "robo-7-3",
@@ -821,13 +821,13 @@
         "Keep failed runs",
         "Compare fairly"
       ],
-      "alt": "A student racing rover on an oval tape track beside a stopwatch and a paper results table with FIVE lap entries",
+      "alt": "A student racing rover on an oval tape track beside a stopwatch and a paper results table with five lap entries",
       "file": "img/lessons/robo-7-3.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Race Day: Build the Racer. Grade: 7. Build: Build the racer and time five laps. Outcomes: Control the conditions of a test; Keep failed runs; Compare fairly. Specific scene: A student racing rover on an oval tape track beside a stopwatch and a paper results table with FIVE lap entries.\nHardware correction: the racer must use a BLUE Arduino UNO controller with its large black USB socket and long black header strips. No micro:bit or 5x5 LED matrix. Keep the oval track, stopwatch and five-lap results.",
       "refinement": "Hardware correction: the racer must use a BLUE Arduino UNO controller with its large black USB socket and long black header strips. No micro:bit or 5x5 LED matrix. Keep the oval track, stopwatch and five-lap results.",
-      "status": "pending",
-      "pendingReason": "Final visual refinement deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "robo-7-4",
@@ -1587,8 +1587,8 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Capstone: Robo-Post Office Labels, Routes & Showcase. Grade: 2. Build: Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter splits metal and not-metal, and the route is written as a loop. Outcomes: Write the delivery route as a short loop (for example \"repeat 2 times: lift, sort\"); Present the poster and the typed lab notebook to the class in 3 steps; Type address labels for the parcels, as in the network game. Specific scene: A miniature post-office showcase with printed parcel labels, looped route arrows, pulley lift and magnetic sorting trays beside a laptop label document.\nUse a very simple Grade 2 craft post office made from cardboard, craft sticks and string with a hand-pulled pulley lift and handheld bar magnet sorter. No Lego, no motors, no controllers, no electronic circuit. Keep the laptop address-label document and paper route and showcase plan prominent.",
       "refinement": "Use a very simple Grade 2 craft post office made from cardboard, craft sticks and string with a hand-pulled pulley lift and handheld bar magnet sorter. No Lego, no motors, no controllers, no electronic circuit. Keep the laptop address-label document and paper route and showcase plan prominent.",
-      "status": "pending",
-      "pendingReason": "Final visual refinement deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-3-1",
@@ -1620,13 +1620,13 @@
         "Combine shapes into a simple pattern",
         "Predict what a short block program will draw before running it"
       ],
-      "alt": "A laptop block-coding PEN workspace showing a square and a flower-like geometric pattern made of SIX repeated rotated squares; no cat-game substitution",
+      "alt": "A laptop block-coding pen workspace showing a square and a flower-like geometric pattern made of six repeated rotated squares",
       "file": "img/lessons/cs-3-2.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Draws with Blocks. Grade: 3. Build: Use PictoBlox's Pen blocks to draw a square, then a flower pattern made of 6 repeated squares turned at an angle. Outcomes: Use a repeat block to draw a square without repeating code by hand; Combine shapes into a simple pattern; Predict what a short block program will draw before running it. Specific scene: A laptop block-coding PEN workspace showing a square and a flower-like geometric pattern made of SIX repeated rotated squares; no cat-game substitution.\nCritical geometry: show SIX overlapping SQUARE outlines, each square has four straight equal sides and four right-angle corners, rotated 60 degrees from the last around a shared corner. This is not a flower with five pentagonal petals. On screen show a separate plain square and the six-square rotation pattern, with repeat 6 and turn 60 degree blocks.",
       "refinement": "Critical geometry: show SIX overlapping SQUARE outlines, each square has four straight equal sides and four right-angle corners, rotated 60 degrees from the last around a shared corner. This is not a flower with five pentagonal petals. On screen show a separate plain square and the six-square rotation pattern, with repeat 6 and turn 60 degree blocks.",
-      "status": "pending",
-      "pendingReason": "Final visual refinement deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-3-3",
@@ -1874,13 +1874,13 @@
         "Spot 3 warning signs of a phishing message",
         "Explain why the same password should never be reused everywhere"
       ],
-      "alt": "Eight mock message cards sorted into two groups marked Safe and Phishing beside a password-creation worksheet using initials of a silly sentence; no real credentials",
+      "alt": "Eight mock message cards sorted into two groups marked Safe and Phishing beside a password-creation worksheet using initials of a silly sentence",
       "file": "img/lessons/cs-5-2.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Stays Safe: Passwords and Scams. Grade: 5. Build: Create one strong password using the \"first letters of a silly sentence\" trick, then sort 8 real-looking messages into \"safe\" and \"phishing\". Outcomes: Build a strong password using a memorable sentence trick; Spot 3 warning signs of a phishing message; Explain why the same password should never be reused everywhere. Specific scene: Eight mock message cards sorted into two groups marked Safe and Phishing beside a password-creation worksheet using initials of a silly sentence; no real credentials.\nUse EXACTLY EIGHT message cards laid out clearly as two columns of FOUR cards: four Safe and four Phishing. Beside them show a silly-sentence password worksheet with the long sentence 'Every Sunday My Purple Robot Eats Seven Sweet Mangoes Before Nine!' and resulting password 'ESMPRE7SMB9!'. Do not label any short or 7-character password as strong. No actual personal data.",
       "refinement": "Use EXACTLY EIGHT message cards laid out clearly as two columns of FOUR cards: four Safe and four Phishing. Beside them show a silly-sentence password worksheet with the long sentence 'Every Sunday My Purple Robot Eats Seven Sweet Mangoes Before Nine!' and resulting password 'ESMPRE7SMB9!'. Do not label any short or 7-character password as strong. No actual personal data.",
-      "status": "pending",
-      "pendingReason": "Final visual refinement deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-5-3",
@@ -2437,9 +2437,10 @@
       "alt": "A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist",
       "file": "img/lessons/cs-8-8.jpg",
       "reuse": null,
-      "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Vibe Coding: Build With AI, Then Prove It. Grade: 8. Build: Ask an AI assistant in VS Code to add one feature to Space Hunter (a shield or a power-up), then prove it works with your own checks and fix anything it got wrong. Outcomes: Describe a small game feature clearly enough for an AI assistant to write it; Write 3 tests or checks that prove the AI's code really works; Explain every line of the accepted code in your own words, and credit the AI honestly. Specific scene: A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Vibe Coding: Build With AI, Then Prove It. Grade: 8. Build: Ask an AI assistant in VS Code to add one feature to Space Hunter (a shield or a power-up), then prove it works with your own checks and fix anything it got wrong. Outcomes: Describe a small game feature clearly enough for an AI assistant to write it; Write 3 tests or checks that prove the AI's code really works; Explain every line of the accepted code in your own words, and credit the AI honestly. Specific scene: A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist.\nCorrect the software language to Python and Pygame: this Grade 8 Space Hunter course is entirely Python, not JavaScript. The code editor file must be game.py and the feature should show Python syntax: shield_active = True, shield_time = pygame.time.get_ticks(), and a five-second expiry using elapsed milliseconds. Remove all JavaScript, JS filename tabs, package.json and the JavaScript book. Keep the spaceship game with a blue shield and the three physical handwritten feature checks. Keep the same photorealistic classroom desk and close framing.",
+      "status": "ready",
+      "refinement": "Correct the software language to Python and Pygame: this Grade 8 Space Hunter course is entirely Python, not JavaScript. The code editor file must be game.py and the feature should show Python syntax: shield_active = True, shield_time = pygame.time.get_ticks(), and a five-second expiry using elapsed milliseconds. Remove all JavaScript, JS filename tabs, package.json and the JavaScript book. Keep the spaceship game with a blue shield and the three physical handwritten feature checks. Keep the same photorealistic classroom desk and close framing.",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-8-9",
@@ -2493,8 +2494,8 @@
       "file": "img/lessons/cs-9-2.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Goes Full-Stack: Python Web Apps with Flask. Grade: 9. Build: Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page. Outcomes: Set up a Flask app with at least 2 routes; Render dynamic data into an HTML page using a template; Accept form input from a web page and respond with it. Specific scene: A laptop browser with a simple name-entry form and a second personalised welcome page, beside a compact Flask route diagram.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-9-3",
@@ -2512,8 +2513,8 @@
       "file": "img/lessons/cs-9-3.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Data Byte Can Learn From: Pandas Basics. Grade: 9. Build: Load a real dataset (such as school attendance or India’s state-wise population), clean it, summarise it, and chart one insight. Outcomes: Load a CSV file into a pandas DataFrame; Filter, sort and summarise columns of data; Draw a basic chart from the summarised data. Specific scene: A laptop data analysis notebook showing a CSV table, cleaned data and a bar chart of anonymised school attendance.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-9-4",
@@ -2527,12 +2528,12 @@
         "Write SELECT queries with WHERE, ORDER BY and a JOIN",
         "Explain why storing data in two related tables avoids repeating information"
       ],
-      "alt": "A laptop SQL workspace with TWO related tables for fictional students and marks linked by student ID, beside a sorted query result table",
+      "alt": "A laptop SQL workspace with two related tables for fictional students and marks linked by student ID, beside a sorted query result table",
       "file": "img/lessons/cs-9-4.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: A Proper Database: SQL. Grade: 9. Build: Design a small school database with a students table and a marks table, linked by a student ID, then query the top-scoring students by subject. Outcomes: Design two related tables (for example, students and their marks) with a shared key; Write SELECT queries with WHERE, ORDER BY and a JOIN; Explain why storing data in two related tables avoids repeating information. Specific scene: A laptop SQL workspace with TWO related tables for fictional students and marks linked by student ID, beside a sorted query result table.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-9-5",
@@ -2550,8 +2551,8 @@
       "file": "img/lessons/cs-9-5.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Teach Byte to Decide: Intro to Machine Learning. Grade: 9. Build: Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy. Outcomes: Explain, in plain language, how a classifier learns from labelled examples; Train a simple classifier (for example, on the classic iris flower dataset) using scikit-learn; Measure how accurate the trained model is on new, unseen data. Specific scene: A laptop machine-learning notebook with a small labelled iris-flower dataset, separate training and test points and an accuracy chart.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-9-6",
@@ -2583,12 +2584,12 @@
         "Open a pull request and review a partner’s code",
         "Resolve a simple merge conflict when two people edit the same line"
       ],
-      "alt": "Two laptops at a shared school desk showing separate Git branches, a pull request review and a merge view for a shared project, with no real personal data",
+      "alt": "Two laptops at a shared school desk showing separate Git branches, a pull request review and a merge view for a shared project",
       "file": "img/lessons/cs-9-7.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Working Like a Team: Git, Branches and Pull Requests. Grade: 9. Build: In pairs, each build a different feature on a separate branch of the same shared project, open pull requests, review each other’s code, and merge, resolving one conflict. Outcomes: Work with a partner on the same repository (school Forgejo, or GitHub for students 13+) using separate branches; Open a pull request and review a partner’s code; Resolve a simple merge conflict when two people edit the same line. Specific scene: Two laptops at a shared school desk showing separate Git branches, a pull request review and a merge view for a shared project, with no real personal data.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-9-8",
@@ -2620,12 +2621,12 @@
         "Turn a vague complaint into a clear, testable requirement",
         "Choose one problem to solve as this year’s capstone project"
       ],
-      "alt": "A project-research notebook with two interview note cards and exactly three prioritised software requirements beside a laptop",
+      "alt": "A project-research notebook with two interview note cards and three prioritised software requirements beside a laptop",
       "file": "img/lessons/cs-10-1.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Finds a Problem Worth Solving. Grade: 10. Build: Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help. Outcomes: Interview 2 people about a real, specific problem they face; Turn a vague complaint into a clear, testable requirement; Choose one problem to solve as this year’s capstone project. Specific scene: A project-research notebook with two interview note cards and exactly three prioritised software requirements beside a laptop.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-10-2",
@@ -2661,8 +2662,8 @@
       "file": "img/lessons/cs-10-3.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Under Attack: Security Testing Your Own Project. Grade: 10. Build: Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found. Outcomes: Check the capstone project’s forms for basic input validation; Test for and fix one SQL-injection-style weakness, if a database is used; Make sure no password or API key is stored in plain text in the project. Specific scene: A laptop student web app beside a security checklist covering input validation, database queries and secret handling, with corrected fields highlighted.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-10-4",
@@ -2680,8 +2681,8 @@
       "file": "img/lessons/cs-10-4.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte in the Cloud: Deploying for Real. Grade: 10. Build: Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link. Outcomes: Prepare a Flask (or static) project for deployment; Deploy it to a free hosting service so it has a public URL; Explain, simply, what an environment variable is and why secrets should never be hard-coded. Specific scene: A laptop deployment dashboard with a successful status beside a browser showing the same finished Flask app at a fictional public URL.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-10-5",
@@ -2695,12 +2696,13 @@
         "Describe what a deepfake is and one way to spot one",
         "State, in simple terms, what India’s data protection law expects from an app that collects personal data"
       ],
-      "alt": "A classroom presentation about a labelled synthetic-media example and AI bias beside a data-collection worksheet with unnecessary fields crossed out; no real people or fabricated news",
+      "alt": "A laptop presentation about the Gender Shades AI-bias study beside a privacy-review worksheet with unnecessary data fields crossed out",
       "file": "img/lessons/cs-10-5.jpg",
       "reuse": null,
-      "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Generative AI, Responsibly. Grade: 10. Build: Research and present one real case study of AI bias or a deepfake, then review the capstone project’s own data collection against basic privacy principles. Outcomes: Explain, with a real example, how AI training data can produce a biased result; Describe what a deepfake is and one way to spot one; State, in simple terms, what India’s data protection law expects from an app that collects personal data. Specific scene: A classroom presentation about a labelled synthetic-media example and AI bias beside a data-collection worksheet with unnecessary fields crossed out; no real people or fabricated news.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Generative AI, Responsibly. Grade: 10. Build: Research and present one real case study of AI bias or a deepfake, then review the capstone project’s own data collection against basic privacy principles. Outcomes: Explain, with a real example, how AI training data can produce a biased result; Describe what a deepfake is and one way to spot one; State, in simple terms, what India’s data protection law expects from an app that collects personal data. Specific scene: A classroom presentation about a labelled synthetic-media example and AI bias beside a data-collection worksheet with unnecessary fields crossed out; no real people or fabricated news.\nFor the real AI-bias case study, show a student presentation slide titled 'Gender Shades (2018)' with the names 'Buolamwini & Gebru' and two short notes: 'Uneven dataset representation' and 'Uneven error rates'. Source: https://proceedings.mlr.press/v81/buolamwini18a.html. Show a privacy-review worksheet beside the laptop with unnecessary fields crossed out. Do not invent an incident or numerical results; no identifiable faces, no laws or legal claims on screen. Omit the generic synthetic-media example so the real case study stays the focus.",
+      "status": "ready",
+      "source": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-10-6",
@@ -2732,12 +2734,12 @@
         "Build a simple portfolio page (a website, or a Codeberg/GitHub profile) showcasing 2-3 of this year's projects",
         "Answer one mock interview question about a project, clearly and honestly"
       ],
-      "alt": "A laptop one-page student portfolio showing THREE project cards beside a notebook of career paths and mock-interview project notes",
+      "alt": "A laptop one-page student portfolio showing three project cards beside a notebook of career paths and mock-interview project notes",
       "file": "img/lessons/cs-10-7.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Careers Beyond the Code. Grade: 10. Build: Build a one-page portfolio (a simple website, or a Codeberg or GitHub profile README) showcasing 2-3 best projects from the last few years, and practise explaining one in a mock interview. Outcomes: Name 4 different career paths that use computer science (not only \"software developer\"); Build a simple portfolio page (a website, or a Codeberg/GitHub profile) showcasing 2-3 of this year's projects; Answer one mock interview question about a project, clearly and honestly. Specific scene: A laptop one-page student portfolio showing THREE project cards beside a notebook of career paths and mock-interview project notes.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     },
     {
       "id": "cs-10-8",
@@ -2755,8 +2757,8 @@
       "file": "img/lessons/cs-10-8.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Capstone: Tech Showcase. Grade: 10. Build: Present the finished, deployed capstone project to an audience (parents, teachers or another class), live, with a 2-minute pitch and open questions. Outcomes: Demonstrate a deployed, working project live to an audience; Present the problem, the design choices and the evidence for them; Answer unscripted questions from judges or classmates. Specific scene: A school showcase table with a laptop running a finished student web app, a simple problem-solution poster and a two-minute presentation timer.",
-      "status": "pending",
-      "pendingReason": "Image generation deferred for the demo release."
+      "status": "ready",
+      "completedOn": "2026-12-06"
     }
   ]
 }
