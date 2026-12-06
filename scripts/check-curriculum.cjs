@@ -10,7 +10,10 @@ for (const [track, grades] of Object.entries(curriculum)) {
   assert.equal(grades.length, 10);
   for (const [index, grade] of grades.entries()) {
     assert(grade.readiness.length > 40 && grade.connection.length > 40);
+    let reachedOptional = false;
     for (const [order, lesson] of grade.l.entries()) {
+      if (lesson.opt) reachedOptional = true;
+      else assert(!reachedOptional, `${track} grade ${index + 1}: core chapter follows an optional extension`);
       assert(!units.has(lesson.id), `Duplicate lesson ${lesson.id}`);
       assert(lesson.id.startsWith(`${track}-${index + 1}-`));
       assert(lesson.t && lesson.b && lesson.o.length === 3);
