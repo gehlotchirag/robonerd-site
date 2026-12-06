@@ -1,5 +1,5 @@
 {
-  "source_commit": "35307065f1bec4ea3b321065694c87124eb9eddd",
+  "source_commit": "65383777e41df136f4603024217b2ad7a3bb7809",
   "curriculum": {
     "robo": [
       {
@@ -8,13 +8,13 @@
         "a": "Explore movement, forces and structures.",
         "l": [
           {
-            "t": "Meet Robo-Pup: Sense, Think, Act",
+            "t": "Meet Robots: Sense, Think, Act",
             "o": [
-              "Say that a robot senses, thinks and acts, using Robo-Pup as the example",
+              "Say that a robot senses, thinks and acts, using the paper robot as a model",
               "Sort 8 machines into robot or not a robot",
               "Follow the kit safety rules: small parts, magnets, careful hands"
             ],
-            "b": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+            "b": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse.",
             "id": "robo-1-1",
             "periods": 2,
             "skills": [
@@ -24,7 +24,7 @@
             "shared": "g1-puppy"
           },
           {
-            "t": "Can Robo-Pup Pull the Toy Cart?",
+            "t": "Pushes, Pulls and Wheels",
             "o": [
               "Say that a push or a pull makes things move, stop or turn",
               "Compare pulling a cart with and without wheels",
@@ -70,13 +70,13 @@
             "shared": "g1-maze"
           },
           {
-            "t": "Directions for Robo-Pup",
+            "t": "Follow the Arrows",
             "o": [
               "Use forward, turn left and turn right to describe a path on a grid",
-              "Give Robo-Pup a one-step route and check it",
+              "Give your partner a one-step route and check it",
               "Plan a longer route and test it"
             ],
-            "b": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+            "b": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
             "id": "robo-1-5",
             "periods": 2,
             "skills": [
@@ -86,7 +86,7 @@
             "shared": "g1-route"
           },
           {
-            "t": "A Bridge for Robo-Pup: Strong Shapes",
+            "t": "Build a Strong Paper Bridge",
             "o": [
               "Show that a folded (zig-zag) sheet carries more than a flat sheet",
               "Roll paper tubes into pillars that hold up a book",
@@ -101,7 +101,7 @@
             ]
           },
           {
-            "t": "Zoom, Robo-Pup! Balloon & Rubber-Band Power",
+            "t": "Balloon and Rubber-Band Cars",
             "o": [
               "Say that an inflated balloon and a stretched rubber band store energy that can move a car",
               "Build a balloon car and a rubber-band car",
@@ -116,7 +116,7 @@
             ]
           },
           {
-            "t": "Capstone: Robo-Pup's Delivery Day",
+            "t": "Capstone: Delivery Car Challenge",
             "o": [
               "Plan, build and test a rubber-band delivery car",
               "Carry a light load across the room and make one improvement",
@@ -134,7 +134,7 @@
           }
         ],
         "readiness": "No prior coding needed. Practise taking turns, following picture steps and handling small parts with an adult.",
-        "connection": "Teach the shared puppy, maze, route and delivery project once with the CS activities. Collect race results for the CS picture graph."
+        "connection": "Teach the shared paper-model, maze, route and delivery project once with the CS activities. Collect race results for the CS picture graph."
       },
       {
         "n": "Little Builder",
@@ -188,7 +188,7 @@
             ]
           },
           {
-            "t": "Robo-Pup's Air Arm: Squeeze to Lift",
+            "t": "An Air-Powered Arm: Squeeze to Lift",
             "o": [
               "Push one syringe and watch the other move, and say what carried the push",
               "Build a card platform lifted by air",
@@ -275,7 +275,7 @@
             ]
           },
           {
-            "t": "Who Powers Robo-Pup? Sun, Hand or Battery",
+            "t": "What Powers a Machine? Sun, Hand or Battery",
             "o": [
               "Move a motor with light",
               "Make electricity by turning a motor",
@@ -496,7 +496,7 @@
             ]
           },
           {
-            "t": "Traffic Light for Robo-Pup's Road",
+            "t": "Build a Traffic Light",
             "o": [
               "Wire three LEDs safely with a resistor on each output",
               "Trace a sequence of light states before running the program",
@@ -1273,18 +1273,18 @@
     ],
     "cs": [
       {
-        "n": "Byte Explorer",
+        "n": "Computer Explorer",
         "s": "Digital literacy + sequencing",
         "a": "Use digital tools, sequencing and graphs.",
         "l": [
           {
-            "t": "Meet Byte: Computer Parts, Input & Output",
+            "t": "Meet the Computer: Parts, Input and Output",
             "o": [
               "Point to the screen, keyboard, mouse and the box that thinks",
-              "Say that the computer is the thinking part, and Byte is the brain's name in our story",
+              "Say that a processor follows instructions inside a computer",
               "Say one safe-hands rule for using a computer"
             ],
-            "b": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+            "b": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse.",
             "id": "cs-1-1",
             "periods": 2,
             "skills": [
@@ -1316,7 +1316,7 @@
               "Spot a missing step in a sequence",
               "Give a friend 3 clear steps and see where it goes wrong"
             ],
-            "b": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+            "b": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
             "id": "cs-1-3",
             "periods": 2,
             "skills": [
@@ -1326,7 +1326,7 @@
             "shared": "g1-route"
           },
           {
-            "t": "Count It, Chart It: Byte's Picture Graphs",
+            "t": "Count It, Chart It: Picture Graphs",
             "o": [
               "Make tally marks to count answers to a class question",
               "Turn a tally into a picture graph with one picture for each answer",
@@ -1340,7 +1340,7 @@
             ]
           },
           {
-            "t": "Ask Byte, Then Test It",
+            "t": "Ask, Then Check: Exploring AI",
             "o": [
               "Say that an AI chat is a computer program, not a living friend",
               "Watch the teacher ask one safe question and read the answer",
@@ -1355,7 +1355,7 @@
             ]
           },
           {
-            "t": "Capstone: Robo-Pup's Digital ID Card",
+            "t": "Capstone: My Robot's Digital ID Card",
             "o": [
               "Draw a robot ID card (name, job, picture) in a simple paint app",
               "Save the card and show it",
@@ -1374,18 +1374,18 @@
         "connection": "Use the robotics race and maze as the data and context. Shared activities count once in the combined timetable."
       },
       {
-        "n": "Byte Builder",
+        "n": "Digital Builder",
         "s": "Pattern recognition + creativity",
         "a": "Create pixel art, posters and ordered steps.",
         "l": [
           {
-            "t": "Keyboard Friends: Type Robo-Pup's Name Tag",
+            "t": "Keyboard Practice: Start a Robot Notebook",
             "o": [
               "Find the letters of your name and use space, shift and backspace",
-              "Type your full name and one sentence about your Robo-Pup",
+              "Type a name for your paper robot and one sentence about it",
               "Start a typed lab notebook: one sentence after every build"
             ],
-            "b": "Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook.",
+            "b": "Type \"My robot is called ___. It can ___.\" and save it as the first page of the lab notebook.",
             "id": "cs-2-1",
             "periods": 2,
             "skills": [
@@ -1412,10 +1412,10 @@
             "t": "Say It Twice: Patterns, Loops & Blocks",
             "o": [
               "Write a loop as \"repeat 4 times: step, clap, turn\"",
-              "Snap together move and turn blocks to guide Byte through a maze",
+              "Snap together move and turn blocks to guide the on-screen character through a maze",
               "Use a loop block for a repeated corridor and fix one wrong block"
             ],
-            "b": "Build a tile pattern, act it out as a loop dance, then guide Byte through a three-maze block puzzle where the last maze needs a loop block.",
+            "b": "Build a tile pattern, act it out as a loop dance, then guide the on-screen character through a three-maze block puzzle where the last maze needs a loop block.",
             "id": "cs-2-3",
             "periods": 3,
             "skills": [
@@ -1424,13 +1424,13 @@
             ]
           },
           {
-            "t": "Byte's Pixel Pictures: Pictures Made of Squares",
+            "t": "Pixel Pictures: Pictures Made of Squares",
             "o": [
               "Zoom into a screen picture and see that it is made of squares",
               "Colour a 5 x 5 picture from a row-by-row colour code",
               "Write a code for your own picture so a partner can rebuild it"
             ],
-            "b": "A pixel Robo-Pup: first coloured on squared paper from a code, then drawn on screen.",
+            "b": "A pixel robot: first coloured on squared paper from a code, then drawn on screen.",
             "id": "cs-2-4",
             "periods": 2,
             "skills": [
@@ -1454,7 +1454,7 @@
             ]
           },
           {
-            "t": "Byte Sends a Message: How Messages Travel",
+            "t": "How Messages Travel",
             "o": [
               "Say that a network is computers joined together",
               "Deliver a message by its address in a class network game",
@@ -1494,7 +1494,7 @@
         "a": "Create games, documents and project posters.",
         "l": [
           {
-            "t": "Byte Goes to Work: Documents That Last",
+            "t": "Create and Save a Document",
             "o": [
               "Format text with bold, size and colour for a reason, not just decoration",
               "Insert and resize a picture inside a document",
@@ -1509,7 +1509,7 @@
             ]
           },
           {
-            "t": "Byte Draws with Blocks",
+            "t": "Draw with Coding Blocks",
             "o": [
               "Use a repeat block to draw a square without repeating code by hand",
               "Combine shapes into a simple pattern",
@@ -1524,7 +1524,7 @@
             ]
           },
           {
-            "t": "Byte Makes Things Happen",
+            "t": "Events in Action: Build a Catch Game",
             "o": [
               "Explain that an event is something that triggers code to run",
               "Use a key-press event to move a character",
@@ -1553,7 +1553,7 @@
             ]
           },
           {
-            "t": "Byte's Poster Power: Design Basics",
+            "t": "Poster Power: Design Basics",
             "o": [
               "Choose a template suited to the message",
               "Combine text, icons and a photo with good spacing",
@@ -1568,7 +1568,7 @@
             ]
           },
           {
-            "t": "Ask Byte Nicely: Prompting ChatGPT",
+            "t": "Ask Clearly: Prompting ChatGPT",
             "o": [
               "Suggest a clear, specific prompt instead of a vague one, which the teacher types",
               "Use AI to explore a science topic and compare its answer with a trusted source",
@@ -1583,7 +1583,7 @@
             ]
           },
           {
-            "t": "Capstone: Byte's Project Showcase",
+            "t": "Capstone: My Project Showcase",
             "o": [
               "Finish a block-coding pattern project",
               "Design a PowerPoint poster explaining how it works",
@@ -1608,7 +1608,7 @@
         "a": "Design 3D objects and explain ideas.",
         "l": [
           {
-            "t": "A Short History of Byte",
+            "t": "A Short History of Computers",
             "o": [
               "Put 4 computers from different decades in time order",
               "Explain why computers got smaller and faster over time",
@@ -1653,7 +1653,7 @@
             ]
           },
           {
-            "t": "Tinkercad: Byte Goes 3D",
+            "t": "Tinkercad: Design in 3D",
             "o": [
               "Place, resize and combine basic shapes in Tinkercad",
               "Use align and group to join shapes cleanly",
@@ -1683,7 +1683,7 @@
             ]
           },
           {
-            "t": "Byte the Science Buddy: ChatGPT for Curious Minds",
+            "t": "Investigate a Science Question with AI",
             "o": [
               "Choose a curious science or history question for the teacher to ask an AI chat tool",
               "Compare the AI answer with a textbook or trusted website",
@@ -1723,7 +1723,7 @@
         "a": "Build apps that classify, remember and act.",
         "l": [
           {
-            "t": "What's Really Inside Byte?",
+            "t": "What's Inside a Computer?",
             "o": [
               "Name the job of the CPU, RAM and storage in one sentence each",
               "Open a real (unplugged) computer cabinet or diagram and identify 4 parts",
@@ -1738,7 +1738,7 @@
             ]
           },
           {
-            "t": "Byte Stays Safe: Passwords and Scams",
+            "t": "Stay Safe: Passwords and Scams",
             "o": [
               "Create a long, unique practice passphrase using unrelated words; never share a real password",
               "Spot 3 warning signs of a phishing message",
@@ -1767,7 +1767,7 @@
             ]
           },
           {
-            "t": "Byte Builds an App: App Inventor Basics",
+            "t": "Build an App: App Inventor Basics",
             "o": [
               "Design an app screen by dragging buttons, labels and images",
               "Connect two screens so a button navigates between them",
@@ -1782,7 +1782,7 @@
             ]
           },
           {
-            "t": "Teach Byte to See: My First AI App",
+            "t": "Train an Image Classifier: My First AI App",
             "o": [
               "Train an image-recognition block to tell two objects apart",
               "Wire the recognition result to show a message on screen",
@@ -1816,7 +1816,7 @@
             ]
           },
           {
-            "t": "Ask Byte Anything, Carefully",
+            "t": "Ask AI, Then Check",
             "o": [
               "Write a prompt that asks AI for a specific format (a table, a list, a short story)",
               "Ask AI the same question twice and compare the two answers",
@@ -1871,7 +1871,7 @@
             ]
           },
           {
-            "t": "Byte's First Web Page: HTML Elements",
+            "t": "My First Web Page: HTML Elements",
             "o": [
               "Create an HTML file with a correct document structure",
               "Use semantic elements (header, main, footer, section) instead of generic boxes",
@@ -1946,7 +1946,7 @@
             ]
           },
           {
-            "t": "Byte Comes Alive: JavaScript Basics",
+            "t": "Make a Web Page Interactive: JavaScript Basics",
             "o": [
               "Change an element’s text or colour when a button is clicked",
               "Validate that a form field is not left empty before submitting",
@@ -2001,7 +2001,7 @@
         "a": "Create Python tools that save and use data.",
         "l": [
           {
-            "t": "Byte Speaks Python",
+            "t": "Start Programming in Python",
             "o": [
               "Write a Python program that prints a greeting using a variable",
               "Take user input and convert it to the right data type",
@@ -2016,7 +2016,7 @@
             ]
           },
           {
-            "t": "Byte Makes Choices",
+            "t": "Make Choices with if, elif and else",
             "o": [
               "Write an if/else statement that branches on a condition",
               "Combine two conditions using and / or",
@@ -2031,7 +2031,7 @@
             ]
           },
           {
-            "t": "Byte Repeats Itself",
+            "t": "Repeat with Loops",
             "o": [
               "Use a for loop to repeat an action a set number of times",
               "Use a while loop that stops based on a condition, not a fixed count",
@@ -2046,7 +2046,7 @@
             ]
           },
           {
-            "t": "Byte Organizes a Job: Functions",
+            "t": "Organize a Program with Functions",
             "o": [
               "Write a function that takes parameters and returns a value",
               "Call the same function multiple times with different inputs",
@@ -2061,7 +2061,7 @@
             ]
           },
           {
-            "t": "Byte's Filing Cabinet",
+            "t": "Store Contacts with Dictionaries and Files",
             "o": [
               "Store and update a list of items, and a dictionary of key-value pairs",
               "Read from and write to a text file",
@@ -2131,7 +2131,7 @@
         "a": "Develop a game with saved scores.",
         "l": [
           {
-            "t": "Byte Thinks in Objects",
+            "t": "Model Game Characters with Classes and Objects",
             "o": [
               "Define a simple class with attributes and a method",
               "Create two character objects and trace how their state changes separately",
@@ -2150,7 +2150,7 @@
             ]
           },
           {
-            "t": "Byte Opens a Window: Pygame Basics",
+            "t": "Open a Game Window: Pygame Basics",
             "o": [
               "Create a Pygame window with a working game loop",
               "Draw shapes and display text in specific colours and positions",
@@ -2168,7 +2168,7 @@
             ]
           },
           {
-            "t": "Byte Reacts: Events and Collisions",
+            "t": "Respond to Events and Collisions",
             "o": [
               "Move an object on screen using keyboard events",
               "Use a prepared helper to make a shape face the mouse; explain its input and result",
@@ -2223,7 +2223,7 @@
             ]
           },
           {
-            "t": "Byte Remembers: Intro to Databases",
+            "t": "Save High Scores: Intro to Databases",
             "o": [
               "Create a high-scores table from a guided SQLite example",
               "Insert and read rows with parameterised INSERT and SELECT queries",
@@ -2305,7 +2305,7 @@
         "a": "Build web apps and test AI models.",
         "l": [
           {
-            "t": "Byte Goes Full-Stack: Python Web Apps with Flask",
+            "t": "Build a Python Web App with Flask",
             "o": [
               "Set up a Flask app with at least 2 routes",
               "Render dynamic data into an HTML page using a template",
@@ -2325,7 +2325,7 @@
             ]
           },
           {
-            "t": "Byte Talks to the World: APIs",
+            "t": "Connect to Web Services: APIs",
             "o": [
               "Explain what an API is and request data from a teacher-approved endpoint",
               "Display returned data in the Flask app built in the previous unit",
@@ -2362,7 +2362,7 @@
             ]
           },
           {
-            "t": "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics",
+            "t": "Cybersecurity: Practise on Your Own App",
             "o": [
               "Explain phishing, SQL injection and weak passwords using a local practice system",
               "Use a maintained password-hashing helper with salts and compare it with plain-text storage",
@@ -2421,7 +2421,7 @@
             ]
           },
           {
-            "t": "Data Byte Can Learn From: Pandas Basics",
+            "t": "Prepare Data with Pandas",
             "o": [
               "Load a CSV file into a pandas DataFrame",
               "Filter, sort and summarise columns of data",
@@ -2440,7 +2440,7 @@
             ]
           },
           {
-            "t": "Teach Byte to Decide: Intro to Machine Learning",
+            "t": "Train a Classifier: Intro to Machine Learning",
             "o": [
               "Explain, in plain language, how a classifier learns from labelled examples",
               "Train a simple classifier (for example, on the classic iris flower dataset) using scikit-learn",
@@ -2468,7 +2468,7 @@
         "a": "Research, prototype, deploy and defend.",
         "l": [
           {
-            "t": "Byte Finds a Problem Worth Solving",
+            "t": "Find a Problem Worth Solving",
             "o": [
               "Interview 2 people about a real, specific problem they face",
               "Turn a vague complaint into a clear, testable requirement",
@@ -2540,7 +2540,7 @@
             ]
           },
           {
-            "t": "Byte Under Attack: Security Testing Your Own Project",
+            "t": "Test the Security of Your Own Project",
             "o": [
               "Check the capstone project’s forms for basic input validation",
               "Test for and fix one SQL-injection-style weakness, if a database is used",
@@ -2558,7 +2558,7 @@
             ]
           },
           {
-            "t": "Byte in the Cloud: Deploying for Real",
+            "t": "Deploy Your Project to the Cloud",
             "o": [
               "Prepare a Flask (or static) project for deployment",
               "Deploy it to a free hosting service so it has a public URL",
@@ -2634,5 +2634,9 @@
         "connection": "Coordinate interviews, requirement checks and showcase timing with robotics; each project still needs its own acceptance evidence."
       }
     ]
+  },
+  "editorial_revision": {
+    "date": "2026-12-07",
+    "note": "Clear project and concept titles replace recurring mascot names; stable IDs, activity scope, materials and teaching time are preserved."
   }
 }

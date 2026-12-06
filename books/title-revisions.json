@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-07",
+  "scope": "Naming and explanatory wording only. No hardware, activity, period, prerequisite or optional-status changes. Historical generation prompts are retained as provenance. Existing short full-book drafts still require the separately planned depth and design rebuild.",
+  "titles": [
+    {
+      "id": "robo-1-1",
+      "before": "Meet Robo-Pup: Sense, Think, Act",
+      "after": "Meet Robots: Sense, Think, Act"
+    },
+    {
+      "id": "robo-1-2",
+      "before": "Can Robo-Pup Pull the Toy Cart?",
+      "after": "Pushes, Pulls and Wheels"
+    },
+    {
+      "id": "robo-1-5",
+      "before": "Directions for Robo-Pup",
+      "after": "Follow the Arrows"
+    },
+    {
+      "id": "robo-1-6",
+      "before": "A Bridge for Robo-Pup: Strong Shapes",
+      "after": "Build a Strong Paper Bridge"
+    },
+    {
+      "id": "robo-1-7",
+      "before": "Zoom, Robo-Pup! Balloon & Rubber-Band Power",
+      "after": "Balloon and Rubber-Band Cars"
+    },
+    {
+      "id": "robo-1-8",
+      "before": "Capstone: Robo-Pup's Delivery Day",
+      "after": "Capstone: Delivery Car Challenge"
+    },
+    {
+      "id": "robo-2-4",
+      "before": "Robo-Pup's Air Arm: Squeeze to Lift",
+      "after": "An Air-Powered Arm: Squeeze to Lift"
+    },
+    {
+      "id": "robo-3-4",
+      "before": "Who Powers Robo-Pup? Sun, Hand or Battery",
+      "after": "What Powers a Machine? Sun, Hand or Battery"
+    },
+    {
+      "id": "robo-5-2",
+      "before": "Traffic Light for Robo-Pup's Road",
+      "after": "Build a Traffic Light"
+    },
+    {
+      "id": "cs-1-1",
+      "before": "Meet Byte: Computer Parts, Input & Output",
+      "after": "Meet the Computer: Parts, Input and Output"
+    },
+    {
+      "id": "cs-1-4",
+      "before": "Count It, Chart It: Byte's Picture Graphs",
+      "after": "Count It, Chart It: Picture Graphs"
+    },
+    {
+      "id": "cs-1-5",
+      "before": "Ask Byte, Then Test It",
+      "after": "Ask, Then Check: Exploring AI"
+    },
+    {
+      "id": "cs-1-6",
+      "before": "Capstone: Robo-Pup's Digital ID Card",
+      "after": "Capstone: My Robot's Digital ID Card"
+    },
+    {
+      "id": "cs-2-1",
+      "before": "Keyboard Friends: Type Robo-Pup's Name Tag",
+      "after": "Keyboard Practice: Start a Robot Notebook"
+    },
+    {
+      "id": "cs-2-4",
+      "before": "Byte's Pixel Pictures: Pictures Made of Squares",
+      "after": "Pixel Pictures: Pictures Made of Squares"
+    },
+    {
+      "id": "cs-2-6",
+      "before": "Byte Sends a Message: How Messages Travel",
+      "after": "How Messages Travel"
+    },
+    {
+      "id": "cs-3-1",
+      "before": "Byte Goes to Work: Documents That Last",
+      "after": "Create and Save a Document"
+    },
+    {
+      "id": "cs-3-2",
+      "before": "Byte Draws with Blocks",
+      "after": "Draw with Coding Blocks"
+    },
+    {
+      "id": "cs-3-3",
+      "before": "Byte Makes Things Happen",
+      "after": "Events in Action: Build a Catch Game"
+    },
+    {
+      "id": "cs-3-5",
+      "before": "Byte's Poster Power: Design Basics",
+      "after": "Poster Power: Design Basics"
+    },
+    {
+      "id": "cs-3-6",
+      "before": "Ask Byte Nicely: Prompting ChatGPT",
+      "after": "Ask Clearly: Prompting ChatGPT"
+    },
+    {
+      "id": "cs-3-7",
+      "before": "Capstone: Byte's Project Showcase",
+      "after": "Capstone: My Project Showcase"
+    },
+    {
+      "id": "cs-4-1",
+      "before": "A Short History of Byte",
+      "after": "A Short History of Computers"
+    },
+    {
+      "id": "cs-4-4",
+      "before": "Tinkercad: Byte Goes 3D",
+      "after": "Tinkercad: Design in 3D"
+    },
+    {
+      "id": "cs-4-6",
+      "before": "Byte the Science Buddy: ChatGPT for Curious Minds",
+      "after": "Investigate a Science Question with AI"
+    },
+    {
+      "id": "cs-5-1",
+      "before": "What's Really Inside Byte?",
+      "after": "What's Inside a Computer?"
+    },
+    {
+      "id": "cs-5-2",
+      "before": "Byte Stays Safe: Passwords and Scams",
+      "after": "Stay Safe: Passwords and Scams"
+    },
+    {
+      "id": "cs-5-4",
+      "before": "Byte Builds an App: App Inventor Basics",
+      "after": "Build an App: App Inventor Basics"
+    },
+    {
+      "id": "cs-5-5",
+      "before": "Teach Byte to See: My First AI App",
+      "after": "Train an Image Classifier: My First AI App"
+    },
+    {
+      "id": "cs-5-7",
+      "before": "Ask Byte Anything, Carefully",
+      "after": "Ask AI, Then Check"
+    },
+    {
+      "id": "cs-6-2",
+      "before": "Byte's First Web Page: HTML Elements",
+      "after": "My First Web Page: HTML Elements"
+    },
+    {
+      "id": "cs-6-7",
+      "before": "Byte Comes Alive: JavaScript Basics",
+      "after": "Make a Web Page Interactive: JavaScript Basics"
+    },
+    {
+      "id": "cs-7-1",
+      "before": "Byte Speaks Python",
+      "after": "Start Programming in Python"
+    },
+    {
+      "id": "cs-7-2",
+      "before": "Byte Makes Choices",
+      "after": "Make Choices with if, elif and else"
+    },
+    {
+      "id": "cs-7-3",
+      "before": "Byte Repeats Itself",
+      "after": "Repeat with Loops"
+    },
+    {
+      "id": "cs-7-4",
+      "before": "Byte Organizes a Job: Functions",
+      "after": "Organize a Program with Functions"
+    },
+    {
+      "id": "cs-7-5",
+      "before": "Byte's Filing Cabinet",
+      "after": "Store Contacts with Dictionaries and Files"
+    },
+    {
+      "id": "cs-8-1",
+      "before": "Byte Thinks in Objects",
+      "after": "Model Game Characters with Classes and Objects"
+    },
+    {
+      "id": "cs-8-2",
+      "before": "Byte Opens a Window: Pygame Basics",
+      "after": "Open a Game Window: Pygame Basics"
+    },
+    {
+      "id": "cs-8-3",
+      "before": "Byte Reacts: Events and Collisions",
+      "after": "Respond to Events and Collisions"
+    },
+    {
+      "id": "cs-8-7",
+      "before": "Byte Remembers: Intro to Databases",
+      "after": "Save High Scores: Intro to Databases"
+    },
+    {
+      "id": "cs-9-2",
+      "before": "Byte Goes Full-Stack: Python Web Apps with Flask",
+      "after": "Build a Python Web App with Flask"
+    },
+    {
+      "id": "cs-9-1",
+      "before": "Byte Talks to the World: APIs",
+      "after": "Connect to Web Services: APIs"
+    },
+    {
+      "id": "cs-9-6",
+      "before": "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics",
+      "after": "Cybersecurity: Practise on Your Own App"
+    },
+    {
+      "id": "cs-9-3",
+      "before": "Data Byte Can Learn From: Pandas Basics",
+      "after": "Prepare Data with Pandas"
+    },
+    {
+      "id": "cs-9-5",
+      "before": "Teach Byte to Decide: Intro to Machine Learning",
+      "after": "Train a Classifier: Intro to Machine Learning"
+    },
+    {
+      "id": "cs-10-1",
+      "before": "Byte Finds a Problem Worth Solving",
+      "after": "Find a Problem Worth Solving"
+    },
+    {
+      "id": "cs-10-3",
+      "before": "Byte Under Attack: Security Testing Your Own Project",
+      "after": "Test the Security of Your Own Project"
+    },
+    {
+      "id": "cs-10-4",
+      "before": "Byte in the Cloud: Deploying for Real",
+      "after": "Deploy Your Project to the Cloud"
+    }
+  ],
+  "gradeLabels": [
+    {
+      "id": "cs-1",
+      "before": "Byte Explorer",
+      "after": "Computer Explorer"
+    },
+    {
+      "id": "cs-2",
+      "before": "Byte Builder",
+      "after": "Digital Builder"
+    }
+  ]
+}

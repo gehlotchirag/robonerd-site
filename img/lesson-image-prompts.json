@@ -9,26 +9,47 @@
       "subject": "robo",
       "grade": 1,
       "lesson": 1,
-      "title": "Meet Robo-Pup: Sense, Think, Act",
-      "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+      "title": "Meet Robots: Sense, Think, Act",
+      "build": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse.",
       "outcomes": [
-        "Say that a robot senses, thinks and acts, using Robo-Pup as the example",
+        "Say that a robot senses, thinks and acts, using the paper robot as a model",
         "Sort 8 machines into robot or not a robot",
         "Follow the kit safety rules: small parts, magnets, careful hands"
       ],
-      "alt": "A decorated paper robot puppy with a clipped-on brain card, eye and ear sensor symbols, beside a paper computer with screen, keyboard and mouse",
+      "alt": "A decorated paper robot puppy with a clipped-on processor card, eye and ear sensor symbols, beside a paper computer with screen, keyboard and mouse",
       "file": "img/lessons/robo-1-1.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Meet Robo-Pup: Sense, Think, Act. Grade: 1. Build: Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse. Outcomes: Say that a robot senses, thinks and acts, using Robo-Pup as the example; Sort 8 machines into robot or not a robot; Follow the kit safety rules: small parts, magnets, careful hands. Specific scene: A decorated paper robot puppy with a clipped-on brain card, eye and ear sensor symbols, beside a paper computer with screen, keyboard and mouse.",
       "status": "ready",
-      "sha256": "98465d3d5610cd3dcf5cf356f14cd4a9972b61811d171ddb705e8886412a8ca6"
+      "sha256": "c0631a7f4bdd2687de5b80b53eb43786cf12bf17626a90fd5a946e0d530cdbb7",
+      "originalLesson": {
+        "title": "Meet Robo-Pup: Sense, Think, Act",
+        "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+        "outcomes": [
+          "Say that a robot senses, thinks and acts, using Robo-Pup as the example",
+          "Sort 8 machines into robot or not a robot",
+          "Follow the kit safety rules: small parts, magnets, careful hands"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "98465d3d5610cd3dcf5cf356f14cd4a9972b61811d171ddb705e8886412a8ca6",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace the label 'Byte' on the clipped card with 'Processor'. Keep the chip symbol and all other labels. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "robo-1-2",
       "subject": "robo",
       "grade": 1,
       "lesson": 2,
-      "title": "Can Robo-Pup Pull the Toy Cart?",
+      "title": "Pushes, Pulls and Wheels",
       "build": "Build a cart from the wheels set and card, pull it with a string, and test it with 1, 2 and 3 paper blocks.",
       "outcomes": [
         "Say that a push or a pull makes things move, stop or turn",
@@ -40,7 +61,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Can Robo-Pup Pull the Toy Cart?. Grade: 1. Build: Build a cart from the wheels set and card, pull it with a string, and test it with 1, 2 and 3 paper blocks. Outcomes: Say that a push or a pull makes things move, stop or turn; Compare pulling a cart with and without wheels; Test a heavier load and say what changes. Specific scene: A little four-wheel cardboard cart pulled by string, with one, two and three paper blocks arranged beside it for load tests.",
       "status": "ready",
-      "sha256": "e6ab69633f9eb828592959bf9ae3b4b5617945d20150af18f16245a8b9007512"
+      "sha256": "e6ab69633f9eb828592959bf9ae3b4b5617945d20150af18f16245a8b9007512",
+      "originalLesson": {
+        "title": "Can Robo-Pup Pull the Toy Cart?",
+        "build": "Build a cart from the wheels set and card, pull it with a string, and test it with 1, 2 and 3 paper blocks.",
+        "outcomes": [
+          "Say that a push or a pull makes things move, stop or turn",
+          "Compare pulling a cart with and without wheels",
+          "Test a heavier load and say what changes"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "robo-1-3",
@@ -85,11 +119,11 @@
       "subject": "robo",
       "grade": 1,
       "lesson": 5,
-      "title": "Directions for Robo-Pup",
-      "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+      "title": "Follow the Arrows",
+      "build": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
       "outcomes": [
         "Use forward, turn left and turn right to describe a path on a grid",
-        "Give Robo-Pup a one-step route and check it",
+        "Give your partner a one-step route and check it",
         "Plan a longer route and test it"
       ],
       "alt": "A classroom floor grid marked with tape, arrow instruction cards and a paper robot-puppy marker tracing a route from a cardboard home to a toy sweet shop",
@@ -97,14 +131,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Directions for Robo-Pup. Grade: 1. Build: Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step. Outcomes: Use forward, turn left and turn right to describe a path on a grid; Give Robo-Pup a one-step route and check it; Plan a longer route and test it. Specific scene: A classroom floor grid marked with tape, arrow instruction cards and a paper robot-puppy marker tracing a route from a cardboard home to a toy sweet shop.",
       "status": "ready",
-      "sha256": "b9b3964fb25803520f299bf1b4ce2a3571fbff7759942a2e3aacdac3681150b2"
+      "sha256": "b9b3964fb25803520f299bf1b4ce2a3571fbff7759942a2e3aacdac3681150b2",
+      "originalLesson": {
+        "title": "Directions for Robo-Pup",
+        "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+        "outcomes": [
+          "Use forward, turn left and turn right to describe a path on a grid",
+          "Give Robo-Pup a one-step route and check it",
+          "Plan a longer route and test it"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "robo-1-6",
       "subject": "robo",
       "grade": 1,
       "lesson": 6,
-      "title": "A Bridge for Robo-Pup: Strong Shapes",
+      "title": "Build a Strong Paper Bridge",
       "build": "A paper-and-tape bridge between two books, 20 cm apart, that holds paper blocks and lets the chapter 2 cart roll across.",
       "outcomes": [
         "Show that a folded (zig-zag) sheet carries more than a flat sheet",
@@ -116,14 +163,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: A Bridge for Robo-Pup: Strong Shapes. Grade: 1. Build: A paper-and-tape bridge between two books, 20 cm apart, that holds paper blocks and lets the chapter 2 cart roll across. Outcomes: Show that a folded (zig-zag) sheet carries more than a flat sheet; Roll paper tubes into pillars that hold up a book; Show that a triangle frame keeps its shape when a square frame squashes. Specific scene: A folded paper-and-tape bridge spanning two books, carrying paper blocks and a small wheeled cardboard cart.",
       "status": "ready",
-      "sha256": "bf5d1b5a7da752703446817634cfbfb7d32a6303b2ac9355a75b12c06a1e008d"
+      "sha256": "bf5d1b5a7da752703446817634cfbfb7d32a6303b2ac9355a75b12c06a1e008d",
+      "originalLesson": {
+        "title": "A Bridge for Robo-Pup: Strong Shapes",
+        "build": "A paper-and-tape bridge between two books, 20 cm apart, that holds paper blocks and lets the chapter 2 cart roll across.",
+        "outcomes": [
+          "Show that a folded (zig-zag) sheet carries more than a flat sheet",
+          "Roll paper tubes into pillars that hold up a book",
+          "Show that a triangle frame keeps its shape when a square frame squashes"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "robo-1-7",
       "subject": "robo",
       "grade": 1,
       "lesson": 7,
-      "title": "Zoom, Robo-Pup! Balloon & Rubber-Band Power",
+      "title": "Balloon and Rubber-Band Cars",
       "build": "Build a balloon car and a rubber-band car from the wheels set and race both on the floor.",
       "outcomes": [
         "Say that an inflated balloon and a stretched rubber band store energy that can move a car",
@@ -145,8 +205,8 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Corrected the energy wording; the existing photograph still shows the same balloon and rubber-band cars."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
       "sha256": "0d83ba541adb48f84137dce72409052d69a503dc5a8646b44b4d513829583bf3"
     },
@@ -155,7 +215,7 @@
       "subject": "robo",
       "grade": 1,
       "lesson": 8,
-      "title": "Capstone: Robo-Pup's Delivery Day",
+      "title": "Capstone: Delivery Car Challenge",
       "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance.",
       "outcomes": [
         "Plan, build and test a rubber-band delivery car",
@@ -167,7 +227,28 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Capstone: Robo-Pup's Delivery Day. Grade: 1. Build: Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance. Outcomes: Plan, build and test a rubber-band delivery car; Carry a light load across the room and make one improvement; Explain what you changed. Specific scene: A rubber-band cardboard delivery car carrying a light paper parcel, with a measured race lane and a laptop showing its robot ID card.",
       "status": "ready",
-      "sha256": "f2d11c295c476a2997d8f89dfe48035fadf7138958519d7a317e8781260d1b96"
+      "sha256": "c1aae0515c3656dff3780b8ca2551fcb56c50a8ec587e3a87b69cce2ce8477e5",
+      "originalLesson": {
+        "title": "Capstone: Robo-Pup's Delivery Day",
+        "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance.",
+        "outcomes": [
+          "Plan, build and test a rubber-band delivery car",
+          "Carry a light load across the room and make one improvement",
+          "Explain what you changed"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "f2d11c295c476a2997d8f89dfe48035fadf7138958519d7a317e8781260d1b96",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace the name 'Robo-Pup' in the laptop ID card with 'Parcel Car'. Keep title Robot ID Card and all measured distances. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "robo-2-1",
@@ -249,7 +330,7 @@
       "subject": "robo",
       "grade": 2,
       "lesson": 4,
-      "title": "Robo-Pup's Air Arm: Squeeze to Lift",
+      "title": "An Air-Powered Arm: Squeeze to Lift",
       "build": "A card robot arm on a lolly-stick frame, raised by one syringe pair, that moves 3 blocks into a cup.",
       "outcomes": [
         "Push one syringe and watch the other move, and say what carried the push",
@@ -261,7 +342,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Robo-Pup's Air Arm: Squeeze to Lift. Grade: 2. Build: A card robot arm on a lolly-stick frame, raised by one syringe pair, that moves 3 blocks into a cup. Outcomes: Push one syringe and watch the other move, and say what carried the push; Build a card platform lifted by air; Build a card arm with a paper-fastener hinge that a syringe raises and lowers. Specific scene: A hinged cardboard robot arm on a craft-stick frame operated by two needle-free syringes joined by clear tubing, moving three foam blocks toward a cup.",
       "status": "ready",
-      "sha256": "841d4ed2755173c0daffdc2b804d0561734b5881c8fc2f7cf6df91a72ec0da24"
+      "sha256": "841d4ed2755173c0daffdc2b804d0561734b5881c8fc2f7cf6df91a72ec0da24",
+      "originalLesson": {
+        "title": "Robo-Pup's Air Arm: Squeeze to Lift",
+        "build": "A card robot arm on a lolly-stick frame, raised by one syringe pair, that moves 3 blocks into a cup.",
+        "outcomes": [
+          "Push one syringe and watch the other move, and say what carried the push",
+          "Build a card platform lifted by air",
+          "Build a card arm with a paper-fastener hinge that a syringe raises and lowers"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "robo-2-5",
@@ -376,7 +470,7 @@
       "subject": "robo",
       "grade": 3,
       "lesson": 4,
-      "title": "Who Powers Robo-Pup? Sun, Hand or Battery",
+      "title": "What Powers a Machine? Sun, Hand or Battery",
       "build": "Build a solar display and a hand-turned generator.",
       "outcomes": [
         "Move a motor with light",
@@ -388,7 +482,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Who Powers Robo-Pup? Sun, Hand or Battery. Grade: 3. Build: Build a solar display and a hand-turned generator. Outcomes: Move a motor with light; Make electricity by turning a motor; Compare three sources fairly. Specific scene: A small solar panel driving a toy motor beside a separate hand-cranked DC motor generator and LED, comparing two electricity sources.",
       "status": "ready",
-      "sha256": "68101385f869a8274fe91fd1c02119146ff2631c93c65965d84ceac5283fc6d5"
+      "sha256": "68101385f869a8274fe91fd1c02119146ff2631c93c65965d84ceac5283fc6d5",
+      "originalLesson": {
+        "title": "Who Powers Robo-Pup? Sun, Hand or Battery",
+        "build": "Build a solar display and a hand-turned generator.",
+        "outcomes": [
+          "Move a motor with light",
+          "Make electricity by turning a motor",
+          "Compare three sources fairly"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "robo-3-5",
@@ -657,7 +764,7 @@
       "subject": "robo",
       "grade": 5,
       "lesson": 2,
-      "title": "Traffic Light for Robo-Pup's Road",
+      "title": "Build a Traffic Light",
       "build": "Build a three-LED traffic light, predict its state sequence on paper, then run and debug matching block and text programs.",
       "outcomes": [
         "Wire three LEDs safely with a resistor on each output",
@@ -679,8 +786,8 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Added a state trace and block-to-text scaffolding to the same three-LED traffic light."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
       "sha256": "c7e5959c482f61325cec8ac0055f76f03502fe3f4da70241aeeebb482a230d23"
     },
@@ -1630,19 +1737,40 @@
       "subject": "cs",
       "grade": 1,
       "lesson": 1,
-      "title": "Meet Byte: Computer Parts, Input & Output",
-      "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+      "title": "Meet the Computer: Parts, Input and Output",
+      "build": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse.",
       "outcomes": [
         "Point to the screen, keyboard, mouse and the box that thinks",
-        "Say that the computer is the thinking part, and Byte is the brain's name in our story",
+        "Say that a processor follows instructions inside a computer",
         "Say one safe-hands rule for using a computer"
       ],
-      "alt": "A paper computer model with separate screen, keyboard and mouse beside a paper robot puppy and a clipped-on brain card showing input and output",
+      "alt": "A paper computer model with separate screen, keyboard and mouse beside a paper robot puppy and a clipped-on processor card showing input and output",
       "file": "img/lessons/cs-1-1.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Meet Byte: Computer Parts, Input & Output. Grade: 1. Build: Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse. Outcomes: Point to the screen, keyboard, mouse and the box that thinks; Say that the computer is the thinking part, and Byte is the brain's name in our story; Say one safe-hands rule for using a computer. Specific scene: A paper computer model with separate screen, keyboard and mouse beside a paper robot puppy and a clipped-on brain card showing input and output.",
       "status": "ready",
-      "sha256": "c6d301930767446ecc97754c97a86423d6d10cb5126ad8481537c6b9369ac332"
+      "sha256": "78e9bbe5c42dba5581a6381df9e66665f06a430ee8dda34c7f127e88466b614f",
+      "originalLesson": {
+        "title": "Meet Byte: Computer Parts, Input & Output",
+        "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse.",
+        "outcomes": [
+          "Point to the screen, keyboard, mouse and the box that thinks",
+          "Say that the computer is the thinking part, and Byte is the brain's name in our story",
+          "Say one safe-hands rule for using a computer"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "c6d301930767446ecc97754c97a86423d6d10cb5126ad8481537c6b9369ac332",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace 'Byte' on the clipped card with 'Processor'. Replace the pink anatomical brain on that card with a simple flat processor/chip symbol, preserving input and output arrows. Keep all other labels. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-1-2",
@@ -1669,7 +1797,7 @@
       "grade": 1,
       "lesson": 3,
       "title": "One Step at a Time: Sequencing",
-      "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+      "build": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
       "outcomes": [
         "Put 4 picture steps into the correct order",
         "Spot a missing step in a sequence",
@@ -1680,14 +1808,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: One Step at a Time: Sequencing. Grade: 1. Build: Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step. Outcomes: Put 4 picture steps into the correct order; Spot a missing step in a sequence; Give a friend 3 clear steps and see where it goes wrong. Specific scene: Arrow instruction cards in order beside a classroom tape floor grid and a paper robot-puppy route marker leading from home to a toy sweet shop.",
       "status": "ready",
-      "sha256": "734ee10122836459eeb4323e040650240568b10152d4a04e8814497055e8f679"
+      "sha256": "734ee10122836459eeb4323e040650240568b10152d4a04e8814497055e8f679",
+      "originalLesson": {
+        "title": "One Step at a Time: Sequencing",
+        "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step.",
+        "outcomes": [
+          "Put 4 picture steps into the correct order",
+          "Spot a missing step in a sequence",
+          "Give a friend 3 clear steps and see where it goes wrong"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-1-4",
       "subject": "cs",
       "grade": 1,
       "lesson": 4,
-      "title": "Count It, Chart It: Byte's Picture Graphs",
+      "title": "Count It, Chart It: Picture Graphs",
       "build": "A class picture graph of race distances, made on chart paper with stickers and again on screen.",
       "outcomes": [
         "Make tally marks to count answers to a class question",
@@ -1699,14 +1840,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Count It, Chart It: Byte's Picture Graphs. Grade: 1. Build: A class picture graph of race distances, made on chart paper with stickers and again on screen. Outcomes: Make tally marks to count answers to a class question; Turn a tally into a picture graph with one picture for each answer; Answer \"which is most\", \"which is least\" and \"how many more\" from a graph. Specific scene: A race-distance picture graph made from colourful stickers on chart paper beside the matching pictograph on a computer screen.",
       "status": "ready",
-      "sha256": "6f019241a571af8de299d163f2f46d2dd821dc04216838b0b60aaa3a4c1e0fb8"
+      "sha256": "6f019241a571af8de299d163f2f46d2dd821dc04216838b0b60aaa3a4c1e0fb8",
+      "originalLesson": {
+        "title": "Count It, Chart It: Byte's Picture Graphs",
+        "build": "A class picture graph of race distances, made on chart paper with stickers and again on screen.",
+        "outcomes": [
+          "Make tally marks to count answers to a class question",
+          "Turn a tally into a picture graph with one picture for each answer",
+          "Answer \"which is most\", \"which is least\" and \"how many more\" from a graph"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-1-5",
       "subject": "cs",
       "grade": 1,
       "lesson": 5,
-      "title": "Ask Byte, Then Test It",
+      "title": "Ask, Then Check: Exploring AI",
       "build": "Compare the AI's answer with your own race results and decide which to trust.",
       "outcomes": [
         "Say that an AI chat is a computer program, not a living friend",
@@ -1718,14 +1872,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Ask Byte, Then Test It. Grade: 1. Build: Compare the AI's answer with your own race results and decide which to trust. Outcomes: Say that an AI chat is a computer program, not a living friend; Watch the teacher ask one safe question and read the answer; Know to ask a grown-up before using AI alone. Specific scene: A classroom race-results chart and measured cardboard car beside a teacher’s laptop with a simple AI prediction, with a pencil checking the prediction against the recorded distances.",
       "status": "ready",
-      "sha256": "d31420cc82683ad41c50c1ef21ec8ecd4dee9ec3948d231c1cab5194fc3ed6ba"
+      "sha256": "d31420cc82683ad41c50c1ef21ec8ecd4dee9ec3948d231c1cab5194fc3ed6ba",
+      "originalLesson": {
+        "title": "Ask Byte, Then Test It",
+        "build": "Compare the AI's answer with your own race results and decide which to trust.",
+        "outcomes": [
+          "Say that an AI chat is a computer program, not a living friend",
+          "Watch the teacher ask one safe question and read the answer",
+          "Know to ask a grown-up before using AI alone"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-1-6",
       "subject": "cs",
       "grade": 1,
       "lesson": 6,
-      "title": "Capstone: Robo-Pup's Digital ID Card",
+      "title": "Capstone: My Robot's Digital ID Card",
       "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance.",
       "outcomes": [
         "Draw a robot ID card (name, job, picture) in a simple paint app",
@@ -1737,26 +1904,68 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Capstone: Robo-Pup's Digital ID Card. Grade: 1. Build: Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance. Outcomes: Draw a robot ID card (name, job, picture) in a simple paint app; Save the card and show it; Present the car and the card in 3 steps: show, tell, point. Specific scene: A laptop showing a saved digital robot ID card with name, delivery job and best distance, beside the small rubber-band delivery car.",
       "status": "ready",
-      "sha256": "0ce0a4f99e70d25c1630ae20fb8a528db34f9bcea07ae30dac14da07d644abf0"
+      "sha256": "733cd2fb4b38c156c811632ce70d365249443abf1f4252dce08100a622a1cf3b",
+      "originalLesson": {
+        "title": "Capstone: Robo-Pup's Digital ID Card",
+        "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance.",
+        "outcomes": [
+          "Draw a robot ID card (name, job, picture) in a simple paint app",
+          "Save the card and show it",
+          "Present the car and the card in 3 steps: show, tell, point"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "0ce0a4f99e70d25c1630ae20fb8a528db34f9bcea07ae30dac14da07d644abf0",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace every 'Robo-Pup' in the screen and window title: title 'Robot ID Card', name field 'Parcel Car'. Preserve all other content. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-2-1",
       "subject": "cs",
       "grade": 2,
       "lesson": 1,
-      "title": "Keyboard Friends: Type Robo-Pup's Name Tag",
-      "build": "Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook.",
+      "title": "Keyboard Practice: Start a Robot Notebook",
+      "build": "Type \"My robot is called ___. It can ___.\" and save it as the first page of the lab notebook.",
       "outcomes": [
         "Find the letters of your name and use space, shift and backspace",
-        "Type your full name and one sentence about your Robo-Pup",
+        "Type a name for your paper robot and one sentence about it",
         "Start a typed lab notebook: one sentence after every build"
       ],
-      "alt": "A keyboard and laptop word processor displaying My Robo-Pup is called Pip. It can deliver. beside a small paper robot puppy name tag",
+      "alt": "A laptop word processor displaying My robot can carry a parcel beside a dog-shaped paper robot model and a Robot name tag",
       "file": "img/lessons/cs-2-1.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Keyboard Friends: Type Robo-Pup's Name Tag. Grade: 2. Build: Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook. Outcomes: Find the letters of your name and use space, shift and backspace; Type your full name and one sentence about your Robo-Pup; Start a typed lab notebook: one sentence after every build. Specific scene: A keyboard and laptop word processor displaying exactly My Robo-Pup is called Pip. It can deliver. beside a small paper robot puppy name tag.",
       "status": "ready",
-      "sha256": "008795a5d05201e78f1aa853b81309d2d606bf789fb6cf2415bc26e16796c1fa"
+      "sha256": "aafe4afc89f2a3d384720347ff93f5b713f95bfbcdd2424d0bbf87c72e0b225c",
+      "originalLesson": {
+        "title": "Keyboard Friends: Type Robo-Pup's Name Tag",
+        "build": "Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook.",
+        "outcomes": [
+          "Find the letters of your name and use space, shift and backspace",
+          "Type your full name and one sentence about your Robo-Pup",
+          "Start a typed lab notebook: one sentence after every build"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "008795a5d05201e78f1aa853b81309d2d606bf789fb6cf2415bc26e16796c1fa",
+          "prompt": "Use case: text-localization. Edit target: attached Grade 2 typing lesson photo. Preserve the photorealistic laptop, classroom lighting, keyboard, paper robot model and framing. Replace the laptop document text with exactly two lines: \"My robot can\" and \"carry a parcel.\" Remove the fixed personal name Pip from the small paper name tag: replace its text with \"Robot\". Remove the fixed mascot wording Robo-Pup everywhere. Keep the dog-shaped paper robot craft; this is a child's model, not a named narrator. No other scene changes, no additional branding, no watermark. Keep legible black text on white."
+        }
+      ]
     },
     {
       "id": "cs-2-2",
@@ -1801,10 +2010,10 @@
       "grade": 2,
       "lesson": 3,
       "title": "Say It Twice: Patterns, Loops & Blocks",
-      "build": "Build a tile pattern, act it out as a loop dance, then guide Byte through a three-maze block puzzle where the last maze needs a loop block.",
+      "build": "Build a tile pattern, act it out as a loop dance, then guide the on-screen character through a three-maze block puzzle where the last maze needs a loop block.",
       "outcomes": [
         "Write a loop as \"repeat 4 times: step, clap, turn\"",
-        "Snap together move and turn blocks to guide Byte through a maze",
+        "Snap together move and turn blocks to guide the on-screen character through a maze",
         "Use a loop block for a repeated corridor and fix one wrong block"
       ],
       "alt": "A repeating coloured tile pattern beside a laptop with a small maze and visible repeat block, with matching movement arrow cards",
@@ -1812,15 +2021,28 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Say It Twice: Patterns, Loops & Blocks. Grade: 2. Build: Build a tile pattern, act it out as a loop dance, then guide Byte through a three-maze block puzzle where the last maze needs a loop block. Outcomes: Write a loop as \"repeat 4 times: step, clap, turn\"; Snap together move and turn blocks to guide Byte through a maze; Use a loop block for a repeated corridor and fix one wrong block. Specific scene: A repeating coloured tile pattern beside a laptop with a small maze and visible repeat block, with matching movement arrow cards.",
       "status": "ready",
-      "sha256": "3a376a9921ef98a591d5f08d46156887b5acfc5201adcae801ac6be838bda341"
+      "sha256": "3a376a9921ef98a591d5f08d46156887b5acfc5201adcae801ac6be838bda341",
+      "originalLesson": {
+        "title": "Say It Twice: Patterns, Loops & Blocks",
+        "build": "Build a tile pattern, act it out as a loop dance, then guide Byte through a three-maze block puzzle where the last maze needs a loop block.",
+        "outcomes": [
+          "Write a loop as \"repeat 4 times: step, clap, turn\"",
+          "Snap together move and turn blocks to guide Byte through a maze",
+          "Use a loop block for a repeated corridor and fix one wrong block"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-2-4",
       "subject": "cs",
       "grade": 2,
       "lesson": 4,
-      "title": "Byte's Pixel Pictures: Pictures Made of Squares",
-      "build": "A pixel Robo-Pup: first coloured on squared paper from a code, then drawn on screen.",
+      "title": "Pixel Pictures: Pictures Made of Squares",
+      "build": "A pixel robot: first coloured on squared paper from a code, then drawn on screen.",
       "outcomes": [
         "Zoom into a screen picture and see that it is made of squares",
         "Colour a 5 x 5 picture from a row-by-row colour code",
@@ -1831,7 +2053,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte's Pixel Pictures: Pictures Made of Squares. Grade: 2. Build: A pixel Robo-Pup: first coloured on squared paper from a code, then drawn on screen. Outcomes: Zoom into a screen picture and see that it is made of squares; Colour a 5 x 5 picture from a row-by-row colour code; Write a code for your own picture so a partner can rebuild it. Specific scene: A robot PUPPY pixel picture with blocky ears and tail on graph paper beside the same coloured square-grid picture in a laptop pixel editor.",
       "status": "ready",
-      "sha256": "be884f7f6ca35eaad05f51d5b691c841f22589cf75a9b219da2c7856f4b6871a"
+      "sha256": "be884f7f6ca35eaad05f51d5b691c841f22589cf75a9b219da2c7856f4b6871a",
+      "originalLesson": {
+        "title": "Byte's Pixel Pictures: Pictures Made of Squares",
+        "build": "A pixel Robo-Pup: first coloured on squared paper from a code, then drawn on screen.",
+        "outcomes": [
+          "Zoom into a screen picture and see that it is made of squares",
+          "Colour a 5 x 5 picture from a row-by-row colour code",
+          "Write a code for your own picture so a partner can rebuild it"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-2-5",
@@ -1857,7 +2092,7 @@
       "subject": "cs",
       "grade": 2,
       "lesson": 6,
-      "title": "Byte Sends a Message: How Messages Travel",
+      "title": "How Messages Travel",
       "build": "A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces.",
       "outcomes": [
         "Say that a network is computers joined together",
@@ -1869,7 +2104,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Sends a Message: How Messages Travel. Grade: 2. Build: A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces. Outcomes: Say that a network is computers joined together; Deliver a message by its address in a class network game; Say why a long message travels in numbered pieces and is put back together. Specific scene: Two paper cups connected by string beside small addressed envelopes split into numbered pieces across a desk-network diagram.",
       "status": "ready",
-      "sha256": "0d51cb849d056452e049b94f0908c291add75670efa8cfcbc26b5409d41e30a7"
+      "sha256": "0d51cb849d056452e049b94f0908c291add75670efa8cfcbc26b5409d41e30a7",
+      "originalLesson": {
+        "title": "Byte Sends a Message: How Messages Travel",
+        "build": "A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces.",
+        "outcomes": [
+          "Say that a network is computers joined together",
+          "Deliver a message by its address in a class network game",
+          "Say why a long message travels in numbered pieces and is put back together"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-2-7",
@@ -1915,7 +2163,7 @@
       "subject": "cs",
       "grade": 3,
       "lesson": 1,
-      "title": "Byte Goes to Work: Documents That Last",
+      "title": "Create and Save a Document",
       "build": "Write and format a one-page \"Class Newsletter\" with a heading, two short paragraphs and one picture.",
       "outcomes": [
         "Format text with bold, size and colour for a reason, not just decoration",
@@ -1927,14 +2175,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Goes to Work: Documents That Last. Grade: 3. Build: Write and format a one-page \"Class Newsletter\" with a heading, two short paragraphs and one picture. Outcomes: Format text with bold, size and colour for a reason, not just decoration; Insert and resize a picture inside a document; Save a document with a sensible file name. Specific scene: A laptop word processor showing a one-page Class Newsletter with a large heading, two short paragraphs and one small classroom illustration.",
       "status": "ready",
-      "sha256": "56991dcea830ad47c030409d625e0525e42242f60558635cd599a70297bf6864"
+      "sha256": "56991dcea830ad47c030409d625e0525e42242f60558635cd599a70297bf6864",
+      "originalLesson": {
+        "title": "Byte Goes to Work: Documents That Last",
+        "build": "Write and format a one-page \"Class Newsletter\" with a heading, two short paragraphs and one picture.",
+        "outcomes": [
+          "Format text with bold, size and colour for a reason, not just decoration",
+          "Insert and resize a picture inside a document",
+          "Save a document with a sensible file name"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-3-2",
       "subject": "cs",
       "grade": 3,
       "lesson": 2,
-      "title": "Byte Draws with Blocks",
+      "title": "Draw with Coding Blocks",
       "build": "Use PictoBlox's Pen blocks to draw a square, then a flower pattern made of 6 repeated squares turned at an angle.",
       "outcomes": [
         "Use a repeat block to draw a square without repeating code by hand",
@@ -1948,14 +2209,27 @@
       "refinement": "Critical geometry: show SIX overlapping SQUARE outlines, each square has four straight equal sides and four right-angle corners, rotated 60 degrees from the last around a shared corner. This is not a flower with five pentagonal petals. On screen show a separate plain square and the six-square rotation pattern, with repeat 6 and turn 60 degree blocks.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "9d706e22ed9ce86957763c8e81d639e0d5bd3fd88c2e2e9aaaeca49dfd67a25f"
+      "sha256": "9d706e22ed9ce86957763c8e81d639e0d5bd3fd88c2e2e9aaaeca49dfd67a25f",
+      "originalLesson": {
+        "title": "Byte Draws with Blocks",
+        "build": "Use PictoBlox's Pen blocks to draw a square, then a flower pattern made of 6 repeated squares turned at an angle.",
+        "outcomes": [
+          "Use a repeat block to draw a square without repeating code by hand",
+          "Combine shapes into a simple pattern",
+          "Predict what a short block program will draw before running it"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-3-3",
       "subject": "cs",
       "grade": 3,
       "lesson": 3,
-      "title": "Byte Makes Things Happen",
+      "title": "Events in Action: Build a Catch Game",
       "build": "Build a simple catch game in PictoBlox where pressing left and right moves a basket, and touching a falling object scores a point.",
       "outcomes": [
         "Explain that an event is something that triggers code to run",
@@ -1967,7 +2241,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Makes Things Happen. Grade: 3. Build: Build a simple catch game in PictoBlox where pressing left and right moves a basket, and touching a falling object scores a point. Outcomes: Explain that an event is something that triggers code to run; Use a key-press event to move a character; Build a short event-based game with a win condition. Specific scene: A laptop block-coding catch game with a basket at the bottom, a falling apple above and a score counter, with left and right arrow keys visible.",
       "status": "ready",
-      "sha256": "80864b38cfc947f175d4782fe33a4be6e75d01c5e036b4160a51e61343d6c8ad"
+      "sha256": "80864b38cfc947f175d4782fe33a4be6e75d01c5e036b4160a51e61343d6c8ad",
+      "originalLesson": {
+        "title": "Byte Makes Things Happen",
+        "build": "Build a simple catch game in PictoBlox where pressing left and right moves a basket, and touching a falling object scores a point.",
+        "outcomes": [
+          "Explain that an event is something that triggers code to run",
+          "Use a key-press event to move a character",
+          "Build a short event-based game with a win condition"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-3-4",
@@ -1993,7 +2280,7 @@
       "subject": "cs",
       "grade": 3,
       "lesson": 5,
-      "title": "Byte's Poster Power: Design Basics",
+      "title": "Poster Power: Design Basics",
       "build": "Design an A4 poster in MS PowerPoint that explains one of this year's PictoBlox projects to a younger class.",
       "outcomes": [
         "Choose a template suited to the message",
@@ -2005,14 +2292,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte's Poster Power: Design Basics. Grade: 3. Build: Design an A4 poster in MS PowerPoint that explains one of this year's PictoBlox projects to a younger class. Outcomes: Choose a template suited to the message; Combine text, icons and a photo with good spacing; Credit where an image came from. Specific scene: A laptop showing an A4 poster in a slide editor explaining a block-coded geometric pattern with a clear title, visual hierarchy and simple repeat-block diagram.",
       "status": "ready",
-      "sha256": "2c03b044ac9db75b3288622b1160b29eb2b1b926dc400a4c3543087a1721cddf"
+      "sha256": "2c03b044ac9db75b3288622b1160b29eb2b1b926dc400a4c3543087a1721cddf",
+      "originalLesson": {
+        "title": "Byte's Poster Power: Design Basics",
+        "build": "Design an A4 poster in MS PowerPoint that explains one of this year's PictoBlox projects to a younger class.",
+        "outcomes": [
+          "Choose a template suited to the message",
+          "Combine text, icons and a photo with good spacing",
+          "Credit where an image came from"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-3-6",
       "subject": "cs",
       "grade": 3,
       "lesson": 6,
-      "title": "Ask Byte Nicely: Prompting ChatGPT",
+      "title": "Ask Clearly: Prompting ChatGPT",
       "build": "The class suggests 3 prompts about a science topic (a vague one, then two improved versions); the teacher types them on the shared screen and the class compares the answers.",
       "outcomes": [
         "Suggest a clear, specific prompt instead of a vague one, which the teacher types",
@@ -2024,14 +2324,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Ask Byte Nicely: Prompting ChatGPT. Grade: 3. Build: The class suggests 3 prompts about a science topic (a vague one, then two improved versions); the teacher types them on the shared screen and the class compares the answers. Outcomes: Suggest a clear, specific prompt instead of a vague one, which the teacher types; Use AI to explore a science topic and compare its answer with a trusted source; State two rules for using AI safely and honestly. Specific scene: A teacher’s shared classroom screen showing three progressively more specific science-question prompts and answer panels beside three matching paper prompt cards.",
       "status": "ready",
-      "sha256": "24c9cbec61ea3d7b892f11fbb3373b273562e88fa58df28aa44fe1f9f2d56bc3"
+      "sha256": "24c9cbec61ea3d7b892f11fbb3373b273562e88fa58df28aa44fe1f9f2d56bc3",
+      "originalLesson": {
+        "title": "Ask Byte Nicely: Prompting ChatGPT",
+        "build": "The class suggests 3 prompts about a science topic (a vague one, then two improved versions); the teacher types them on the shared screen and the class compares the answers.",
+        "outcomes": [
+          "Suggest a clear, specific prompt instead of a vague one, which the teacher types",
+          "Use AI to explore a science topic and compare its answer with a trusted source",
+          "State two rules for using AI safely and honestly"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-3-7",
       "subject": "cs",
       "grade": 3,
       "lesson": 7,
-      "title": "Capstone: Byte's Project Showcase",
+      "title": "Capstone: My Project Showcase",
       "build": "Present a finished PictoBlox pattern or event-based game, with a PowerPoint poster that explains the repeat blocks and events used.",
       "outcomes": [
         "Finish a block-coding pattern project",
@@ -2043,14 +2356,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Capstone: Byte's Project Showcase. Grade: 3. Build: Present a finished PictoBlox pattern or event-based game, with a PowerPoint poster that explains the repeat blocks and events used. Outcomes: Finish a block-coding pattern project; Design a PowerPoint poster explaining how it works; Present the project and answer one question. Specific scene: A laptop displaying a finished block-coded catch game beside a printed project poster explaining repeat blocks and keyboard events.",
       "status": "ready",
-      "sha256": "73b52664fe0d0a7bd6246c81782df719c4699a91c4d470db2e3ea1bc766ba416"
+      "sha256": "73b52664fe0d0a7bd6246c81782df719c4699a91c4d470db2e3ea1bc766ba416",
+      "originalLesson": {
+        "title": "Capstone: Byte's Project Showcase",
+        "build": "Present a finished PictoBlox pattern or event-based game, with a PowerPoint poster that explains the repeat blocks and events used.",
+        "outcomes": [
+          "Finish a block-coding pattern project",
+          "Design a PowerPoint poster explaining how it works",
+          "Present the project and answer one question"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-4-1",
       "subject": "cs",
       "grade": 4,
       "lesson": 1,
-      "title": "A Short History of Byte",
+      "title": "A Short History of Computers",
       "build": "Build a timeline poster of 4 computers (from a huge mainframe to a smartwatch) with one fact about each.",
       "outcomes": [
         "Put 4 computers from different decades in time order",
@@ -2062,7 +2388,28 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: A Short History of Byte. Grade: 4. Build: Build a timeline poster of 4 computers (from a huge mainframe to a smartwatch) with one fact about each. Outcomes: Put 4 computers from different decades in time order; Explain why computers got smaller and faster over time; Compare one old and one modern computer feature. Specific scene: A classroom history poster timeline with exactly FOUR computer examples: a room-size mainframe, desktop computer, laptop and smartwatch, with small fact cards.",
       "status": "ready",
-      "sha256": "fc631371c9641dc70e06962f525058b151880b55aab9058797d56d14960f539f"
+      "sha256": "e51221598f9836b00dc41ea5ea1954cb4ade201e9fcb6a8b277294d2fab43282",
+      "originalLesson": {
+        "title": "A Short History of Byte",
+        "build": "Build a timeline poster of 4 computers (from a huge mainframe to a smartwatch) with one fact about each.",
+        "outcomes": [
+          "Put 4 computers from different decades in time order",
+          "Explain why computers got smaller and faster over time",
+          "Compare one old and one modern computer feature"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "fc631371c9641dc70e06962f525058b151880b55aab9058797d56d14960f539f",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace the poster heading 'A Short History of Byte' with 'A Short History of Computers'. Preserve all four panels, dates, arrows, examples and captions. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-4-2",
@@ -2107,7 +2454,7 @@
       "subject": "cs",
       "grade": 4,
       "lesson": 4,
-      "title": "Tinkercad: Byte Goes 3D",
+      "title": "Tinkercad: Design in 3D",
       "build": "Design a personalised keychain in Tinkercad, combining at least 3 shapes with their initial cut or raised on top.",
       "outcomes": [
         "Place, resize and combine basic shapes in Tinkercad",
@@ -2119,7 +2466,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Tinkercad: Byte Goes 3D. Grade: 4. Build: Design a personalised keychain in Tinkercad, combining at least 3 shapes with their initial cut or raised on top. Outcomes: Place, resize and combine basic shapes in Tinkercad; Use align and group to join shapes cleanly; Design a simple keychain with their initial on it. Specific scene: A laptop 3D CAD workspace showing a personalised keychain built from three simple shapes with a raised letter R, beside a matching small physical tag.",
       "status": "ready",
-      "sha256": "344e5a4eb5fac79d324402be3de94bea369e763d36fa9853890526459f0213a4"
+      "sha256": "344e5a4eb5fac79d324402be3de94bea369e763d36fa9853890526459f0213a4",
+      "originalLesson": {
+        "title": "Tinkercad: Byte Goes 3D",
+        "build": "Design a personalised keychain in Tinkercad, combining at least 3 shapes with their initial cut or raised on top.",
+        "outcomes": [
+          "Place, resize and combine basic shapes in Tinkercad",
+          "Use align and group to join shapes cleanly",
+          "Design a simple keychain with their initial on it"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-4-5",
@@ -2145,7 +2505,7 @@
       "subject": "cs",
       "grade": 4,
       "lesson": 6,
-      "title": "Byte the Science Buddy: ChatGPT for Curious Minds",
+      "title": "Investigate a Science Question with AI",
       "build": "Pick a \"wonder question\" (why is the sky blue, why do we dream), ask AI, then verify the answer using a book or trusted website.",
       "outcomes": [
         "Choose a curious science or history question for the teacher to ask an AI chat tool",
@@ -2157,7 +2517,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte the Science Buddy: ChatGPT for Curious Minds. Grade: 4. Build: Pick a \"wonder question\" (why is the sky blue, why do we dream), ask AI, then verify the answer using a book or trusted website. Outcomes: Choose a curious science or history question for the teacher to ask an AI chat tool; Compare the AI answer with a textbook or trusted website; Describe one time an AI answer was wrong or too simple. Specific scene: A teacher’s laptop showing a sky-colour science question beside an open illustrated science book used to check the answer.",
       "status": "ready",
-      "sha256": "81fae7613b742b8ce1ed01ef174c4ae71eb70a08adba82cb8c67bdfc7e53bc48"
+      "sha256": "81fae7613b742b8ce1ed01ef174c4ae71eb70a08adba82cb8c67bdfc7e53bc48",
+      "originalLesson": {
+        "title": "Byte the Science Buddy: ChatGPT for Curious Minds",
+        "build": "Pick a \"wonder question\" (why is the sky blue, why do we dream), ask AI, then verify the answer using a book or trusted website.",
+        "outcomes": [
+          "Choose a curious science or history question for the teacher to ask an AI chat tool",
+          "Compare the AI answer with a textbook or trusted website",
+          "Describe one time an AI answer was wrong or too simple"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-4-7",
@@ -2196,7 +2569,7 @@
       "subject": "cs",
       "grade": 5,
       "lesson": 1,
-      "title": "What's Really Inside Byte?",
+      "title": "What's Inside a Computer?",
       "build": "Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner.",
       "outcomes": [
         "Name the job of the CPU, RAM and storage in one sentence each",
@@ -2208,14 +2581,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: What's Really Inside Byte?. Grade: 5. Build: Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner. Outcomes: Name the job of the CPU, RAM and storage in one sentence each; Open a real (unplugged) computer cabinet or diagram and identify 4 parts; Explain why more RAM helps a computer multitask. Specific scene: An unplugged open desktop computer cabinet with CPU cooler, RAM modules, storage drive and power supply clearly visible, beside a simple component-label worksheet.",
       "status": "ready",
-      "sha256": "e6cbef4f332873c5d81e860282fda5fe1a369728988c636f2fdc87f2e33a8010"
+      "sha256": "e6cbef4f332873c5d81e860282fda5fe1a369728988c636f2fdc87f2e33a8010",
+      "originalLesson": {
+        "title": "What's Really Inside Byte?",
+        "build": "Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner.",
+        "outcomes": [
+          "Name the job of the CPU, RAM and storage in one sentence each",
+          "Open a real (unplugged) computer cabinet or diagram and identify 4 parts",
+          "Explain why more RAM helps a computer multitask"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-5-2",
       "subject": "cs",
       "grade": 5,
       "lesson": 2,
-      "title": "Byte Stays Safe: Passwords and Scams",
+      "title": "Stay Safe: Passwords and Scams",
       "build": "Make a fictional practice passphrase of at least 15 characters, explain why length and uniqueness matter, then sort 8 sample messages into suspicious or needs-checking and practise verifying the sender.",
       "outcomes": [
         "Create a long, unique practice passphrase using unrelated words; never share a real password",
@@ -2244,10 +2630,19 @@
       "generatedOn": "2026-12-06",
       "generationMode": "edit",
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Generated or edited for the revised activity and visually checked for the current materials, labels and learning task."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
-      "sha256": "d5b3b510a6dc40f3937639346b4fd30533a1f9cfa5b6e91f1c563e587f178c39"
+      "sha256": "d5b3b510a6dc40f3937639346b4fd30533a1f9cfa5b6e91f1c563e587f178c39",
+      "originalLesson": {
+        "title": "Byte Stays Safe: Passwords and Scams",
+        "build": "Make a fictional practice passphrase of at least 15 characters, explain why length and uniqueness matter, then sort 8 sample messages into suspicious or needs-checking and practise verifying the sender.",
+        "outcomes": [
+          "Create a long, unique practice passphrase using unrelated words; never share a real password",
+          "Spot 3 warning signs of a phishing message",
+          "Explain why passwords should be unique and how a trusted adult can help use a password manager"
+        ]
+      }
     },
     {
       "id": "cs-5-3",
@@ -2273,7 +2668,7 @@
       "subject": "cs",
       "grade": 5,
       "lesson": 4,
-      "title": "Byte Builds an App: App Inventor Basics",
+      "title": "Build an App: App Inventor Basics",
       "build": "Build a 2-screen \"Name Tag\" app: a home screen with a button that opens a profile screen showing a name and a photo.",
       "outcomes": [
         "Design an app screen by dragging buttons, labels and images",
@@ -2285,14 +2680,35 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Builds an App: App Inventor Basics. Grade: 5. Build: Build a 2-screen \"Name Tag\" app: a home screen with a button that opens a profile screen showing a name and a photo. Outcomes: Design an app screen by dragging buttons, labels and images; Connect two screens so a button navigates between them; Test the app live on a phone using the MIT AI2 Companion app. Specific scene: A laptop visual app builder beside two phone mock-up screens for a Name Tag app: a home button and a profile with a fictional name and simple avatar.",
       "status": "ready",
-      "sha256": "5e22205a99b9bb32b226b2f5488e247830737ff958ac5d4d25ef5cfe39d33d29"
+      "sha256": "abbf4310b06dbe26eff6141cd8230ed16d71e545a5bf9fec19be8b345ac03fb9",
+      "originalLesson": {
+        "title": "Byte Builds an App: App Inventor Basics",
+        "build": "Build a 2-screen \"Name Tag\" app: a home screen with a button that opens a profile screen showing a name and a photo.",
+        "outcomes": [
+          "Design an app screen by dragging buttons, labels and images",
+          "Connect two screens so a button navigates between them",
+          "Test the app live on a phone using the MIT AI2 Companion app"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "5e22205a99b9bb32b226b2f5488e247830737ff958ac5d4d25ef5cfe39d33d29",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace the sample name 'Byte' on the right phone with 'Learner'. Preserve App Inventor UI, two app screens and profile picture. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-5-5",
       "subject": "cs",
       "grade": 5,
       "lesson": 5,
-      "title": "Teach Byte to See: My First AI App",
+      "title": "Train an Image Classifier: My First AI App",
       "build": "Train an app to tell apart two classroom objects (a pencil vs a book) using the camera, then show a different message for each.",
       "outcomes": [
         "Train an image-recognition block to tell two objects apart",
@@ -2304,7 +2720,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Teach Byte to See: My First AI App. Grade: 5. Build: Train an app to tell apart two classroom objects (a pencil vs a book) using the camera, then show a different message for each. Outcomes: Train an image-recognition block to tell two objects apart; Wire the recognition result to show a message on screen; Explain, simply, that the app learned from example photos, not rules someone typed. Specific scene: A phone camera classifier identifying a pencil and a book, with the two real objects on the desk and a laptop showing two training categories.",
       "status": "ready",
-      "sha256": "ee105a43f2e5dc1c702b996397c561ad24fc520463074385f91cdcfa48f4e223"
+      "sha256": "ee105a43f2e5dc1c702b996397c561ad24fc520463074385f91cdcfa48f4e223",
+      "originalLesson": {
+        "title": "Teach Byte to See: My First AI App",
+        "build": "Train an app to tell apart two classroom objects (a pencil vs a book) using the camera, then show a different message for each.",
+        "outcomes": [
+          "Train an image-recognition block to tell two objects apart",
+          "Wire the recognition result to show a message on screen",
+          "Explain, simply, that the app learned from example photos, not rules someone typed"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-5-6",
@@ -2348,7 +2777,7 @@
       "subject": "cs",
       "grade": 5,
       "lesson": 7,
-      "title": "Ask Byte Anything, Carefully",
+      "title": "Ask AI, Then Check",
       "build": "The class asks the teacher's AI chat for a short list, then a short story, on the same topic, compares which format suits the task best, then tests one potentially biased prompt.",
       "outcomes": [
         "Write a prompt that asks AI for a specific format (a table, a list, a short story)",
@@ -2360,7 +2789,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Ask Byte Anything, Carefully. Grade: 5. Build: The class asks the teacher's AI chat for a short list, then a short story, on the same topic, compares which format suits the task best, then tests one potentially biased prompt. Outcomes: Write a prompt that asks AI for a specific format (a table, a list, a short story); Ask AI the same question twice and compare the two answers; Spot one example of a one-sided or biased AI answer and explain a fairer version. Specific scene: A teacher’s laptop with a short list and short story about the same robot topic side by side, beside a paper worksheet checking an unfair stereotype in a prompt.",
       "status": "ready",
-      "sha256": "3ccb61e1c4897a656cc000bfa8db41d29c4cd1069e8a7a88a489cfe718980b39"
+      "sha256": "3ccb61e1c4897a656cc000bfa8db41d29c4cd1069e8a7a88a489cfe718980b39",
+      "originalLesson": {
+        "title": "Ask Byte Anything, Carefully",
+        "build": "The class asks the teacher's AI chat for a short list, then a short story, on the same topic, compares which format suits the task best, then tests one potentially biased prompt.",
+        "outcomes": [
+          "Write a prompt that asks AI for a specific format (a table, a list, a short story)",
+          "Ask AI the same question twice and compare the two answers",
+          "Spot one example of a one-sided or biased AI answer and explain a fairer version"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-5-8",
@@ -2405,7 +2847,7 @@
       "subject": "cs",
       "grade": 6,
       "lesson": 2,
-      "title": "Byte's First Web Page: HTML Elements",
+      "title": "My First Web Page: HTML Elements",
       "build": "Build the skeleton of a personal web page using a header, a main section and a footer, each holding real content.",
       "outcomes": [
         "Create an HTML file with a correct document structure",
@@ -2417,7 +2859,28 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte's First Web Page: HTML Elements. Grade: 6. Build: Build the skeleton of a personal web page using a header, a main section and a footer, each holding real content. Outcomes: Create an HTML file with a correct document structure; Use semantic elements (header, main, footer, section) instead of generic boxes; Explain why semantic HTML helps screen readers and search engines. Specific scene: A laptop with HTML code on one side and a simple unstyled page visibly divided into a header, main content and footer on the other.",
       "status": "ready",
-      "sha256": "12c3e1e0a6dfd00e4c88865c25b61602e7cd53509ac53d5029f4ee7fb4e03e52"
+      "sha256": "b8be3ebea54c1f01a38fa795940decf1e1a3be9dd56836cc1c05d825478f1f48",
+      "originalLesson": {
+        "title": "Byte's First Web Page: HTML Elements",
+        "build": "Build the skeleton of a personal web page using a header, a main section and a footer, each holding real content.",
+        "outcomes": [
+          "Create an HTML file with a correct document structure",
+          "Use semantic elements (header, main, footer, section) instead of generic boxes",
+          "Explain why semantic HTML helps screen readers and search engines"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "12c3e1e0a6dfd00e4c88865c25b61602e7cd53509ac53d5029f4ee7fb4e03e52",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace heading 'Hi, I'm Byte' with 'My First Web Page' on both code and preview. Replace footer '© 2025 Byte' with 'My Web Project' in both. No Byte anywhere. Preserve semantic HTML and the rest of the scene. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-6-3",
@@ -2500,7 +2963,7 @@
       "subject": "cs",
       "grade": 6,
       "lesson": 7,
-      "title": "Byte Comes Alive: JavaScript Basics",
+      "title": "Make a Web Page Interactive: JavaScript Basics",
       "build": "Add a \"like\" button that changes colour and count when clicked, and a simple contact form that warns if the name field is empty.",
       "outcomes": [
         "Change an element’s text or colour when a button is clicked",
@@ -2512,7 +2975,34 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Comes Alive: JavaScript Basics. Grade: 6. Build: Add a \"like\" button that changes colour and count when clicked, and a simple contact form that warns if the name field is empty. Outcomes: Change an element’s text or colour when a button is clicked; Validate that a form field is not left empty before submitting; Explain the difference between HTML (structure), CSS (style) and JavaScript (behaviour). Specific scene: A laptop web page with a heart-like button and visible count, and a contact form with an empty name field and a clear validation message.",
       "status": "ready",
-      "sha256": "a45834be11752c635f85f2af82d2ca9c601b0a586291fbae888fac5603eb86b1"
+      "sha256": "672a11af1b783383a2a99de2d314e820898920abd2d364d8772f18fc148be466",
+      "originalLesson": {
+        "title": "Byte Comes Alive: JavaScript Basics",
+        "build": "Add a \"like\" button that changes colour and count when clicked, and a simple contact form that warns if the name field is empty.",
+        "outcomes": [
+          "Change an element’s text or colour when a button is clicked",
+          "Validate that a form field is not left empty before submitting",
+          "Explain the difference between HTML (structure), CSS (style) and JavaScript (behaviour)"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "a45834be11752c635f85f2af82d2ca9c601b0a586291fbae888fac5603eb86b1",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace the screen heading with 'Make a Web Page Interactive'. Keep the Like button, counter, form and validation message. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        },
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "ed8374f10e781ccaa090f25e46d29a0a49418d428b29deb668715783353e97f2",
+          "prompt": "Use case: text-localization. Edit target: the provided laptop photo. Change ONLY the browser address bar from file:///C:/Projects/Byte/index.html to file:///C:/Projects/WebPage/index.html. Preserve every other pixel as closely as possible: heading Make a Web Page Interactive, Like button, 27 likes, Contact Us form and red validation message, laptop, photographic scene, colors and crop. Remove the word Byte completely from the address bar; no other edits."
+        }
+      ]
     },
     {
       "id": "cs-6-8",
@@ -2557,7 +3047,7 @@
       "subject": "cs",
       "grade": 7,
       "lesson": 1,
-      "title": "Byte Speaks Python",
+      "title": "Start Programming in Python",
       "build": "Write a program that asks for a name and age, then prints a personalised sentence using both.",
       "outcomes": [
         "Write a Python program that prints a greeting using a variable",
@@ -2569,14 +3059,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Speaks Python. Grade: 7. Build: Write a program that asks for a name and age, then prints a personalised sentence using both. Outcomes: Write a Python program that prints a greeting using a variable; Take user input and convert it to the right data type; Explain the difference between a string, an integer and a float. Specific scene: A laptop Python terminal asking for a fictional name and age and printing a personalised greeting, beside a short input-to-output flowchart.",
       "status": "ready",
-      "sha256": "62a4a435c133e4f81a6c47da4e6ee9c4b80e7c9a80ef0d651f8d66784da215a4"
+      "sha256": "62a4a435c133e4f81a6c47da4e6ee9c4b80e7c9a80ef0d651f8d66784da215a4",
+      "originalLesson": {
+        "title": "Byte Speaks Python",
+        "build": "Write a program that asks for a name and age, then prints a personalised sentence using both.",
+        "outcomes": [
+          "Write a Python program that prints a greeting using a variable",
+          "Take user input and convert it to the right data type",
+          "Explain the difference between a string, an integer and a float"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-7-2",
       "subject": "cs",
       "grade": 7,
       "lesson": 2,
-      "title": "Byte Makes Choices",
+      "title": "Make Choices with if, elif and else",
       "build": "Build a program that takes a test score and prints the correct grade (A, B, C, Fail) using if/elif/else.",
       "outcomes": [
         "Write an if/else statement that branches on a condition",
@@ -2588,14 +3091,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Makes Choices. Grade: 7. Build: Build a program that takes a test score and prints the correct grade (A, B, C, Fail) using if/elif/else. Outcomes: Write an if/else statement that branches on a condition; Combine two conditions using and / or; Build a simple grading program with multiple branches. Specific scene: A laptop Python grading program with if, elif and else branches beside a paper decision tree mapping test scores to A, B, C and Fail.",
       "status": "ready",
-      "sha256": "813aebbca08c56a49a3d447db35c50b1ce0c9ecebadaba940fcd10ba96f1e065"
+      "sha256": "813aebbca08c56a49a3d447db35c50b1ce0c9ecebadaba940fcd10ba96f1e065",
+      "originalLesson": {
+        "title": "Byte Makes Choices",
+        "build": "Build a program that takes a test score and prints the correct grade (A, B, C, Fail) using if/elif/else.",
+        "outcomes": [
+          "Write an if/else statement that branches on a condition",
+          "Combine two conditions using and / or",
+          "Build a simple grading program with multiple branches"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-7-3",
       "subject": "cs",
       "grade": 7,
       "lesson": 3,
-      "title": "Byte Repeats Itself",
+      "title": "Repeat with Loops",
       "build": "Build a number-guessing game: the computer picks a number, and a while loop keeps asking until the player guesses correctly.",
       "outcomes": [
         "Use a for loop to repeat an action a set number of times",
@@ -2607,14 +3123,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Repeats Itself. Grade: 7. Build: Build a number-guessing game: the computer picks a number, and a while loop keeps asking until the player guesses correctly. Outcomes: Use a for loop to repeat an action a set number of times; Use a while loop that stops based on a condition, not a fixed count; Avoid writing an infinite loop by mistake. Specific scene: A laptop Python number-guessing game terminal with repeated guesses and a final correct result beside a while-loop flowchart.",
       "status": "ready",
-      "sha256": "3bbdaa299721e30e978fea6346bcd0e63c29a8a884ce097dfdc69feed6520c32"
+      "sha256": "3bbdaa299721e30e978fea6346bcd0e63c29a8a884ce097dfdc69feed6520c32",
+      "originalLesson": {
+        "title": "Byte Repeats Itself",
+        "build": "Build a number-guessing game: the computer picks a number, and a while loop keeps asking until the player guesses correctly.",
+        "outcomes": [
+          "Use a for loop to repeat an action a set number of times",
+          "Use a while loop that stops based on a condition, not a fixed count",
+          "Avoid writing an infinite loop by mistake"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-7-4",
       "subject": "cs",
       "grade": 7,
       "lesson": 4,
-      "title": "Byte Organizes a Job: Functions",
+      "title": "Organize a Program with Functions",
       "build": "Write a set of small maths functions (area of a rectangle, a circle, a triangle) and call them from a simple menu program.",
       "outcomes": [
         "Write a function that takes parameters and returns a value",
@@ -2626,14 +3155,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Organizes a Job: Functions. Grade: 7. Build: Write a set of small maths functions (area of a rectangle, a circle, a triangle) and call them from a simple menu program. Outcomes: Write a function that takes parameters and returns a value; Call the same function multiple times with different inputs; Explain why functions avoid repeating the same code. Specific scene: A laptop Python program with three small area functions for a rectangle, circle and triangle, beside the three drawn shapes and a simple menu.",
       "status": "ready",
-      "sha256": "243974296ac00d805171508faa8e310d05911a59371944ad75b8db305ce72de1"
+      "sha256": "243974296ac00d805171508faa8e310d05911a59371944ad75b8db305ce72de1",
+      "originalLesson": {
+        "title": "Byte Organizes a Job: Functions",
+        "build": "Write a set of small maths functions (area of a rectangle, a circle, a triangle) and call them from a simple menu program.",
+        "outcomes": [
+          "Write a function that takes parameters and returns a value",
+          "Call the same function multiple times with different inputs",
+          "Explain why functions avoid repeating the same code"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-7-5",
       "subject": "cs",
       "grade": 7,
       "lesson": 5,
-      "title": "Byte's Filing Cabinet",
+      "title": "Store Contacts with Dictionaries and Files",
       "build": "Build a simple contacts book: store names and numbers in a dictionary, and save/load them from a text file so the data survives restarting the program.",
       "outcomes": [
         "Store and update a list of items, and a dictionary of key-value pairs",
@@ -2645,7 +3187,20 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte's Filing Cabinet. Grade: 7. Build: Build a simple contacts book: store names and numbers in a dictionary, and save/load them from a text file so the data survives restarting the program. Outcomes: Store and update a list of items, and a dictionary of key-value pairs; Read from and write to a text file; Build a program that saves data so it survives after the program closes. Specific scene: A laptop showing a simple Python contacts dictionary and a saved text file beside a small paper contact-book illustration with fictional sample entries.",
       "status": "ready",
-      "sha256": "8c0427196e0360140e839e3695d18f72b5af4dcc4eab200a950bdf7cf54ae4d2"
+      "sha256": "8c0427196e0360140e839e3695d18f72b5af4dcc4eab200a950bdf7cf54ae4d2",
+      "originalLesson": {
+        "title": "Byte's Filing Cabinet",
+        "build": "Build a simple contacts book: store names and numbers in a dictionary, and save/load them from a text file so the data survives restarting the program.",
+        "outcomes": [
+          "Store and update a list of items, and a dictionary of key-value pairs",
+          "Read from and write to a text file",
+          "Build a program that saves data so it survives after the program closes"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-7-6",
@@ -2709,7 +3264,7 @@
       "subject": "cs",
       "grade": 8,
       "lesson": 1,
-      "title": "Byte Thinks in Objects",
+      "title": "Model Game Characters with Classes and Objects",
       "build": "Build a Character class with health and attack, create two objects and test their state changes. As an extension, add a shield-equipped subclass using inheritance.",
       "outcomes": [
         "Define a simple class with attributes and a method",
@@ -2731,8 +3286,8 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Made the shield subclass a stretch task; the image shows the core character and that optional extension."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
       "sha256": "c7aacc0e8c99adfa9b3e6798cc62a03a201a95764b5f803869dcd07f9af2b9d0"
     },
@@ -2741,7 +3296,7 @@
       "subject": "cs",
       "grade": 8,
       "lesson": 2,
-      "title": "Byte Opens a Window: Pygame Basics",
+      "title": "Open a Game Window: Pygame Basics",
       "build": "Build a Pygame window that draws a coloured background, 2 shapes, one line of text, and one image, refreshing smoothly.",
       "outcomes": [
         "Create a Pygame window with a working game loop",
@@ -2753,14 +3308,27 @@
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Opens a Window: Pygame Basics. Grade: 8. Build: Build a Pygame window that draws a coloured background, 2 shapes, one line of text, and one image, refreshing smoothly. Outcomes: Create a Pygame window with a working game loop; Draw shapes and display text in specific colours and positions; Display an image on the screen at a chosen coordinate. Specific scene: A laptop Pygame window containing a coloured background, a circle, a rectangle, a short greeting and a small sprite image.",
       "status": "ready",
-      "sha256": "11b0f982b770b326a17eb2d7b503d703c2ba60e8b5df9fc1904626e283897d95"
+      "sha256": "11b0f982b770b326a17eb2d7b503d703c2ba60e8b5df9fc1904626e283897d95",
+      "originalLesson": {
+        "title": "Byte Opens a Window: Pygame Basics",
+        "build": "Build a Pygame window that draws a coloured background, 2 shapes, one line of text, and one image, refreshing smoothly.",
+        "outcomes": [
+          "Create a Pygame window with a working game loop",
+          "Draw shapes and display text in specific colours and positions",
+          "Display an image on the screen at a chosen coordinate"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-8-3",
       "subject": "cs",
       "grade": 8,
       "lesson": 3,
-      "title": "Byte Reacts: Events and Collisions",
+      "title": "Respond to Events and Collisions",
       "build": "Move a player shape with the arrow keys and detect contact with a moving shape. A supplied rotation helper makes the player face the mouse; writing the rotation maths is an extension.",
       "outcomes": [
         "Move an object on screen using keyboard events",
@@ -2782,10 +3350,18 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Provided the mouse-facing helper; the visible movement/collision result is unchanged."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
-      "sha256": "ee5169dbfa462199d538ecb142e23e90904167e4a986f000d794abea1e84f637"
+      "sha256": "b904fb5e1e1c965ee30658fbc935d799e4fe02f4eb76bcf3627488523589ed9a",
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "ee5169dbfa462199d538ecb142e23e90904167e4a986f000d794abea1e84f637",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace window title 'Byte Reacts' with 'Events and Collisions'. Keep all game elements and controls. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-8-4",
@@ -2862,7 +3438,7 @@
       "subject": "cs",
       "grade": 8,
       "lesson": 7,
-      "title": "Byte Remembers: Intro to Databases",
+      "title": "Save High Scores: Intro to Databases",
       "build": "Create a SQLite high-scores table from a guided example and connect a supplied storage helper to Space Hunter. Insert a fictional player score, restart the game and check that the top 5 scores reload.",
       "outcomes": [
         "Create a high-scores table from a guided SQLite example",
@@ -2884,8 +3460,8 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Specified guided SQL and a storage helper; the image shows a fictional high-score table and the game result."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
       "sha256": "2e1785bb7598c097dd7770c76260407ad2a7f9da33bf92aa22c5c8c6da4a0af7"
     },
@@ -2947,7 +3523,7 @@
       "subject": "cs",
       "grade": 9,
       "lesson": 2,
-      "title": "Byte Talks to the World: APIs",
+      "title": "Connect to Web Services: APIs",
       "build": "Extend the earlier Flask app to display public weather or other sample API data. Use a saved response for offline practice and test a connection timeout and a missing value.",
       "outcomes": [
         "Explain what an API is and request data from a teacher-approved endpoint",
@@ -2969,17 +3545,25 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Moved after Flask and added offline/fault checks; the image still shows the same API-data web page."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
-      "sha256": "57c1d5f1e85067d31fa66093d66730ae833bd4300c3dbc6755ede38abea42ac0"
+      "sha256": "b01c4e5b82b42ddd2832e42b3d06178235ce775ff4b34c808db103cc93b72b63",
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "57c1d5f1e85067d31fa66093d66730ae833bd4300c3dbc6755ede38abea42ac0",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace all 'Byte Weather (API)' titles including tab with 'Weather API'. Keep Bengaluru weather, JSON sample and fetch/display notes. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-9-2",
       "subject": "cs",
       "grade": 9,
       "lesson": 1,
-      "title": "Byte Goes Full-Stack: Python Web Apps with Flask",
+      "title": "Build a Python Web App with Flask",
       "build": "Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page.",
       "outcomes": [
         "Set up a Flask app with at least 2 routes",
@@ -2992,14 +3576,35 @@
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Goes Full-Stack: Python Web Apps with Flask. Grade: 9. Build: Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page. Outcomes: Set up a Flask app with at least 2 routes; Render dynamic data into an HTML page using a template; Accept form input from a web page and respond with it. Specific scene: A laptop browser with a simple name-entry form and a second personalised welcome page, beside a compact Flask route diagram.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "c9107bfda5ac7b8a23f8258ffea76607b1f602f8ad87665d52f6f4a4268df72d"
+      "sha256": "c5668d46f410ea8a317831d7669611a04f936ed9af09e5d24a1136815027186b",
+      "originalLesson": {
+        "title": "Byte Goes Full-Stack: Python Web Apps with Flask",
+        "build": "Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page.",
+        "outcomes": [
+          "Set up a Flask app with at least 2 routes",
+          "Render dynamic data into an HTML page using a template",
+          "Accept form input from a web page and respond with it"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "c9107bfda5ac7b8a23f8258ffea76607b1f602f8ad87665d52f6f4a4268df72d",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace entered name 'Byte' with 'Learner' and greeting with 'Welcome, Learner!'. Keep Flask diagram, endpoints and app layout. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-9-3",
       "subject": "cs",
       "grade": 9,
       "lesson": 3,
-      "title": "Data Byte Can Learn From: Pandas Basics",
+      "title": "Prepare Data with Pandas",
       "build": "Load a public population CSV or a fictional attendance dataset into pandas, clean it, summarise it and chart one insight. Use synthetic student records throughout.",
       "outcomes": [
         "Load a CSV file into a pandas DataFrame",
@@ -3022,8 +3627,8 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Specified public or synthetic data and made pandas optional; the population-data illustration remains appropriate."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
       "sha256": "885cea2e5aeadfe54e68480c4de45f844b6068ff8eafe98eae25b05041d56453"
     },
@@ -3065,7 +3670,7 @@
       "subject": "cs",
       "grade": 9,
       "lesson": 5,
-      "title": "Teach Byte to Decide: Intro to Machine Learning",
+      "title": "Train a Classifier: Intro to Machine Learning",
       "build": "Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy.",
       "outcomes": [
         "Explain, in plain language, how a classifier learns from labelled examples",
@@ -3078,14 +3683,27 @@
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Teach Byte to Decide: Intro to Machine Learning. Grade: 9. Build: Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy. Outcomes: Explain, in plain language, how a classifier learns from labelled examples; Train a simple classifier (for example, on the classic iris flower dataset) using scikit-learn; Measure how accurate the trained model is on new, unseen data. Specific scene: A laptop machine-learning notebook with a small labelled iris-flower dataset, separate training and test points and an accuracy chart.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "ccfcb72598be10367135a84ade43616ab38808e5dceb5da68f0ca5878b0d53cb"
+      "sha256": "ccfcb72598be10367135a84ade43616ab38808e5dceb5da68f0ca5878b0d53cb",
+      "originalLesson": {
+        "title": "Teach Byte to Decide: Intro to Machine Learning",
+        "build": "Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy.",
+        "outcomes": [
+          "Explain, in plain language, how a classifier learns from labelled examples",
+          "Train a simple classifier (for example, on the classic iris flower dataset) using scikit-learn",
+          "Measure how accurate the trained model is on new, unseen data"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-9-6",
       "subject": "cs",
       "grade": 9,
       "lesson": 6,
-      "title": "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics",
+      "title": "Cybersecurity: Practise on Your Own App",
       "build": "On a local, deliberately vulnerable practice app with dummy accounts, demonstrate a SQL-injection weakness, fix it with parameterised queries, and compare plain text with a library-generated password hash. Keep the practice app off public hosting.",
       "outcomes": [
         "Explain phishing, SQL injection and weak passwords using a local practice system",
@@ -3107,10 +3725,18 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Clarified local dummy accounts and library hashing; the illustration shows the same practice security comparison."
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
       },
-      "sha256": "06d472b0f3e00bb00e6204183a1ef0148185e15affbe8f4b113da491e9a4ec98"
+      "sha256": "23c847a3d1be69619f06355b9b8761775ff2830a4ac34b36288d634b9641dabf",
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "06d472b0f3e00bb00e6204183a1ef0148185e15affbe8f4b113da491e9a4ec98",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace worksheet heading 'Byte’s Safety Net' with 'Cybersecurity Practice'. Keep all other worksheet content and practice-login interfaces. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-9-7",
@@ -3169,7 +3795,7 @@
       "subject": "cs",
       "grade": 10,
       "lesson": 1,
-      "title": "Byte Finds a Problem Worth Solving",
+      "title": "Find a Problem Worth Solving",
       "build": "Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help.",
       "outcomes": [
         "Interview 2 people about a real, specific problem they face",
@@ -3182,7 +3808,20 @@
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Finds a Problem Worth Solving. Grade: 10. Build: Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help. Outcomes: Interview 2 people about a real, specific problem they face; Turn a vague complaint into a clear, testable requirement; Choose one problem to solve as this year’s capstone project. Specific scene: A project-research notebook with two interview note cards and exactly three prioritised software requirements beside a laptop.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "27cd35e78576b5c2d3209e24edfd23873bb581151f6c7847797c60fe4c7980aa"
+      "sha256": "27cd35e78576b5c2d3209e24edfd23873bb581151f6c7847797c60fe4c7980aa",
+      "originalLesson": {
+        "title": "Byte Finds a Problem Worth Solving",
+        "build": "Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help.",
+        "outcomes": [
+          "Interview 2 people about a real, specific problem they face",
+          "Turn a vague complaint into a clear, testable requirement",
+          "Choose one problem to solve as this year’s capstone project"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-10-2",
@@ -3208,7 +3847,7 @@
       "subject": "cs",
       "grade": 10,
       "lesson": 5,
-      "title": "Byte Under Attack: Security Testing Your Own Project",
+      "title": "Test the Security of Your Own Project",
       "build": "Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found.",
       "outcomes": [
         "Check the capstone project’s forms for basic input validation",
@@ -3221,14 +3860,27 @@
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte Under Attack: Security Testing Your Own Project. Grade: 10. Build: Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found. Outcomes: Check the capstone project’s forms for basic input validation; Test for and fix one SQL-injection-style weakness, if a database is used; Make sure no password or API key is stored in plain text in the project. Specific scene: A laptop student web app beside a security checklist covering input validation, database queries and secret handling, with corrected fields highlighted.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "d79b150c229bb05c2d1ee8942f39492a34bb768e77dd886ae5fb328fb6206418"
+      "sha256": "d79b150c229bb05c2d1ee8942f39492a34bb768e77dd886ae5fb328fb6206418",
+      "originalLesson": {
+        "title": "Byte Under Attack: Security Testing Your Own Project",
+        "build": "Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found.",
+        "outcomes": [
+          "Check the capstone project’s forms for basic input validation",
+          "Test for and fix one SQL-injection-style weakness, if a database is used",
+          "Make sure no password or API key is stored in plain text in the project"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      }
     },
     {
       "id": "cs-10-4",
       "subject": "cs",
       "grade": 10,
       "lesson": 6,
-      "title": "Byte in the Cloud: Deploying for Real",
+      "title": "Deploy Your Project to the Cloud",
       "build": "Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link.",
       "outcomes": [
         "Prepare a Flask (or static) project for deployment",
@@ -3241,7 +3893,28 @@
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Byte in the Cloud: Deploying for Real. Grade: 10. Build: Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link. Outcomes: Prepare a Flask (or static) project for deployment; Deploy it to a free hosting service so it has a public URL; Explain, simply, what an environment variable is and why secrets should never be hard-coded. Specific scene: A laptop deployment dashboard with a successful status beside a browser showing the same finished Flask app at a fictional public URL.",
       "status": "ready",
       "completedOn": "2026-12-06",
-      "sha256": "222aaee3c2539f23f794e71dc3078e1bfe829eb081341f670b4c2ac9fde593f7"
+      "sha256": "7781a6f732136f86d3371e72248402b3338acc1fd1c6a405c5b4f008540bd53d",
+      "originalLesson": {
+        "title": "Byte in the Cloud: Deploying for Real",
+        "build": "Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link.",
+        "outcomes": [
+          "Prepare a Flask (or static) project for deployment",
+          "Deploy it to a free hosting service so it has a public URL",
+          "Explain, simply, what an environment variable is and why secrets should never be hard-coded"
+        ]
+      },
+      "curriculumReview": {
+        "date": "2026-12-07",
+        "note": "Reviewed after removal of recurring mascot names. The illustrated project and materials are unchanged; any paper animal is an example craft, not a required series character."
+      },
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "222aaee3c2539f23f794e71dc3078e1bfe829eb081341f670b4c2ac9fde593f7",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace project name ByteNote everywhere (including browser tab, URLs, app title and hosting service) with ClassNotes / classnotes as appropriate. Keep deployment status and security reminders. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ]
     },
     {
       "id": "cs-10-5",

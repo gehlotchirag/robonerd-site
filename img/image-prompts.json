@@ -57,7 +57,16 @@
     {
       "name": "cs-g1",
       "file": "img/courses/cs-g1.jpg",
-      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A desktop computer, full keyboard and mouse on a school desk. On the monitor is a child's simple digital robot ID card with a friendly robot made of geometric shapes and colored shapes around it. A matching small paper robot drawing rests by the keyboard. Focus on learning computer input and output; screen graphic is flat, recognizably inside the real monitor."
+      "prompt": "Use case: photorealistic-natural. Asset type: square curriculum project photograph for an Indian school robotics and computer science website. Documentary DSLR photograph, natural daylight, precise physical materials, sharp subject, soft classroom background, clean pale wood workbench. Square composition, complete main objects centered with ample margin so nothing is cropped. Realistic achievable student project, no fantasy devices, no people, no hands, no watermarks, no decorative text or captions. A desktop computer, full keyboard and mouse on a school desk. On the monitor is a child's simple digital robot ID card with a friendly robot made of geometric shapes and colored shapes around it. A matching small paper robot drawing rests by the keyboard. Focus on learning computer input and output; screen graphic is flat, recognizably inside the real monitor.",
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "cc30d16bc57cfbc195620b1ecd637ef241f91fb6cc878693131d9f942db90949",
+          "prompt": "Use case: text-localization. Edit target: this educational project thumbnail. Replace name 'ROBO-PUP' on the computer's robot ID card with 'MY ROBOT'. Preserve all other objects and labels. Preserve the original photorealistic classroom scene, camera framing, objects, lighting, colors and all unrelated text. Make only the specified label correction. Keep labels accurate and readable; no new mascot, no watermark."
+        }
+      ],
+      "sha256": "71723353927330aa077a62bc7999d347656241e69fa788145c6e4ac3df7495da"
     },
     {
       "name": "cs-g2",
