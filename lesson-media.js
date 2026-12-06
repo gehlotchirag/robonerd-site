@@ -50,9 +50,9 @@ window.LESSON_MEDIA = {
         "build": "Build a marble run that rings a small bell at the end, then change the slope and retest."
       },
       "Robo-Recycler: Magnetic Sorting": {
-        "src": "/img/lessons/robo-2-2.jpg",
-        "alt": "A bar magnet sorting metal paperclips and washers into one tray while wooden and plastic objects remain in a second tray",
-        "build": "Build a tray sorter: a magnet pulls metal objects into one bin, and the class makes a second pile by looking at examples."
+        "src": "/img/lessons/robo-2-2-v2.jpg",
+        "alt": "A magnet lifts steel paper clips into a magnetic tray, beside a non-magnetic tray containing wood, plastic and aluminium foil",
+        "build": "Build a tray sorter with bins labelled magnetic and non-magnetic. Test steel paper clips, wood, plastic and aluminium foil; then compare the magnet rule with sorting example cards."
       },
       "Lift the Parcel!": {
         "src": "/img/lessons/robo-2-3.jpg",
@@ -65,9 +65,9 @@ window.LESSON_MEDIA = {
         "build": "A card robot arm on a lolly-stick frame, raised by one syringe pair, that moves 3 blocks into a cup."
       },
       "Capstone: The Robo-Post Office Opens Today": {
-        "src": "/img/lessons/robo-2-5.jpg",
-        "alt": "A complete miniature classroom post office with cardboard parcels, a pulley lift, a magnet sorting tray and looped arrow route cards",
-        "build": "Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter splits metal and not-metal, and the route is written as a loop."
+        "src": "/img/lessons/robo-2-5-v2.jpg",
+        "alt": "A cardboard Post Office pulley lift and loop route beside a sorter labelled magnetic and non-magnetic, with steel clips and aluminium foil in different bins",
+        "build": "Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter separates magnetic and non-magnetic materials, and the route is written as a loop."
       }
     },
     "3": {
@@ -79,7 +79,7 @@ window.LESSON_MEDIA = {
       "Why Won't the Bulb Glow?": {
         "src": "/img/lessons/robo-3-2.jpg",
         "alt": "A simple gap-testing circuit and push-button doorbell with a 9V battery, an LED, two axial 220-ohm resistors and a black piezo buzzer",
-        "build": "Build a gap hunter and a doorbell with a 9 V battery, an LED with two 220-ohm resistors, and a buzzer."
+        "build": "Build a gap hunter with a 9 V battery, a red indicator LED rated for at least 20 mA, and two 220-ohm resistors in series with the LED (440 ohms total). Add a separately switched 9 V active-buzzer branch, using the circuit guide."
       },
       "Guard the Treasure Box": {
         "src": "/img/lessons/robo-3-3.jpg",
@@ -114,9 +114,9 @@ window.LESSON_MEDIA = {
         "build": "Build a conductor tester, then a buzz-wire game."
       },
       "Why Did the LED Go Pop?": {
-        "src": "/img/lessons/robo-4-3.jpg",
-        "alt": "A simple breadboard signal board with three LEDs and protective axial resistors, powered by a battery",
-        "build": "Build a three-LED signal board."
+        "src": "/img/lessons/robo-4-3-v2.jpg",
+        "alt": "A 9 V battery powers an illustrative three-LED signal board with two 220-ohm series resistors per branch and a spare resistor for comparing brightness",
+        "build": "Build a three-LED signal board at 9 V. Use indicator LEDs rated for at least 20 mA and two 220-ohm resistors in series with each LED; compare one branch with a third series resistor, following the circuit guide."
       },
       "The Secret Map of a Circuit": {
         "src": "/img/lessons/robo-4-4.jpg",
@@ -153,27 +153,27 @@ window.LESSON_MEDIA = {
       "Wake Up the Tiny Brain": {
         "src": "/img/lessons/robo-5-1.jpg",
         "alt": "A blue microcontroller board with its tiny onboard LED lit, beside a laptop displaying corresponding short block and text blink programs",
-        "build": "Blink the on-board LED in blocks, then in code."
+        "build": "Blink the on-board LED in blocks, change a delay variable, then trace and debug the equivalent prepared text code."
       },
       "Traffic Light for Robo-Pup's Road": {
         "src": "/img/lessons/robo-5-2.jpg",
         "alt": "A blue microcontroller connected to a breadboard with red, yellow and green LEDs and three resistors, forming a miniature traffic light",
-        "build": "Build a three-LED traffic light."
+        "build": "Build a three-LED traffic light, predict its state sequence on paper, then run and debug matching block and text programs."
       },
       "Press to Answer: The Quiz Buzzer": {
         "src": "/img/lessons/robo-5-3.jpg",
         "alt": "A student quiz-buzzer build with one large push button, a piezo buzzer and a microcontroller connected neatly on a breadboard",
-        "build": "Build a quiz buzzer."
+        "build": "Build a quiz buzzer and test pressed and released states with a simple state table and prepared button-reading code."
       },
       "Count the Visitors": {
         "src": "/img/lessons/robo-5-4.jpg",
         "alt": "A push-button visitor counter wired to a four-DIGIT red seven-segment display reading 0012, with microcontroller and breadboard",
-        "build": "Build a visitor counter: a push button counts each person and a 4-digit 7-segment display shows the total."
+        "build": "Build a visitor counter with a push button and a 4-digit 7-segment display. Use prepared display and button-debounce helpers, then trace and update the count variable."
       },
       "Mix a Mood Light": {
         "src": "/img/lessons/robo-5-5.jpg",
         "alt": "A small RGB mood light glowing purple, controlled by a prominent rotary potentiometer knob and microcontroller on a breadboard",
-        "build": "Build a mood light controlled by a knob."
+        "build": "Build a knob-controlled mood light, using a table of sample inputs and prepared blocks or text code to map readings to brightness."
       },
       "Is It Dark Yet? The Light Meter": {
         "src": "/img/lessons/robo-5-6.jpg",
@@ -183,7 +183,7 @@ window.LESSON_MEDIA = {
       "Beat the Buzzer: The Reaction Game": {
         "src": "/img/lessons/robo-5-7.jpg",
         "alt": "A tabletop electronic reaction game with a start LED, response push button, buzzer and display for elapsed time, neatly wired to a microcontroller",
-        "build": "Build a reaction game."
+        "build": "Build a reaction game from a state sketch and prepared timer code; record an early press, a valid result and a timeout."
       }
     },
     "6": {
@@ -239,10 +239,10 @@ window.LESSON_MEDIA = {
         "alt": "A student racing rover on an oval tape track beside a stopwatch and a paper results table with five lap entries",
         "build": "Build the racer and time five laps."
       },
-      "What Did the Rover Record? A Python Lap Report": {
+      "What Did the Rover Record? A Lap Report": {
         "src": "/img/lessons/robo-7-4.jpg",
         "alt": "A laptop running a Python lap-time report beside a handwritten five-lap data table with average and fastest time circled",
-        "build": "Write a Python script that reports lap times, or work out the average and best lap on a paper table."
+        "build": "Make a lap report from five trials using a paper table or a prepared Python template. The core assessment checks the data and comparison; the Python extension separately checks the list and function."
       },
       "Push It Out: Sumo Ring": {
         "src": "/img/lessons/robo-7-5.jpg",
@@ -303,7 +303,7 @@ window.LESSON_MEDIA = {
       }
     },
     "9": {
-      "The Door Remembers: State Machines": {
+      "The Crossing Remembers: State Machines": {
         "src": "/img/lessons/robo-9-1.jpg",
         "alt": "A model pedestrian crossing controller with vehicle red-yellow-green LEDs, pedestrian red-green LEDs and a request button, beside a simple paper state-transition diagram",
         "build": "Build a model crossing controller."
@@ -355,10 +355,10 @@ window.LESSON_MEDIA = {
         "alt": "A sensor data-quality report on paper and a laptop, with one missing reading and one outlier clearly highlighted beside a real sensor probe",
         "build": "Write a data-quality report."
       },
-      "Can We Predict Tomorrow? The Roof Weather Station": {
+      "What Is the Weather Doing? A Weather Station": {
         "src": "/img/lessons/robo-10-2.jpg",
         "alt": "An ESP32 weather-station prototype with temperature and humidity sensor, small display and notebook weather graphs",
-        "build": "Build a weather station."
+        "build": "Build a weather station in a safely accessible location, log readings and compare them with a reference. Explain what the observations can and cannot tell us about tomorrow."
       },
       "What Time Is It, Really? The Internet Clock": {
         "src": "/img/lessons/robo-10-3.jpg",
@@ -432,9 +432,9 @@ window.LESSON_MEDIA = {
         "build": "Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook."
       },
       "Robo-Recycler: Sort by a Rule, Sort by Examples": {
-        "src": "/img/lessons/cs-2-2.jpg",
-        "alt": "Two sorting trays containing metal versus non-metal classroom items, a bar magnet and a laptop displaying two groups of object examples",
-        "build": "Build a tray sorter: a magnet pulls metal objects into one bin, and the class makes a second pile by looking at examples."
+        "src": "/img/lessons/cs-2-2-v2.jpg",
+        "alt": "A laptop shows sorting examples above magnetic steel clips and bolts and a non-magnetic group of wood, plastic and aluminium foil",
+        "build": "Build a tray sorter with bins labelled magnetic and non-magnetic. Test steel paper clips, wood, plastic and aluminium foil; then compare the magnet rule with sorting example cards."
       },
       "Say It Twice: Patterns, Loops & Blocks": {
         "src": "/img/lessons/cs-2-3.jpg",
@@ -457,9 +457,9 @@ window.LESSON_MEDIA = {
         "build": "A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces."
       },
       "Capstone: Robo-Post Office Labels, Routes & Showcase": {
-        "src": "/img/lessons/cs-2-7.jpg",
-        "alt": "A miniature post-office showcase with printed parcel labels, looped route arrows, pulley lift and magnetic sorting trays beside a laptop label document",
-        "build": "Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter splits metal and not-metal, and the route is written as a loop."
+        "src": "/img/lessons/cs-2-7-v2.jpg",
+        "alt": "A classroom Post Office with magnetic and non-magnetic bins, laptop parcel labels, and paper loop and showcase instructions",
+        "build": "Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter separates magnetic and non-magnetic materials, and the route is written as a loop."
       }
     },
     "3": {
@@ -530,10 +530,10 @@ window.LESSON_MEDIA = {
         "alt": "A teacher’s laptop showing a sky-colour science question beside an open illustrated science book used to check the answer",
         "build": "Pick a \"wonder question\" (why is the sky blue, why do we dream), ask AI, then verify the answer using a book or trusted website."
       },
-      "Capstone: My 3D-Printed Idea": {
+      "Capstone: My Useful 3D Design": {
         "src": "/img/lessons/cs-4-7.jpg",
         "alt": "A useful 3D-designed phone stand on a desk beside the same model in a laptop CAD workspace and a one-page presentation poster",
-        "build": "Design a useful object (a phone stand, a pencil holder, a labelled organiser) in Tinkercad and present it with a one-page PowerPoint poster."
+        "build": "Design a useful object (a phone stand, pencil holder or labelled organiser) in Tinkercad and present it with a one-page PowerPoint poster. If school printing is available, print a small prototype and test one dimension as an extension."
       }
     },
     "5": {
@@ -543,9 +543,9 @@ window.LESSON_MEDIA = {
         "build": "Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner."
       },
       "Byte Stays Safe: Passwords and Scams": {
-        "src": "/img/lessons/cs-5-2.jpg",
-        "alt": "Eight mock message cards sorted into two groups marked Safe and Phishing beside a password-creation worksheet using initials of a silly sentence",
-        "build": "Create one strong password using the \"first letters of a silly sentence\" trick, then sort 8 real-looking messages into \"safe\" and \"phishing\"."
+        "src": "/img/lessons/cs-5-2-v2.jpg",
+        "alt": "A fictional long practice passphrase worksheet beside eight message cards grouped as needs checking or suspicious",
+        "build": "Make a fictional practice passphrase of at least 15 characters, explain why length and uniqueness matter, then sort 8 sample messages into suspicious or needs-checking and practise verifying the sender."
       },
       "Numbers That Talk: Excel and an Infographic": {
         "src": "/img/lessons/cs-5-3.jpg",
@@ -562,10 +562,10 @@ window.LESSON_MEDIA = {
         "alt": "A phone camera classifier identifying a pencil and a book, with the two real objects on the desk and a laptop showing two training categories",
         "build": "Train an app to tell apart two classroom objects (a pencil vs a book) using the camera, then show a different message for each."
       },
-      "An App With a Memory": {
-        "src": "/img/lessons/cs-5-6.jpg",
-        "alt": "A laptop visual app builder with small variable and local-database blocks beside phone screens for a fictional name login and a list of THREE nearby place names",
-        "build": "Extend the App Inventor app with a sign-up and login flow that stores the name in a variable and TinyDB, plus a screen that lists 3 nearby places from a stored list."
+      "An App With a Memory: A Mock Login": {
+        "src": "/img/lessons/cs-5-6-v2.jpg",
+        "alt": "An App Inventor project saves only a fictional display name, beside phones labelled demo login and a card explaining that the simulation does not protect data",
+        "build": "Extend the App Inventor app with a clearly labelled demo sign-up and login using a fictional name and dummy password field. Save only the display name in TinyDB, never the password; show a list of 3 fictional places."
       },
       "Ask Byte Anything, Carefully": {
         "src": "/img/lessons/cs-5-7.jpg",
@@ -671,7 +671,7 @@ window.LESSON_MEDIA = {
       "Byte Thinks in Objects": {
         "src": "/img/lessons/cs-8-1.jpg",
         "alt": "A laptop code editor defining a Character and inherited shield-equipped character, beside a small game preview with health, attack and shield icons",
-        "build": "Build a Character class with health and attack, then create a SpecialCharacter class that inherits from it and adds a shield."
+        "build": "Build a Character class with health and attack, create two objects and test their state changes. As an extension, add a shield-equipped subclass using inheritance."
       },
       "Byte Opens a Window: Pygame Basics": {
         "src": "/img/lessons/cs-8-2.jpg",
@@ -681,7 +681,7 @@ window.LESSON_MEDIA = {
       "Byte Reacts: Events and Collisions": {
         "src": "/img/lessons/cs-8-3.jpg",
         "alt": "A laptop game window showing a triangular player shape facing the mouse pointer and touching a second moving circle, with arrow-key control hints",
-        "build": "Move a player shape with the arrow keys, rotate it to face the mouse, and detect when it touches a second, moving shape."
+        "build": "Move a player shape with the arrow keys and detect contact with a moving shape. A supplied rotation helper makes the player face the mouse; writing the rotation maths is an extension."
       },
       "Building Space Hunter: Player and Enemy": {
         "src": "/img/lessons/cs-8-4.jpg",
@@ -691,7 +691,7 @@ window.LESSON_MEDIA = {
       "Building Space Hunter: Bullets, Lives and Score": {
         "src": "/img/lessons/cs-8-5.jpg",
         "alt": "A laptop space game showing projectile shots, a clear score and three heart-shaped lives, with a small game-over preview beside it",
-        "build": "Add shooting (click to fire a bullet at the mouse position), remove enemies on a hit, track score and lives, and show a game-over screen at 0 lives."
+        "build": "Add shooting with a supplied aiming helper, remove enemies on a hit, track score and lives, and show a game-over screen at 0 lives. Writing the aiming maths is an extension."
       },
       "Art for Your Game: AI and Krita Assets": {
         "src": "/img/lessons/cs-8-6.jpg",
@@ -701,7 +701,7 @@ window.LESSON_MEDIA = {
       "Byte Remembers: Intro to Databases": {
         "src": "/img/lessons/cs-8-7.jpg",
         "alt": "A laptop space game beside a simple SQLite high-score table with five saved rows, showing the link between game and persistent leaderboard",
-        "build": "Create a SQLite database with a high-scores table, and connect the Space Hunter game so it saves and displays the top 5 scores, even after restarting."
+        "build": "Create a SQLite high-scores table from a guided example and connect a supplied storage helper to Space Hunter. Insert a fictional player score, restart the game and check that the top 5 scores reload."
       },
       "Vibe Coding: Build With AI, Then Prove It": {
         "src": "/img/lessons/cs-8-8.jpg",
@@ -711,29 +711,29 @@ window.LESSON_MEDIA = {
       "Capstone: Ship Your Game": {
         "src": "/img/lessons/cs-8-9.jpg",
         "alt": "A finished space-shooter game on a laptop with custom space artwork and a saved leaderboard, beside a playtest feedback sheet and wired controller",
-        "build": "Finish, playtest with a classmate, fix the bugs they find, and present the complete Space Hunter game with its custom art and saved leaderboard."
+        "build": "Finish and playtest Space Hunter with supplied or self-made art and a saved leaderboard. Fix one peer-reported bug and present the result; custom AI/Krita artwork and AI-written features are optional extensions."
       }
     },
     "9": {
-      "Byte Talks to the World: APIs": {
-        "src": "/img/lessons/cs-9-1.jpg",
-        "alt": "A laptop Flask web page with a weather card displaying temperature and weather icon beside a small API response data panel",
-        "build": "Build a page that fetches today’s weather (or another free API’s data) and displays it with Flask, refreshing on each visit."
-      },
       "Byte Goes Full-Stack: Python Web Apps with Flask": {
         "src": "/img/lessons/cs-9-2.jpg",
         "alt": "A laptop browser with a simple name-entry form and a second personalised welcome page, beside a compact Flask route diagram",
         "build": "Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page."
       },
+      "Byte Talks to the World: APIs": {
+        "src": "/img/lessons/cs-9-1.jpg",
+        "alt": "A laptop Flask web page with a weather card displaying temperature and weather icon beside a small API response data panel",
+        "build": "Extend the earlier Flask app to display public weather or other sample API data. Use a saved response for offline practice and test a connection timeout and a missing value."
+      },
       "Data Byte Can Learn From: Pandas Basics": {
         "src": "/img/lessons/cs-9-3.jpg",
         "alt": "A laptop data analysis notebook showing a CSV table, cleaned data and a bar chart of anonymised school attendance",
-        "build": "Load a real dataset (such as school attendance or India’s state-wise population), clean it, summarise it, and chart one insight."
+        "build": "Load a public population CSV or a fictional attendance dataset into pandas, clean it, summarise it and chart one insight. Use synthetic student records throughout."
       },
       "A Proper Database: SQL": {
         "src": "/img/lessons/cs-9-4.jpg",
         "alt": "A laptop SQL workspace with two related tables for fictional students and marks linked by student ID, beside a sorted query result table",
-        "build": "Design a small school database with a students table and a marks table, linked by a student ID, then query the top-scoring students by subject."
+        "build": "Design a practice database with fictional students and marks, linked by student ID. Use parameterised queries for entered values and query the top-scoring students by subject."
       },
       "Teach Byte to Decide: Intro to Machine Learning": {
         "src": "/img/lessons/cs-9-5.jpg",
@@ -743,17 +743,17 @@ window.LESSON_MEDIA = {
       "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics": {
         "src": "/img/lessons/cs-9-6.jpg",
         "alt": "A laptop isolated practice login form and its secured version beside a worksheet comparing plain text versus hashed example passwords, without actionable attack instructions",
-        "build": "Test a deliberately vulnerable practice login form for a basic SQL-injection weakness, then fix it, and compare storing a plain-text password with a hashed one."
+        "build": "On a local, deliberately vulnerable practice app with dummy accounts, demonstrate a SQL-injection weakness, fix it with parameterised queries, and compare plain text with a library-generated password hash. Keep the practice app off public hosting."
       },
       "Working Like a Team: Git, Branches and Pull Requests": {
         "src": "/img/lessons/cs-9-7.jpg",
         "alt": "Two laptops at a shared school desk showing separate Git branches, a pull request review and a merge view for a shared project",
         "build": "In pairs, each build a different feature on a separate branch of the same shared project, open pull requests, review each other’s code, and merge, resolving one conflict."
       },
-      "Capstone: Smart Attendance with AI": {
+      "Capstone: Smart Attendance": {
         "src": "/img/lessons/cs-9-8.jpg",
         "alt": "A laptop attendance dashboard with a QR-code or ID check-in phone and a late-check-in pattern chart",
-        "build": "Build a QR-code or ID-based attendance system: a Flask page records check-ins to a database, and a simple rule flags students with 3 or more late check-ins in a week."
+        "build": "Build a QR-code or ID-based attendance demonstration using fictional student records. A Flask page records check-ins and a fixed rule flags 3 or more late arrivals in a week. A trained-model comparison is an optional extension."
       }
     },
     "10": {
@@ -767,6 +767,16 @@ window.LESSON_MEDIA = {
         "alt": "A laptop displaying three clickable app prototype screens beside matching paper wireframes and a short user-testing note",
         "build": "Wireframe and then build a clickable Penpot prototype of the capstone project's main 3 screens, and test it with one real user."
       },
+      "Generative AI, Responsibly": {
+        "src": "/img/lessons/cs-10-5.jpg",
+        "alt": "A laptop presentation about the Gender Shades AI-bias study beside a privacy-review worksheet with unnecessary data fields crossed out",
+        "build": "Research one documented AI-bias or deepfake case, then create a data plan for the capstone before building: identify what is necessary, use fictional records for the demo and explain who may view or delete them."
+      },
+      "Build Sprint: From Prototype to Working App": {
+        "src": "/img/lessons/cs-10-build-sprint.jpg",
+        "alt": "A laptop shows Python code and a working task-tracker app beside a paper wireframe and three requirement-test cards, including a corrected failure",
+        "build": "Build a first working version of the capstone: implement the main user journey, save only the data it needs, and demonstrate three requirement checks with fictional data."
+      },
       "Byte Under Attack: Security Testing Your Own Project": {
         "src": "/img/lessons/cs-10-3.jpg",
         "alt": "A laptop student web app beside a security checklist covering input validation, database queries and secret handling, with corrected fields highlighted",
@@ -776,11 +786,6 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/cs-10-4.jpg",
         "alt": "A laptop deployment dashboard with a successful status beside a browser showing the same finished Flask app at a fictional public URL",
         "build": "Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link."
-      },
-      "Generative AI, Responsibly": {
-        "src": "/img/lessons/cs-10-5.jpg",
-        "alt": "A laptop presentation about the Gender Shades AI-bias study beside a privacy-review worksheet with unnecessary data fields crossed out",
-        "build": "Research and present one real case study of AI bias or a deepfake, then review the capstone project’s own data collection against basic privacy principles."
       },
       "Cost It, Test It, Defend It": {
         "src": "/img/lessons/cs-10-6.jpg",
