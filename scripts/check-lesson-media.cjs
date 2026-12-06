@@ -55,6 +55,7 @@ for (const [subject, grades] of Object.entries(curriculum)) {
   }
 }
 assert.equal(Object.keys(media).length, Object.keys(curriculum).length, 'Unexpected media track');
+assert.equal(pending, 0, 'Every lesson must have a completed thumbnail');
 assert.equal(manifest.assets.length, count + pending, 'Unused or missing image briefs');
 assert.equal(fs.readdirSync('img/lessons').filter(name => name.endsWith('.jpg')).length, count, 'Unused or missing thumbnails');
 console.log(`PASS: ${count} lessons have distinct, matching thumbnails and prompt records (${(bytes / 1024 / 1024).toFixed(2)} MiB total); ${pending} pending lessons safely render without images.`);

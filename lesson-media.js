@@ -229,6 +229,16 @@ window.LESSON_MEDIA = {
         "alt": "A rover with yellow geared motors and a large rotary speed-control knob connected to its motor driver, on a short speed-test lane",
         "build": "Build a speed-control car."
       },
+      "Take the Wheel: A Remote-Controlled Rover": {
+        "src": "/img/lessons/robo-7-2.jpg",
+        "alt": "A two-wheel rover beside a small infrared remote, with arrows on the test mat showing forward, reverse and turns",
+        "build": "Build a remote-controlled rover."
+      },
+      "Race Day: Build the Racer": {
+        "src": "/img/lessons/robo-7-3.jpg",
+        "alt": "A student racing rover on an oval tape track beside a stopwatch and a paper results table with five lap entries",
+        "build": "Build the racer and time five laps."
+      },
       "What Did the Rover Record? A Python Lap Report": {
         "src": "/img/lessons/robo-7-4.jpg",
         "alt": "A laptop running a Python lap-time report beside a handwritten five-lap data table with average and fastest time circled",
@@ -445,6 +455,11 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/cs-2-6.jpg",
         "alt": "Two paper cups connected by string beside small addressed envelopes split into numbered pieces across a desk-network diagram",
         "build": "A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces."
+      },
+      "Capstone: Robo-Post Office Labels, Routes & Showcase": {
+        "src": "/img/lessons/cs-2-7.jpg",
+        "alt": "A miniature post-office showcase with printed parcel labels, looped route arrows, pulley lift and magnetic sorting trays beside a laptop label document",
+        "build": "Run a classroom Robo-Post Office: parcels go up the lift, a magnet sorter splits metal and not-metal, and the route is written as a loop."
       }
     },
     "3": {
@@ -452,6 +467,11 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/cs-3-1.jpg",
         "alt": "A laptop word processor showing a one-page Class Newsletter with a large heading, two short paragraphs and one small classroom illustration",
         "build": "Write and format a one-page \"Class Newsletter\" with a heading, two short paragraphs and one picture."
+      },
+      "Byte Draws with Blocks": {
+        "src": "/img/lessons/cs-3-2.jpg",
+        "alt": "A laptop block-coding pen workspace showing a square and a flower-like geometric pattern made of six repeated rotated squares",
+        "build": "Use PictoBlox's Pen blocks to draw a square, then a flower pattern made of 6 repeated squares turned at an angle."
       },
       "Byte Makes Things Happen": {
         "src": "/img/lessons/cs-3-3.jpg",
@@ -521,6 +541,11 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/cs-5-1.jpg",
         "alt": "An unplugged open desktop computer cabinet with CPU cooler, RAM modules, storage drive and power supply clearly visible, beside a simple component-label worksheet",
         "build": "Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner."
+      },
+      "Byte Stays Safe: Passwords and Scams": {
+        "src": "/img/lessons/cs-5-2.jpg",
+        "alt": "Eight mock message cards sorted into two groups marked Safe and Phishing beside a password-creation worksheet using initials of a silly sentence",
+        "build": "Create one strong password using the \"first letters of a silly sentence\" trick, then sort 8 real-looking messages into \"safe\" and \"phishing\"."
       },
       "Numbers That Talk: Excel and an Infographic": {
         "src": "/img/lessons/cs-5-3.jpg",
@@ -678,6 +703,11 @@ window.LESSON_MEDIA = {
         "alt": "A laptop space game beside a simple SQLite high-score table with five saved rows, showing the link between game and persistent leaderboard",
         "build": "Create a SQLite database with a high-scores table, and connect the Space Hunter game so it saves and displays the top 5 scores, even after restarting."
       },
+      "Vibe Coding: Build With AI, Then Prove It": {
+        "src": "/img/lessons/cs-8-8.jpg",
+        "alt": "A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist",
+        "build": "Ask an AI assistant in VS Code to add one feature to Space Hunter (a shield or a power-up), then prove it works with your own checks and fix anything it got wrong."
+      },
       "Capstone: Ship Your Game": {
         "src": "/img/lessons/cs-8-9.jpg",
         "alt": "A finished space-shooter game on a laptop with custom space artwork and a saved leaderboard, beside a playtest feedback sheet and wired controller",
@@ -690,10 +720,35 @@ window.LESSON_MEDIA = {
         "alt": "A laptop Flask web page with a weather card displaying temperature and weather icon beside a small API response data panel",
         "build": "Build a page that fetches today’s weather (or another free API’s data) and displays it with Flask, refreshing on each visit."
       },
+      "Byte Goes Full-Stack: Python Web Apps with Flask": {
+        "src": "/img/lessons/cs-9-2.jpg",
+        "alt": "A laptop browser with a simple name-entry form and a second personalised welcome page, beside a compact Flask route diagram",
+        "build": "Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page."
+      },
+      "Data Byte Can Learn From: Pandas Basics": {
+        "src": "/img/lessons/cs-9-3.jpg",
+        "alt": "A laptop data analysis notebook showing a CSV table, cleaned data and a bar chart of anonymised school attendance",
+        "build": "Load a real dataset (such as school attendance or India’s state-wise population), clean it, summarise it, and chart one insight."
+      },
+      "A Proper Database: SQL": {
+        "src": "/img/lessons/cs-9-4.jpg",
+        "alt": "A laptop SQL workspace with two related tables for fictional students and marks linked by student ID, beside a sorted query result table",
+        "build": "Design a small school database with a students table and a marks table, linked by a student ID, then query the top-scoring students by subject."
+      },
+      "Teach Byte to Decide: Intro to Machine Learning": {
+        "src": "/img/lessons/cs-9-5.jpg",
+        "alt": "A laptop machine-learning notebook with a small labelled iris-flower dataset, separate training and test points and an accuracy chart",
+        "build": "Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy."
+      },
       "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics": {
         "src": "/img/lessons/cs-9-6.jpg",
         "alt": "A laptop isolated practice login form and its secured version beside a worksheet comparing plain text versus hashed example passwords, without actionable attack instructions",
         "build": "Test a deliberately vulnerable practice login form for a basic SQL-injection weakness, then fix it, and compare storing a plain-text password with a hashed one."
+      },
+      "Working Like a Team: Git, Branches and Pull Requests": {
+        "src": "/img/lessons/cs-9-7.jpg",
+        "alt": "Two laptops at a shared school desk showing separate Git branches, a pull request review and a merge view for a shared project",
+        "build": "In pairs, each build a different feature on a separate branch of the same shared project, open pull requests, review each other’s code, and merge, resolving one conflict."
       },
       "Capstone: Smart Attendance with AI": {
         "src": "/img/lessons/cs-9-8.jpg",
@@ -702,15 +757,45 @@ window.LESSON_MEDIA = {
       }
     },
     "10": {
+      "Byte Finds a Problem Worth Solving": {
+        "src": "/img/lessons/cs-10-1.jpg",
+        "alt": "A project-research notebook with two interview note cards and three prioritised software requirements beside a laptop",
+        "build": "Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help."
+      },
       "Design Before You Build: Wireframes and Penpot Prototypes": {
         "src": "/img/lessons/cs-10-2.jpg",
         "alt": "A laptop displaying three clickable app prototype screens beside matching paper wireframes and a short user-testing note",
         "build": "Wireframe and then build a clickable Penpot prototype of the capstone project's main 3 screens, and test it with one real user."
       },
+      "Byte Under Attack: Security Testing Your Own Project": {
+        "src": "/img/lessons/cs-10-3.jpg",
+        "alt": "A laptop student web app beside a security checklist covering input validation, database queries and secret handling, with corrected fields highlighted",
+        "build": "Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found."
+      },
+      "Byte in the Cloud: Deploying for Real": {
+        "src": "/img/lessons/cs-10-4.jpg",
+        "alt": "A laptop deployment dashboard with a successful status beside a browser showing the same finished Flask app at a fictional public URL",
+        "build": "Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link."
+      },
+      "Generative AI, Responsibly": {
+        "src": "/img/lessons/cs-10-5.jpg",
+        "alt": "A laptop presentation about the Gender Shades AI-bias study beside a privacy-review worksheet with unnecessary data fields crossed out",
+        "build": "Research and present one real case study of AI bias or a deepfake, then review the capstone project’s own data collection against basic privacy principles."
+      },
       "Cost It, Test It, Defend It": {
         "src": "/img/lessons/cs-10-6.jpg",
         "alt": "A paper evaluation of a software project with costs, original requirements, test results and one evidence-backed design decision beside the finished app",
         "build": "Write a short evaluation of the capstone project: its real costs, a test against each original requirement, and a defence of one key decision with evidence."
+      },
+      "Careers Beyond the Code": {
+        "src": "/img/lessons/cs-10-7.jpg",
+        "alt": "A laptop one-page student portfolio showing three project cards beside a notebook of career paths and mock-interview project notes",
+        "build": "Build a one-page portfolio (a simple website, or a Codeberg or GitHub profile README) showcasing 2-3 best projects from the last few years, and practise explaining one in a mock interview."
+      },
+      "Capstone: Tech Showcase": {
+        "src": "/img/lessons/cs-10-8.jpg",
+        "alt": "A school showcase table with a laptop running a finished student web app, a simple problem-solution poster and a two-minute presentation timer",
+        "build": "Present the finished, deployed capstone project to an audience (parents, teachers or another class), live, with a 2-minute pitch and open questions."
       }
     }
   }
