@@ -2,12 +2,12 @@
 window.LESSON_MEDIA = {
   "robo": {
     "1": {
-      "Meet Robo-Pup: Sense, Think, Act": {
+      "Meet Robots: Sense, Think, Act": {
         "src": "/img/lessons/robo-1-1.jpg",
-        "alt": "A decorated paper robot puppy with a clipped-on brain card, eye and ear sensor symbols, beside a paper computer with screen, keyboard and mouse",
-        "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse."
+        "alt": "A decorated paper robot puppy with a clipped-on processor card, eye and ear sensor symbols, beside a paper computer with screen, keyboard and mouse",
+        "build": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse."
       },
-      "Can Robo-Pup Pull the Toy Cart?": {
+      "Pushes, Pulls and Wheels": {
         "src": "/img/lessons/robo-1-2.jpg",
         "alt": "A little four-wheel cardboard cart pulled by string, with one, two and three paper blocks arranged beside it for load tests",
         "build": "Build a cart from the wheels set and card, pull it with a string, and test it with 1, 2 and 3 paper blocks."
@@ -22,22 +22,22 @@ window.LESSON_MEDIA = {
         "alt": "A paperclip inside a hand-drawn cardboard maze, a bar magnet beneath the card, and the matching simple maze visible on a laptop",
         "build": "Build a card maze with a magnet, then play the matching maze as a mouse game on screen."
       },
-      "Directions for Robo-Pup": {
+      "Follow the Arrows": {
         "src": "/img/lessons/robo-1-5.jpg",
         "alt": "A classroom floor grid marked with tape, arrow instruction cards and a paper robot-puppy marker tracing a route from a cardboard home to a toy sweet shop",
-        "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step."
+        "build": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step."
       },
-      "A Bridge for Robo-Pup: Strong Shapes": {
+      "Build a Strong Paper Bridge": {
         "src": "/img/lessons/robo-1-6.jpg",
         "alt": "A folded paper-and-tape bridge spanning two books, carrying paper blocks and a small wheeled cardboard cart",
         "build": "A paper-and-tape bridge between two books, 20 cm apart, that holds paper blocks and lets the chapter 2 cart roll across."
       },
-      "Zoom, Robo-Pup! Balloon & Rubber-Band Power": {
+      "Balloon and Rubber-Band Cars": {
         "src": "/img/lessons/robo-1-7.jpg",
         "alt": "Two clearly different handmade cars side by side on a floor race lane: one balloon-powered with a straw, the other with a visible rubber-band axle drive",
         "build": "Build a balloon car and a rubber-band car from the wheels set and race both on the floor."
       },
-      "Capstone: Robo-Pup's Delivery Day": {
+      "Capstone: Delivery Car Challenge": {
         "src": "/img/lessons/robo-1-8.jpg",
         "alt": "A rubber-band cardboard delivery car carrying a light paper parcel, with a measured race lane and a laptop showing its robot ID card",
         "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance."
@@ -59,7 +59,7 @@ window.LESSON_MEDIA = {
         "alt": "A card-frame pulley lift raising a paper cup of blocks to a marked height",
         "build": "Build a card-frame pulley lift that raises a paper cup of blocks and lowers it to a mark."
       },
-      "Robo-Pup's Air Arm: Squeeze to Lift": {
+      "An Air-Powered Arm: Squeeze to Lift": {
         "src": "/img/lessons/robo-2-4.jpg",
         "alt": "A hinged cardboard robot arm on a craft-stick frame operated by two needle-free syringes joined by clear tubing, moving three foam blocks toward a cup",
         "build": "A card robot arm on a lolly-stick frame, raised by one syringe pair, that moves 3 blocks into a cup."
@@ -86,7 +86,7 @@ window.LESSON_MEDIA = {
         "alt": "An open cardboard treasure box fitted with a lid microswitch, buzzer and battery touch-alarm circuit",
         "build": "Build a treasure-box touch alarm."
       },
-      "Who Powers Robo-Pup? Sun, Hand or Battery": {
+      "What Powers a Machine? Sun, Hand or Battery": {
         "src": "/img/lessons/robo-3-4.jpg",
         "alt": "A small solar panel driving a toy motor beside a separate hand-cranked DC motor generator and LED, comparing two electricity sources",
         "build": "Build a solar display and a hand-turned generator."
@@ -128,11 +128,6 @@ window.LESSON_MEDIA = {
         "alt": "A cardboard model house with LED lights in separate windows, two clearly visible switches and parallel low-voltage wiring",
         "build": "Build a model house with parallel lights and two switches."
       },
-      "Why Does the Lamp Fade Slowly?": {
-        "src": "/img/lessons/robo-4-6.jpg",
-        "alt": "A breadboard fading lamp with a large electrolytic capacitor, LED and resistor, a disconnected battery clip nearby",
-        "build": "Build a fading lamp."
-      },
       "The Lamp That Switches Itself On": {
         "src": "/img/lessons/robo-4-7.jpg",
         "alt": "A small photoresistor-controlled night lamp beside a model door with a magnet and reed-switch buzzer alarm",
@@ -147,6 +142,11 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/robo-4-9.jpg",
         "alt": "A complete cardboard smart house with an automatic night lamp at the entrance, light sensor and magnetic reed-switch door alarm",
         "build": "Build a smart home model with a night lamp and a door alarm."
+      },
+      "Why Does the Lamp Fade Slowly?": {
+        "src": "/img/lessons/robo-4-6.jpg",
+        "alt": "A breadboard fading lamp with a large electrolytic capacitor, LED and resistor, a disconnected battery clip nearby",
+        "build": "Build a fading lamp."
       }
     },
     "5": {
@@ -155,7 +155,7 @@ window.LESSON_MEDIA = {
         "alt": "A blue microcontroller board with its tiny onboard LED lit, beside a laptop displaying corresponding short block and text blink programs",
         "build": "Blink the on-board LED in blocks, change a delay variable, then trace and debug the equivalent prepared text code."
       },
-      "Traffic Light for Robo-Pup's Road": {
+      "Build a Traffic Light": {
         "src": "/img/lessons/robo-5-2.jpg",
         "alt": "A blue microcontroller connected to a breadboard with red, yellow and green LEDs and three resistors, forming a miniature traffic light",
         "build": "Build a three-LED traffic light, predict its state sequence on paper, then run and debug matching block and text programs."
@@ -291,15 +291,15 @@ window.LESSON_MEDIA = {
         "alt": "A potted plant with a capacitive soil moisture probe wired to an ESP32 and a phone moisture gauge",
         "build": "Build a plant monitor."
       },
-      "The Helping Hand: A Robot Arm You Control From a Page": {
-        "src": "/img/lessons/robo-8-7.jpg",
-        "alt": "A small servo-powered robot arm lifting a LIGHT FOAM BLOCK next to a laptop web page with simple arm-control buttons",
-        "build": "Build a small servo arm that picks up a light foam block from a web page."
-      },
       "The Home That Reports Back": {
         "src": "/img/lessons/robo-8-8.jpg",
         "alt": "A connected cardboard model home with environmental sensors, low-voltage LEDs and ESP32 beside a phone status dashboard",
         "build": "Build a connected model home."
+      },
+      "The Helping Hand: A Robot Arm You Control From a Page": {
+        "src": "/img/lessons/robo-8-7.jpg",
+        "alt": "A small servo-powered robot arm lifting a LIGHT FOAM BLOCK next to a laptop web page with simple arm-control buttons",
+        "build": "Build a small servo arm that picks up a light foam block from a web page."
       }
     },
     "9": {
@@ -333,6 +333,11 @@ window.LESSON_MEDIA = {
         "alt": "A printed classifier evaluation worksheet showing correct versus mistaken predictions in a small confusion matrix, beside a laptop with the same results",
         "build": "Write a mistake report for a classifier."
       },
+      "Secure Society Gate": {
+        "src": "/img/lessons/robo-9-9.jpg",
+        "alt": "A model secure gate with RFID reader and servo barrier beside a rule-based red-green sorting lane and a laptop access log",
+        "build": "Build a secure gate with a log and a rule-based sorting lane."
+      },
       "Can the Camera Tell Red From Green?": {
         "src": "/img/lessons/robo-9-7.jpg",
         "alt": "A classroom tabletop lane with RED and GREEN blocks, a USB webcam above it and a laptop showing a Python colour detection view",
@@ -342,11 +347,6 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/robo-9-8.jpg",
         "alt": "A small micro drone inside an indoor safety net, with a teacher’s hand holding the controller outside the net and a printed pre-flight checklist",
         "build": "Study a school-supplied micro drone on paper, then fly it inside a net under teacher control."
-      },
-      "Secure Society Gate": {
-        "src": "/img/lessons/robo-9-9.jpg",
-        "alt": "A model secure gate with RFID reader and servo barrier beside a rule-based red-green sorting lane and a laptop access log",
-        "build": "Build a secure gate with a log and a rule-based sorting lane."
       }
     },
     "10": {
@@ -380,24 +380,24 @@ window.LESSON_MEDIA = {
         "alt": "A neat working low-voltage robot prototype beside an itemised paper cost sheet listing its board, sensors, motor and battery, and a test checklist",
         "build": "Build a reviewable prototype with a cost sheet."
       },
-      "Mission Control: Plan a Safe Flight": {
-        "src": "/img/lessons/robo-10-7.jpg",
-        "alt": "A paper indoor drone mission plan with waypoint arrows and a safety boundary beside a laptop flight simulator and a small propeller-guarded drone",
-        "build": "Plan a mission on paper or in a simulator and, if a drone is available, fly it indoors."
-      },
       "Pitch Day: Defend Your Own Robot": {
         "src": "/img/lessons/robo-10-8.jpg",
         "alt": "A completed student-built robot prototype at a school exhibition table beside a project explanation board and recorded test results",
         "build": "Present a working prototype."
+      },
+      "Mission Control: Plan a Safe Flight": {
+        "src": "/img/lessons/robo-10-7.jpg",
+        "alt": "A paper indoor drone mission plan with waypoint arrows and a safety boundary beside a laptop flight simulator and a small propeller-guarded drone",
+        "build": "Plan a mission on paper or in a simulator and, if a drone is available, fly it indoors."
       }
     }
   },
   "cs": {
     "1": {
-      "Meet Byte: Computer Parts, Input & Output": {
+      "Meet the Computer: Parts, Input and Output": {
         "src": "/img/lessons/cs-1-1.jpg",
-        "alt": "A paper computer model with separate screen, keyboard and mouse beside a paper robot puppy and a clipped-on brain card showing input and output",
-        "build": "Decorate a paper Robo-Pup, clip on a Byte brain card, and label its eyes and ears as sensors and a paper computer's screen, keyboard and mouse."
+        "alt": "A paper computer model with separate screen, keyboard and mouse beside a paper robot puppy and a clipped-on processor card showing input and output",
+        "build": "Decorate a paper robot model, add a processor card, and label its pretend eyes and ears as sensors; label a paper computer's screen, keyboard and mouse."
       },
       "Mouse Skills: Point, Click & Drag": {
         "src": "/img/lessons/cs-1-2.jpg",
@@ -407,29 +407,29 @@ window.LESSON_MEDIA = {
       "One Step at a Time: Sequencing": {
         "src": "/img/lessons/cs-1-3.jpg",
         "alt": "Arrow instruction cards in order beside a classroom tape floor grid and a paper robot-puppy route marker leading from home to a toy sweet shop",
-        "build": "Direct a child \"Robo-Pup\" across a floor grid from home to the sweet shop using arrow cards, then fix a missing step."
+        "build": "Guide a partner acting as a robot across a floor grid from home to the sweet shop using arrow cards, then fix a missing step."
       },
-      "Count It, Chart It: Byte's Picture Graphs": {
+      "Count It, Chart It: Picture Graphs": {
         "src": "/img/lessons/cs-1-4.jpg",
         "alt": "A race-distance picture graph made from colourful stickers on chart paper beside the matching pictograph on a computer screen",
         "build": "A class picture graph of race distances, made on chart paper with stickers and again on screen."
       },
-      "Ask Byte, Then Test It": {
+      "Ask, Then Check: Exploring AI": {
         "src": "/img/lessons/cs-1-5.jpg",
         "alt": "A classroom race-results chart and measured cardboard car beside a teacher’s laptop with a simple AI prediction, with a pencil checking the prediction against the recorded distances",
         "build": "Compare the AI's answer with your own race results and decide which to trust."
       },
-      "Capstone: Robo-Pup's Digital ID Card": {
+      "Capstone: My Robot's Digital ID Card": {
         "src": "/img/lessons/cs-1-6.jpg",
         "alt": "A laptop showing a saved digital robot ID card with name, delivery job and best distance, beside the small rubber-band delivery car",
         "build": "Build a delivery car, race it, then draw and save a robot ID card that shows its name, job and best distance."
       }
     },
     "2": {
-      "Keyboard Friends: Type Robo-Pup's Name Tag": {
+      "Keyboard Practice: Start a Robot Notebook": {
         "src": "/img/lessons/cs-2-1.jpg",
-        "alt": "A keyboard and laptop word processor displaying My Robo-Pup is called Pip. It can deliver. beside a small paper robot puppy name tag",
-        "build": "Type \"My Robo-Pup is called ___. It can ___.\" and save it as the first page of the lab notebook."
+        "alt": "A laptop word processor displaying My robot can carry a parcel beside a dog-shaped paper robot model and a Robot name tag",
+        "build": "Type \"My robot is called ___. It can ___.\" and save it as the first page of the lab notebook."
       },
       "Robo-Recycler: Sort by a Rule, Sort by Examples": {
         "src": "/img/lessons/cs-2-2-v2.jpg",
@@ -439,19 +439,19 @@ window.LESSON_MEDIA = {
       "Say It Twice: Patterns, Loops & Blocks": {
         "src": "/img/lessons/cs-2-3.jpg",
         "alt": "A repeating coloured tile pattern beside a laptop with a small maze and visible repeat block, with matching movement arrow cards",
-        "build": "Build a tile pattern, act it out as a loop dance, then guide Byte through a three-maze block puzzle where the last maze needs a loop block."
+        "build": "Build a tile pattern, act it out as a loop dance, then guide the on-screen character through a three-maze block puzzle where the last maze needs a loop block."
       },
-      "Byte's Pixel Pictures: Pictures Made of Squares": {
+      "Pixel Pictures: Pictures Made of Squares": {
         "src": "/img/lessons/cs-2-4.jpg",
         "alt": "A robot PUPPY pixel picture with blocky ears and tail on graph paper beside the same coloured square-grid picture in a laptop pixel editor",
-        "build": "A pixel Robo-Pup: first coloured on squared paper from a code, then drawn on screen."
+        "build": "A pixel robot: first coloured on squared paper from a code, then drawn on screen."
       },
       "Our Robot Poster: Canva & Safe Sharing": {
         "src": "/img/lessons/cs-2-5.jpg",
         "alt": "A laptop poster-design canvas featuring a photo of a handmade robot machine, with clean blue and yellow shapes",
         "build": "Design a Canva poster for one of your builds, using a photo of the machine only (no faces, no school name)."
       },
-      "Byte Sends a Message: How Messages Travel": {
+      "How Messages Travel": {
         "src": "/img/lessons/cs-2-6.jpg",
         "alt": "Two paper cups connected by string beside small addressed envelopes split into numbered pieces across a desk-network diagram",
         "build": "A string-cup telephone, then a class network of desks that delivers addressed envelopes in pieces."
@@ -463,17 +463,17 @@ window.LESSON_MEDIA = {
       }
     },
     "3": {
-      "Byte Goes to Work: Documents That Last": {
+      "Create and Save a Document": {
         "src": "/img/lessons/cs-3-1.jpg",
         "alt": "A laptop word processor showing a one-page Class Newsletter with a large heading, two short paragraphs and one small classroom illustration",
         "build": "Write and format a one-page \"Class Newsletter\" with a heading, two short paragraphs and one picture."
       },
-      "Byte Draws with Blocks": {
+      "Draw with Coding Blocks": {
         "src": "/img/lessons/cs-3-2.jpg",
         "alt": "A laptop block-coding pen workspace showing a square and a flower-like geometric pattern made of six repeated rotated squares",
         "build": "Use PictoBlox's Pen blocks to draw a square, then a flower pattern made of 6 repeated squares turned at an angle."
       },
-      "Byte Makes Things Happen": {
+      "Events in Action: Build a Catch Game": {
         "src": "/img/lessons/cs-3-3.jpg",
         "alt": "A laptop block-coding catch game with a basket at the bottom, a falling apple above and a score counter, with left and right arrow keys visible",
         "build": "Build a simple catch game in PictoBlox where pressing left and right moves a basket, and touching a falling object scores a point."
@@ -483,24 +483,24 @@ window.LESSON_MEDIA = {
         "alt": "Three short block-code strips on paper with a wrong-order block, wrong number and missing-block gap marked for correction beside the repaired programs on a laptop",
         "build": "Fix 3 short broken programs (wrong order, wrong number, missing block), explaining the bug in each one."
       },
-      "Byte's Poster Power: Design Basics": {
+      "Poster Power: Design Basics": {
         "src": "/img/lessons/cs-3-5.jpg",
         "alt": "A laptop showing an A4 poster in a slide editor explaining a block-coded geometric pattern with a clear title, visual hierarchy and simple repeat-block diagram",
         "build": "Design an A4 poster in MS PowerPoint that explains one of this year's PictoBlox projects to a younger class."
       },
-      "Ask Byte Nicely: Prompting ChatGPT": {
+      "Ask Clearly: Prompting ChatGPT": {
         "src": "/img/lessons/cs-3-6.jpg",
         "alt": "A teacher’s shared classroom screen showing three progressively more specific science-question prompts and answer panels beside three matching paper prompt cards",
         "build": "The class suggests 3 prompts about a science topic (a vague one, then two improved versions); the teacher types them on the shared screen and the class compares the answers."
       },
-      "Capstone: Byte's Project Showcase": {
+      "Capstone: My Project Showcase": {
         "src": "/img/lessons/cs-3-7.jpg",
         "alt": "A laptop displaying a finished block-coded catch game beside a printed project poster explaining repeat blocks and keyboard events",
         "build": "Present a finished PictoBlox pattern or event-based game, with a PowerPoint poster that explains the repeat blocks and events used."
       }
     },
     "4": {
-      "A Short History of Byte": {
+      "A Short History of Computers": {
         "src": "/img/lessons/cs-4-1.jpg",
         "alt": "A classroom history poster timeline with four computer examples: a room-size mainframe, desktop computer, laptop and smartwatch, with small fact cards",
         "build": "Build a timeline poster of 4 computers (from a huge mainframe to a smartwatch) with one fact about each."
@@ -515,7 +515,7 @@ window.LESSON_MEDIA = {
         "alt": "A real ball, cardboard box and metal can sorted beside paper cards showing circle, sphere, square, cube and cylinder shapes",
         "build": "Sort real classroom objects (a ball, a box, a can) by their matching 2D and 3D shape names."
       },
-      "Tinkercad: Byte Goes 3D": {
+      "Tinkercad: Design in 3D": {
         "src": "/img/lessons/cs-4-4.jpg",
         "alt": "A laptop 3D CAD workspace showing a personalised keychain built from three simple shapes with a raised letter R, beside a matching small physical tag",
         "build": "Design a personalised keychain in Tinkercad, combining at least 3 shapes with their initial cut or raised on top."
@@ -525,7 +525,7 @@ window.LESSON_MEDIA = {
         "alt": "A laptop 3D design workspace with a cylindrical pen stand and a second dotted-pattern bowl generated from visible code blocks, beside small printed versions",
         "build": "Design a pen stand or mug by hand in Tinkercad, then use Codeblocks to generate a second, patterned object (like a dotted bowl)."
       },
-      "Byte the Science Buddy: ChatGPT for Curious Minds": {
+      "Investigate a Science Question with AI": {
         "src": "/img/lessons/cs-4-6.jpg",
         "alt": "A teacher’s laptop showing a sky-colour science question beside an open illustrated science book used to check the answer",
         "build": "Pick a \"wonder question\" (why is the sky blue, why do we dream), ask AI, then verify the answer using a book or trusted website."
@@ -537,12 +537,12 @@ window.LESSON_MEDIA = {
       }
     },
     "5": {
-      "What's Really Inside Byte?": {
+      "What's Inside a Computer?": {
         "src": "/img/lessons/cs-5-1.jpg",
         "alt": "An unplugged open desktop computer cabinet with CPU cooler, RAM modules, storage drive and power supply clearly visible, beside a simple component-label worksheet",
         "build": "Label a diagram (or an unplugged open cabinet) with CPU, RAM, storage and power supply, then explain each part’s job to a partner."
       },
-      "Byte Stays Safe: Passwords and Scams": {
+      "Stay Safe: Passwords and Scams": {
         "src": "/img/lessons/cs-5-2-v2.jpg",
         "alt": "A fictional long practice passphrase worksheet beside eight message cards grouped as needs checking or suspicious",
         "build": "Make a fictional practice passphrase of at least 15 characters, explain why length and uniqueness matter, then sort 8 sample messages into suspicious or needs-checking and practise verifying the sender."
@@ -552,12 +552,12 @@ window.LESSON_MEDIA = {
         "alt": "A laptop spreadsheet showing a class favourites survey and bar chart beside a printed infographic poster made from the same numbers",
         "build": "Survey the class on a favourite topic, build an Excel chart of the results, then redesign the same numbers as an infographic poster in PowerPoint."
       },
-      "Byte Builds an App: App Inventor Basics": {
+      "Build an App: App Inventor Basics": {
         "src": "/img/lessons/cs-5-4.jpg",
         "alt": "A laptop visual app builder beside two phone mock-up screens for a Name Tag app: a home button and a profile with a fictional name and simple avatar",
         "build": "Build a 2-screen \"Name Tag\" app: a home screen with a button that opens a profile screen showing a name and a photo."
       },
-      "Teach Byte to See: My First AI App": {
+      "Train an Image Classifier: My First AI App": {
         "src": "/img/lessons/cs-5-5.jpg",
         "alt": "A phone camera classifier identifying a pencil and a book, with the two real objects on the desk and a laptop showing two training categories",
         "build": "Train an app to tell apart two classroom objects (a pencil vs a book) using the camera, then show a different message for each."
@@ -567,7 +567,7 @@ window.LESSON_MEDIA = {
         "alt": "An App Inventor project saves only a fictional display name, beside phones labelled demo login and a card explaining that the simulation does not protect data",
         "build": "Extend the App Inventor app with a clearly labelled demo sign-up and login using a fictional name and dummy password field. Save only the display name in TinyDB, never the password; show a list of 3 fictional places."
       },
-      "Ask Byte Anything, Carefully": {
+      "Ask AI, Then Check": {
         "src": "/img/lessons/cs-5-7.jpg",
         "alt": "A teacher’s laptop with a short list and short story about the same robot topic side by side, beside a paper worksheet checking an unfair stereotype in a prompt",
         "build": "The class asks the teacher's AI chat for a short list, then a short story, on the same topic, compares which format suits the task best, then tests one potentially biased prompt."
@@ -584,7 +584,7 @@ window.LESSON_MEDIA = {
         "alt": "A hand-drawn web-request diagram on paper tracing a laptop browser to DNS, a server and back to a rendered page, with physical laptop nearby",
         "build": "Draw a simple diagram tracing a request from \"typing a web address\" to \"page appears\", labelling each step."
       },
-      "Byte's First Web Page: HTML Elements": {
+      "My First Web Page: HTML Elements": {
         "src": "/img/lessons/cs-6-2.jpg",
         "alt": "A laptop with HTML code on one side and a simple unstyled page visibly divided into a header, main content and footer on the other",
         "build": "Build the skeleton of a personal web page using a header, a main section and a footer, each holding real content."
@@ -609,7 +609,7 @@ window.LESSON_MEDIA = {
         "alt": "A laptop vector graphics editor with a wide custom site banner and a small square favicon, beside a browser preview using both graphics",
         "build": "Design a site banner and a small square favicon in Inkscape, export them, and add both to the 3-page website."
       },
-      "Byte Comes Alive: JavaScript Basics": {
+      "Make a Web Page Interactive: JavaScript Basics": {
         "src": "/img/lessons/cs-6-7.jpg",
         "alt": "A laptop web page with a heart-like button and visible count, and a contact form with an empty name field and a clear validation message",
         "build": "Add a \"like\" button that changes colour and count when clicked, and a simple contact form that warns if the name field is empty."
@@ -626,27 +626,27 @@ window.LESSON_MEDIA = {
       }
     },
     "7": {
-      "Byte Speaks Python": {
+      "Start Programming in Python": {
         "src": "/img/lessons/cs-7-1.jpg",
         "alt": "A laptop Python terminal asking for a fictional name and age and printing a personalised greeting, beside a short input-to-output flowchart",
         "build": "Write a program that asks for a name and age, then prints a personalised sentence using both."
       },
-      "Byte Makes Choices": {
+      "Make Choices with if, elif and else": {
         "src": "/img/lessons/cs-7-2.jpg",
         "alt": "A laptop Python grading program with if, elif and else branches beside a paper decision tree mapping test scores to A, B, C and Fail",
         "build": "Build a program that takes a test score and prints the correct grade (A, B, C, Fail) using if/elif/else."
       },
-      "Byte Repeats Itself": {
+      "Repeat with Loops": {
         "src": "/img/lessons/cs-7-3.jpg",
         "alt": "A laptop Python number-guessing game terminal with repeated guesses and a final correct result beside a while-loop flowchart",
         "build": "Build a number-guessing game: the computer picks a number, and a while loop keeps asking until the player guesses correctly."
       },
-      "Byte Organizes a Job: Functions": {
+      "Organize a Program with Functions": {
         "src": "/img/lessons/cs-7-4.jpg",
         "alt": "A laptop Python program with three small area functions for a rectangle, circle and triangle, beside the three drawn shapes and a simple menu",
         "build": "Write a set of small maths functions (area of a rectangle, a circle, a triangle) and call them from a simple menu program."
       },
-      "Byte's Filing Cabinet": {
+      "Store Contacts with Dictionaries and Files": {
         "src": "/img/lessons/cs-7-5.jpg",
         "alt": "A laptop showing a simple Python contacts dictionary and a saved text file beside a small paper contact-book illustration with fictional sample entries",
         "build": "Build a simple contacts book: store names and numbers in a dictionary, and save/load them from a text file so the data survives restarting the program."
@@ -668,17 +668,17 @@ window.LESSON_MEDIA = {
       }
     },
     "8": {
-      "Byte Thinks in Objects": {
+      "Model Game Characters with Classes and Objects": {
         "src": "/img/lessons/cs-8-1.jpg",
         "alt": "A laptop code editor defining a Character and inherited shield-equipped character, beside a small game preview with health, attack and shield icons",
         "build": "Build a Character class with health and attack, create two objects and test their state changes. As an extension, add a shield-equipped subclass using inheritance."
       },
-      "Byte Opens a Window: Pygame Basics": {
+      "Open a Game Window: Pygame Basics": {
         "src": "/img/lessons/cs-8-2.jpg",
         "alt": "A laptop Pygame window containing a coloured background, a circle, a rectangle, a short greeting and a small sprite image",
         "build": "Build a Pygame window that draws a coloured background, 2 shapes, one line of text, and one image, refreshing smoothly."
       },
-      "Byte Reacts: Events and Collisions": {
+      "Respond to Events and Collisions": {
         "src": "/img/lessons/cs-8-3.jpg",
         "alt": "A laptop game window showing a triangular player shape facing the mouse pointer and touching a second moving circle, with arrow-key control hints",
         "build": "Move a player shape with the arrow keys and detect contact with a moving shape. A supplied rotation helper makes the player face the mouse; writing the rotation maths is an extension."
@@ -693,54 +693,44 @@ window.LESSON_MEDIA = {
         "alt": "A laptop space game showing projectile shots, a clear score and three heart-shaped lives, with a small game-over preview beside it",
         "build": "Add shooting with a supplied aiming helper, remove enemies on a hit, track score and lives, and show a game-over screen at 0 lives. Writing the aiming maths is an extension."
       },
-      "Art for Your Game: AI and Krita Assets": {
-        "src": "/img/lessons/cs-8-6.jpg",
-        "alt": "A laptop digital painting editor showing a space background and an enemy sprite being cleaned up on a pixel grid, with a small concept reference panel",
-        "build": "Generate a space-themed background and enemy sprite concept using a safe, school-approved AI image tool, then clean up, resize and export them with Krita for use in the game."
-      },
-      "Byte Remembers: Intro to Databases": {
+      "Save High Scores: Intro to Databases": {
         "src": "/img/lessons/cs-8-7.jpg",
         "alt": "A laptop space game beside a simple SQLite high-score table with five saved rows, showing the link between game and persistent leaderboard",
         "build": "Create a SQLite high-scores table from a guided example and connect a supplied storage helper to Space Hunter. Insert a fictional player score, restart the game and check that the top 5 scores reload."
-      },
-      "Vibe Coding: Build With AI, Then Prove It": {
-        "src": "/img/lessons/cs-8-8.jpg",
-        "alt": "A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist",
-        "build": "Ask an AI assistant in VS Code to add one feature to Space Hunter (a shield or a power-up), then prove it works with your own checks and fix anything it got wrong."
       },
       "Capstone: Ship Your Game": {
         "src": "/img/lessons/cs-8-9.jpg",
         "alt": "A finished space-shooter game on a laptop with custom space artwork and a saved leaderboard, beside a playtest feedback sheet and wired controller",
         "build": "Finish and playtest Space Hunter with supplied or self-made art and a saved leaderboard. Fix one peer-reported bug and present the result; custom AI/Krita artwork and AI-written features are optional extensions."
+      },
+      "Art for Your Game: AI and Krita Assets": {
+        "src": "/img/lessons/cs-8-6.jpg",
+        "alt": "A laptop digital painting editor showing a space background and an enemy sprite being cleaned up on a pixel grid, with a small concept reference panel",
+        "build": "Generate a space-themed background and enemy sprite concept using a safe, school-approved AI image tool, then clean up, resize and export them with Krita for use in the game."
+      },
+      "Vibe Coding: Build With AI, Then Prove It": {
+        "src": "/img/lessons/cs-8-8.jpg",
+        "alt": "A laptop code assistant beside a space game with a new blue shield around the player, and a three-item handwritten feature-test checklist",
+        "build": "Ask an AI assistant in VS Code to add one feature to Space Hunter (a shield or a power-up), then prove it works with your own checks and fix anything it got wrong."
       }
     },
     "9": {
-      "Byte Goes Full-Stack: Python Web Apps with Flask": {
+      "Build a Python Web App with Flask": {
         "src": "/img/lessons/cs-9-2.jpg",
         "alt": "A laptop browser with a simple name-entry form and a second personalised welcome page, beside a compact Flask route diagram",
         "build": "Build a small Flask app with a home page and a form page that takes a name and shows a personalised welcome page."
       },
-      "Byte Talks to the World: APIs": {
+      "Connect to Web Services: APIs": {
         "src": "/img/lessons/cs-9-1.jpg",
         "alt": "A laptop Flask web page with a weather card displaying temperature and weather icon beside a small API response data panel",
         "build": "Extend the earlier Flask app to display public weather or other sample API data. Use a saved response for offline practice and test a connection timeout and a missing value."
-      },
-      "Data Byte Can Learn From: Pandas Basics": {
-        "src": "/img/lessons/cs-9-3.jpg",
-        "alt": "A laptop data analysis notebook showing a CSV table, cleaned data and a bar chart of anonymised school attendance",
-        "build": "Load a public population CSV or a fictional attendance dataset into pandas, clean it, summarise it and chart one insight. Use synthetic student records throughout."
       },
       "A Proper Database: SQL": {
         "src": "/img/lessons/cs-9-4.jpg",
         "alt": "A laptop SQL workspace with two related tables for fictional students and marks linked by student ID, beside a sorted query result table",
         "build": "Design a practice database with fictional students and marks, linked by student ID. Use parameterised queries for entered values and query the top-scoring students by subject."
       },
-      "Teach Byte to Decide: Intro to Machine Learning": {
-        "src": "/img/lessons/cs-9-5.jpg",
-        "alt": "A laptop machine-learning notebook with a small labelled iris-flower dataset, separate training and test points and an accuracy chart",
-        "build": "Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy."
-      },
-      "Byte's Safety Net: Cybersecurity and Ethical Hacking Basics": {
+      "Cybersecurity: Practise on Your Own App": {
         "src": "/img/lessons/cs-9-6.jpg",
         "alt": "A laptop isolated practice login form and its secured version beside a worksheet comparing plain text versus hashed example passwords, without actionable attack instructions",
         "build": "On a local, deliberately vulnerable practice app with dummy accounts, demonstrate a SQL-injection weakness, fix it with parameterised queries, and compare plain text with a library-generated password hash. Keep the practice app off public hosting."
@@ -754,10 +744,20 @@ window.LESSON_MEDIA = {
         "src": "/img/lessons/cs-9-8.jpg",
         "alt": "A laptop attendance dashboard with a QR-code or ID check-in phone and a late-check-in pattern chart",
         "build": "Build a QR-code or ID-based attendance demonstration using fictional student records. A Flask page records check-ins and a fixed rule flags 3 or more late arrivals in a week. A trained-model comparison is an optional extension."
+      },
+      "Prepare Data with Pandas": {
+        "src": "/img/lessons/cs-9-3.jpg",
+        "alt": "A laptop data analysis notebook showing a CSV table, cleaned data and a bar chart of anonymised school attendance",
+        "build": "Load a public population CSV or a fictional attendance dataset into pandas, clean it, summarise it and chart one insight. Use synthetic student records throughout."
+      },
+      "Train a Classifier: Intro to Machine Learning": {
+        "src": "/img/lessons/cs-9-5.jpg",
+        "alt": "A laptop machine-learning notebook with a small labelled iris-flower dataset, separate training and test points and an accuracy chart",
+        "build": "Train a simple classifier on a small, clear dataset, then test it on data it has never seen and calculate its accuracy."
       }
     },
     "10": {
-      "Byte Finds a Problem Worth Solving": {
+      "Find a Problem Worth Solving": {
         "src": "/img/lessons/cs-10-1.jpg",
         "alt": "A project-research notebook with two interview note cards and three prioritised software requirements beside a laptop",
         "build": "Interview 2 people (classmates, family, teachers) about a genuine daily frustration, then write 3 clear requirements for a tool that would help."
@@ -777,12 +777,12 @@ window.LESSON_MEDIA = {
         "alt": "A laptop shows Python code and a working task-tracker app beside a paper wireframe and three requirement-test cards, including a corrected failure",
         "build": "Build a first working version of the capstone: implement the main user journey, save only the data it needs, and demonstrate three requirement checks with fictional data."
       },
-      "Byte Under Attack: Security Testing Your Own Project": {
+      "Test the Security of Your Own Project": {
         "src": "/img/lessons/cs-10-3.jpg",
         "alt": "A laptop student web app beside a security checklist covering input validation, database queries and secret handling, with corrected fields highlighted",
         "build": "Run the Grade 9 security checklist against the capstone project: input validation, injection safety, and no exposed secrets, fixing anything found."
       },
-      "Byte in the Cloud: Deploying for Real": {
+      "Deploy Your Project to the Cloud": {
         "src": "/img/lessons/cs-10-4.jpg",
         "alt": "A laptop deployment dashboard with a successful status beside a browser showing the same finished Flask app at a fictional public URL",
         "build": "Deploy the hardened capstone project (or a smaller Flask app) to a free host (Render or PythonAnywhere) or the school server, with a working public link."

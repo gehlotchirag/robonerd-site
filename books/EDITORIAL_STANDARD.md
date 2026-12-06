@@ -5,7 +5,7 @@ Approved direction from the owner on 6 December 2026. Apply this to Robotics and
 ## Teaching and language
 
 - Introduce ideas through natural situations, observations and problems. Do not label these passages “Mini Story”.
-- Use named characters only when a choice, mistake or discovery helps the lesson. Avoid repeated “Kabir does…” or “Byte does…” narration. Early-grade characters may provide continuity; older grades should use projects and realistic cases.
+- Name chapters after the actual project, question or concept. Do not use a recurring mascot as the narrator or attach its name to unrelated activities. Keep stories natural through observations, choices, mistakes and discoveries. Children may name their own models; actual game characters can be used when the project requires them. Increase the maturity of the situations with grade level.
 - Move from a familiar example to a meaningful picture, a precise explanation, a prediction or practical task, and feedback.
 - The student book must explain the activity itself. Keep essential definitions, steps, troubleshooting and answers in the book. Adult support may be needed for equipment, access, installation or supervised tools.
 - Explain the limits of analogies. A pin is an electrical connection, not literally a door. Distinguish a board from its microcontroller. Scope HIGH/LOW behaviour to the actual circuit.
