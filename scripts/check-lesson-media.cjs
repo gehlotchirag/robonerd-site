@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
+const crypto = require('node:crypto');
 
 const context = { window: {} };
 for (const file of ['curriculum.js', 'lesson-media.js']) {
@@ -47,7 +48,19 @@ for (const [subject, grades] of Object.entries(curriculum)) {
       assert.equal(brief.title, lesson.t, `${label}: wrong title in prompt manifest`);
       assert.equal(brief.build, lesson.b, `${label}: wrong build in prompt manifest`);
       assert.deepEqual(brief.outcomes, Array.from(lesson.o), `${label}: changed outcomes need image review`);
-      assert(brief.prompt.includes(lesson.t) && brief.prompt.includes(lesson.b), `${label}: incomplete prompt`);
+      assert.equal(brief.id, lesson.id, `${label}: unstable lesson identity`);
+      assert.equal(brief.sha256, crypto.createHash('sha256').update(data).digest('hex'), `${label}: image changed without provenance update`);
+      // Keep the exact generation prompt, even when a later curriculum edit retains the illustration.
+      if (brief.generationMode) {
+        assert(['generate', 'edit'].includes(brief.generationMode), `${label}: unknown generation mode`);
+        assert(brief.prompt.length > 100 && brief.generatedOn, `${label}: missing generation record`);
+      } else {
+        const source = brief.originalLesson || lesson;
+        assert(brief.prompt.includes(source.title || source.t) && brief.prompt.includes(source.build || source.b), `${label}: incomplete original prompt`);
+      }
+      if (brief.originalLesson || brief.generationMode) {
+        assert(brief.curriculumReview?.date && brief.curriculumReview.note.length > 30, `${label}: missing curriculum image review`);
+      }
       if (brief.reuse) assert(fs.existsSync(brief.reuse), `${label}: missing original project image`);
       count++;
       bytes += data.length;
@@ -58,4 +71,4 @@ assert.equal(Object.keys(media).length, Object.keys(curriculum).length, 'Unexpec
 assert.equal(pending, 0, 'Every lesson must have a completed thumbnail');
 assert.equal(manifest.assets.length, count + pending, 'Unused or missing image briefs');
 assert.equal(fs.readdirSync('img/lessons').filter(name => name.endsWith('.jpg')).length, count, 'Unused or missing thumbnails');
-console.log(`PASS: ${count} lessons have distinct, matching thumbnails and prompt records (${(bytes / 1024 / 1024).toFixed(2)} MiB total); ${pending} pending lessons safely render without images.`);
+console.log(`PASS: ${count} lessons have distinct, matching thumbnails, verified image hashes and prompt records (${(bytes / 1024 / 1024).toFixed(2)} MiB total); ${pending} pending.`);

@@ -158,6 +158,13 @@ details.ls .lb b{color:var(--c);font:800 12px var(--head);letter-spacing:.08em;t
 .apply{margin-top:16px;background:var(--cs);border-radius:14px;padding:12px 16px;font-weight:600}
 .apply b{font:800 12.5px var(--head);letter-spacing:.1em;color:var(--c);margin-right:8px}
 .note{font-size:14px;color:var(--muted);margin-top:14px}
+.pace{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 16px}
+.teaching{margin:18px 0 0;background:var(--cs)}
+.teaching summary{font-size:16px}
+.teaching p{font-size:15px;line-height:1.5}
+details.ls{scroll-margin-top:100px}
+details.ls .lb .lesson-plan{margin:0 0 10px;color:var(--navy);font-weight:600}
+details.ls .lb .skill-links{font-size:14px;margin-top:10px}
 .g1,.g4,.g6,.g9{--c:var(--green);--cs:var(--green-soft)}
 .g2,.g7{--c:var(--orange);--cs:var(--orange-soft)}
 .g3,.g8{--c:var(--purple);--cs:var(--purple-soft)}
@@ -304,6 +311,11 @@ footer .fine{flex-basis:100%;font-size:13px}
   section{padding-block:56px}
   .why,.pillars,.more,.shots,.price{grid-template-columns:1fr}
   .bar nav a:not(.btn){display:none}
+  .bar .wrap{gap:10px}
+  .brand{gap:7px;flex-shrink:0}
+  .brand img{width:36px;height:36px}
+  .brand b{font-size:23px}
+  .bar nav .btn{font-size:13px;padding:9px 12px;max-width:138px}
   .brand small{display:none}
   .contact{padding:34px 22px;border-radius:24px}
   .cert{padding:26px 20px}
@@ -397,7 +409,7 @@ footer .fine{flex-basis:100%;font-size:13px}
     <div class="gchips" id="gchips" role="group" aria-label="Grade"></div>
     <div class="bands"><span>1&ndash;5 &middot; Explore &amp; Build</span><span>6&ndash;10 &middot; Create &amp; Innovate</span></div>
     <div class="gpanel" id="gpanel" aria-live="polite"></div>
-    <p class="note">Optional lessons are extensions. Grades 1&ndash;2 combine robotics and computer science in one integrated foundation plan. Early AI is teacher-led. Project and component images are AI-generated illustrations of the activities, not photographs of supplied kits.</p>
+    <p class="note">Each unit can span several 45-minute periods. Times are planning estimates, with practice time added in the <a href="/teaching-guide.html">teaching guide, timetable and assessment examples</a>. Optional lessons are extensions. Grades 1&ndash;2 share one integrated foundation plan. Early AI is teacher-led. Project and component images are AI-generated activity illustrations; use the circuit guide for wiring.</p>
   </div>
 </section>
 
@@ -570,43 +582,69 @@ footer .fine{flex-basis:100%;font-size:13px}
   </div>
 </footer>
 
-<script src="/curriculum.js"></script>
-<script src="/course-media.js"></script>
-<script src="/lesson-media.js"></script>
+<script src="/curriculum.js?v=20261206-curriculum"></script>
+<script src="/teaching-plan.js?v=20261206-curriculum"></script>
+<script src="/course-media.js?v=20261206-curriculum"></script>
+<script src="/lesson-media.js?v=20261206-curriculum"></script>
 <script>
 const D = window.CURR || {robo:[],cs:[]};
 const media = window.COURSE_MEDIA || {robo:[],cs:[],parts:{}};
 const lessonMedia = window.LESSON_MEDIA || {};
+const teaching = window.TEACHING_PLAN;
+const lessonIndex = new Map(Object.values(D).flatMap(grades => grades.flatMap(g => g.l)).map(l => [l.id, l]));
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let subj = 'robo', gr = 1;
+function clearLessonLink(){
+  if (location.hash.startsWith('#lesson-')) history.replaceState(null, '', '#curriculum');
+}
 function chips(){
   $('#gchips').innerHTML = D[subj].map((_, i) => `<button type="button" class="gchip g${i+1}" aria-pressed="${i+1===gr}" aria-label="Grade ${i+1}" data-g="${i+1}">${i+1}</button>`).join('');
-  $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gr = +b.dataset.g; chips(); panel(); }));
+  $('#gchips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { clearLessonLink(); gr = +b.dataset.g; chips(); panel(); }));
 }
 function lesson(l, i){
   const candidate = lessonMedia[subj]?.[gr]?.[l.t];
   const image = candidate && candidate.build === l.b ? candidate : null;
   const thumbnail = image ? `<img class="lesson-thumb" src="${esc(image.src)}" width="384" height="384" loading="lazy" decoding="async" alt="">` : '';
   const preview = image ? `<figure class="lesson-preview"><img src="${esc(image.src)}" width="384" height="384" loading="lazy" decoding="async" alt="${esc(image.alt)}"><figcaption>Activity illustration</figcaption></figure>` : '';
-  const body = (l.o && l.o.length ? `<b>Students will</b><ul>${l.o.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') + (l.b ? `<p><b>Build</b> &nbsp;${esc(l.b)}</p>` : '');
+  const prerequisites = (l.requires || []).map(id => lessonIndex.get(id)).filter(Boolean);
+  const before = prerequisites.length ? `<p><b>Before this unit</b> ${prerequisites.map(x => `<a href="#lesson-${esc(x.id)}">${esc(x.t)}</a>`).join('; ')}</p>` : '';
+  const skills = `<p class="skill-links"><b>Skill connections</b> ${l.skills.map(k => `<a href="/teaching-guide.html#skill-${k}">${esc(teaching.skills[k])}</a>`).join(' · ')}</p>`;
+  const body = `<p class="lesson-plan">Plan ${l.periods} periods &middot; ${l.periods * teaching.periodMinutes} minutes${l.opt ? ' · optional extension' : ''}${l.shared ? ' · shared foundation activity' : ''}</p>` + (l.o && l.o.length ? `<b>Students will</b><ul>${l.o.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') + (l.b ? `<p><b>Build</b> &nbsp;${esc(l.b)}</p>` : '') + before + skills + (l.guide ? `<p><a href="${esc(l.guide)}">Open the circuit guide and teacher checks</a></p>` : '');
   const content = image ? `<div class="lesson-detail">${preview}<div>${body}</div></div>` : body;
-  return `<details class="ls"><summary><span class="no">${i+1}</span>${thumbnail}<span class="lesson-title">${esc(l.t)}${l.opt ? '<span class="op">Optional</span>' : ''}</span></summary><div class="lb">${content}</div></details>`;
+  return `<details class="ls" id="lesson-${esc(l.id)}"><summary><span class="no">${i+1}</span>${thumbnail}<span class="lesson-title">${esc(l.t)}${l.opt ? '<span class="op">Optional</span>' : ''}</span></summary><div class="lb">${content}</div></details>`;
 }
 function panel(){
   const x = D[subj][gr-1]; if (!x) return;
   const label = subj === 'robo' ? 'Robotics' : 'Computer Science';
   const photo = media[subj][gr-1];
+  const core = x.l.filter(l => !l.opt), optional = x.l.filter(l => l.opt);
+  const periods = window.curriculumPeriods(core), extra = window.curriculumPeriods(optional);
+  const pace = `${core.length} core units · ${periods} periods (${periods * teaching.periodMinutes / 60} hours)${extra ? ` · ${extra} optional periods` : ''}`;
+  const planning = `<details class="teaching"><summary>Teaching plan and assessment</summary><p><strong>Start here:</strong> ${esc(x.readiness)}</p><p><strong>Connect the tracks:</strong> ${esc(x.connection)}</p><p>Allow extra practice and review time. The <a href="/teaching-guide.html#timetable">combined timetable</a> counts shared foundation activities once and adds a 20% planning reserve. Use the <a href="/teaching-guide.html#assessment-${gr<=2?'1-2':gr<=5?'3-5':gr<=8?'6-8':'9-10'}">assessment example for this grade band</a> to collect individual evidence.</p></details>`;
   const parts = photo && photo.parts ? photo.parts.filter(key => media.parts[key]) : [];
   const photoSrc = photo ? `/img/courses/${subj}-g${gr}.jpg` : `/img/${subj}-g${gr}.jpg`;
   const componentPhotos = parts.length ? `<p class="parts-label">Explore the components</p><div class="course-parts">${parts.map(key => `<a class="course-part" href="#part-${key}"><img src="/img/components/${key}.jpg" width="720" height="720" loading="lazy" decoding="async" alt="${esc(media.parts[key].alt)}"><span>${esc(media.parts[key].title)}</span></a>`).join('')}</div>` : '';
   $('#gpanel').className = `gpanel g${gr}`;
   $('#gpanel').innerHTML = `<div class="pic"><div class="pf"><span class="tag">${label} &middot; Grade ${gr}</span><figure class="project-photo"><img src="${photoSrc}" width="720" height="720" loading="lazy" decoding="async" alt="${esc(photo ? photo.alt : `Featured project for ${label} Grade ${gr}`)}">${photo ? `<figcaption><strong>${esc(photo.title)}</strong>Project illustration</figcaption>` : ''}</figure>${componentPhotos}</div></div>
   <div class="body"><div class="gn">Grade ${gr} &middot; ${gr<=5?'Explore &amp; Build':'Create &amp; Innovate'}</div><h3>${esc(x.n)}</h3><p class="skills">${esc(x.s)}</p>
-  <div class="ls-list">${x.l.map(lesson).join('')}</div><div class="apply"><b>APPLY</b>${esc(x.a)}</div></div>`;
+  <p class="pace">${esc(pace)}</p><div class="ls-list">${x.l.map(lesson).join('')}</div><div class="apply"><b>APPLY</b>${esc(x.a)}</div>${planning}</div>`;
 }
-document.querySelectorAll('.subj button').forEach(b => b.addEventListener('click', () => { subj = b.dataset.s; document.querySelectorAll('.subj button').forEach(x => x.setAttribute('aria-pressed', x === b)); chips(); panel(); }));
+document.querySelectorAll('.subj button').forEach(b => b.addEventListener('click', () => { clearLessonLink(); subj = b.dataset.s; document.querySelectorAll('.subj button').forEach(x => x.setAttribute('aria-pressed', x === b)); chips(); panel(); }));
 chips(); panel();
+function openLinkedLesson(){
+  const match = location.hash.match(/^#lesson-((robo|cs)-(\d+)-[a-z0-9-]+)$/);
+  if (!match || !lessonIndex.has(match[1])) return;
+  subj = match[2]; gr = +match[3];
+  document.querySelectorAll('.subj button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === subj));
+  chips(); panel();
+  const target = document.getElementById(`lesson-${match[1]}`);
+  target.open = true;
+  target.querySelector('summary').focus({preventScroll:true});
+  requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+}
+window.addEventListener('hashchange', openLinkedLesson);
+openLinkedLesson();
 const total = D.robo.concat(D.cs).reduce((a, g) => a + g.l.length, 0);
 if (total) $('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
 </script>
