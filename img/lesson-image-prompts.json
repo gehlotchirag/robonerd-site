@@ -914,15 +914,15 @@
       "subject": "robo",
       "grade": 5,
       "lesson": 7,
-      "title": "Beat the Buzzer: The Reaction Game",
+      "title": "Test Your Reaction Time",
       "build": "Build a reaction game from a state sketch and prepared timer code; record an early press, a valid result and a timeout.",
       "outcomes": [
         "Describe the waiting, ready and finished states of a reaction game",
         "Use a prepared timer helper to measure a reaction time",
         "Test an early press, a valid press and no response"
       ],
-      "alt": "A tabletop electronic reaction game with a start LED, response push button, buzzer and display for elapsed time, neatly wired to a microcontroller",
-      "file": "img/lessons/robo-5-7.jpg",
+      "alt": "Illustrative Arduino reaction timer using the built-in L light, one response button and Serial Monitor on a laptop; no separate buzzer or display",
+      "file": "img/lessons/robo-5-7-v2.jpg",
       "reuse": null,
       "prompt": "Use case: photorealistic-natural. Asset type: one square lesson thumbnail for the RoboNerd school curriculum. Make a sharp, realistic documentary photograph of the specific educational activity described below. Composition must read clearly at small thumbnail size: close framing on the actual build or screen result, entire main objects visible, uncluttered light wood classroom desk, natural daylight. Choose visible materials and screen content to distinguish THIS lesson from other lessons, never substitute a generic robot or generic laptop. A software lesson may show the exact relevant UI or diagram on a real screen or paper, but the surrounding image must be photographic. Match the supplied build and outcomes; prioritize the Build over metaphors in the lesson title. No watermark, decorative heading, collage, fantasy hardware or invented programme branding. Avoid faces unless essential; no identifiable students or private data. Technical circuitry is illustrative, not a wiring diagram. Essential short labels only; avoid long decorative text. Lesson: Beat the Buzzer: The Reaction Game. Grade: 5. Build: Build a reaction game. Outcomes: Set the rules of a game; Measure a short time; Test mistakes as well as wins. Specific scene: A tabletop electronic reaction game with a start LED, response push button, buzzer and display for elapsed time, neatly wired to a microcontroller.\nSTRICT CURRICULUM MATCH: the controller must be a clearly recognisable BLUE ARDUINO UNO-format board with silver USB-B socket, black barrel power jack and black pin headers, connected by jumper leads. NO micro:bit, no face-like LED matrix, no yellow edge-pad board. Make the controller secondary to the specific requested lesson activity.",
       "refinement": "STRICT CURRICULUM MATCH: the controller must be a clearly recognisable BLUE ARDUINO UNO-format board with silver USB-B socket, black barrel power jack and black pin headers, connected by jumper leads. NO micro:bit, no face-like LED matrix, no yellow edge-pad board. Make the controller secondary to the specific requested lesson activity.",
@@ -937,10 +937,18 @@
         ]
       },
       "curriculumReview": {
-        "date": "2026-12-06",
-        "note": "Added explicit timer states and failure tests to the same reaction-game hardware."
+        "date": "2026-12-07",
+        "note": "Title and illustrative thumbnail now match the existing built-in LED/button/Serial Monitor project. No external buzzer or display is required. Use the book electrical map for wiring."
       },
-      "sha256": "e4b6dc2164f00407fa51df7960ca2b05adab5d77fa2e16dbd2d4223dd31ea451"
+      "sha256": "26ee631f872007ab8adc27cf924cd261b4764ff12065dfff2da128df9e1a5533",
+      "edits": [
+        {
+          "date": "2026-12-07",
+          "generator": "OpenAI built-in imagegen",
+          "sourceSha256": "e4b6dc2164f00407fa51df7960ca2b05adab5d77fa2e16dbd2d4223dd31ea451",
+          "prompt": "Use case: photorealistic-natural. Asset type: square lesson thumbnail for a Grade 5 robotics lesson titled Test Your Reaction Time. Create a realistic close-up educational product photograph on a clean off-white classroom work mat: an Arduino Uno R3 connected by USB data cable to the edge of a laptop, and one small solderless breadboard holding just one momentary pushbutton with two jumper leads returning to the board. The Uno's tiny built-in L indicator is lit; no separate LED is present. In the softly focused laptop screen corner, a simple Serial Monitor shows the single short result 'Reaction ms: 380'. Emphasise the actual board and one button; neat, ordinary physical components with realistic scale and texture, natural soft daylight. Entire board and button are visible. No buzzer, no speaker, no seven-segment display, no external timer module, no additional components, no people, no wooden background, no decorative text, no watermark. The photograph is an illustrative thumbnail rather than a wiring guide."
+        }
+      ]
     },
     {
       "id": "robo-6-1",
