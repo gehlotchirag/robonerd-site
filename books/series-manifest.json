@@ -584,7 +584,7 @@
             ]
           },
           {
-            "t": "Beat the Buzzer: The Reaction Game",
+            "t": "Test Your Reaction Time",
             "o": [
               "Describe the waiting, ready and finished states of a reaction game",
               "Use a prepared timer helper to measure a reaction time",

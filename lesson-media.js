@@ -180,9 +180,9 @@ window.LESSON_MEDIA = {
         "alt": "A photoresistor light sensor and a horizontal LED bar graph display connected to a microcontroller, with a small torch aimed at the sensor",
         "build": "Build a light meter bar graph."
       },
-      "Beat the Buzzer: The Reaction Game": {
-        "src": "/img/lessons/robo-5-7.jpg",
-        "alt": "A tabletop electronic reaction game with a start LED, response push button, buzzer and display for elapsed time, neatly wired to a microcontroller",
+      "Test Your Reaction Time": {
+        "src": "/img/lessons/robo-5-7-v2.jpg",
+        "alt": "Illustrative Arduino reaction timer using the built-in L light, one response button and Serial Monitor on a laptop; no separate buzzer or display",
         "build": "Build a reaction game from a state sketch and prepared timer code; record an early press, a valid result and a timeout."
       }
     },
