@@ -604,8 +604,10 @@ section.tint{background:#F3FAF6}
     </div>
     <div class="addon"><div><b>Electives, Grades 7&ndash;10</b><br><span>Robot arms, computer vision, Raspberry Pi and more, added on top of the grade kit.</span></div><div class="amt2">+&#8377;900 <span style="font:600 14px var(--head)">per student</span></div></div>
     <p class="pnote">Prices are in Indian rupees. Teacher training, the kids hackathon and lab set-up are agreed with each school.</p>
+    <div style="text-align:center;margin-top:22px"><a class="btn yellow" href="/build-your-programme/">Build your own programme and price &rarr;</a><p class="pnote" style="margin-top:10px">Choose projects, kit sharing and time per week, and see the price per student.</p></div>
   </div>
 </section>
+
 
 <section id="teachers">
   <div class="wrap">
@@ -918,7 +920,7 @@ section.tint{background:#F3FAF6}
   <div class="wrap">
     <span><strong>ROBONERD</strong> &middot; Learn &middot; Build &middot; Innovate &middot; robonerd.in</span>
     <span>Delivered with <a href="https://aicoach.guru" rel="noopener">AiCoach</a> &middot; <a href="https://aicoach.guru/privacy" rel="noopener">Privacy</a> &middot; <a href="https://aicoach.guru/terms" rel="noopener">Terms</a></span>
-    <nav aria-label="Programme pages" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 18px"><a href="/robotics-lab-for-schools/">Robotics lab for schools</a><a href="/computer-science-curriculum-for-schools/">Computer Science curriculum</a><a href="/ai-and-coding-for-schools/">AI and coding</a><a href="/teacher-training/">Teacher training</a><a href="/kids-hackathon/">Kids hackathon</a><a href="/blog/">Blog</a><a href="/teaching-guide.html">Teaching guide</a></nav>
+    <nav aria-label="Programme pages" style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 18px"><a href="/robotics-lab-for-schools/">Robotics lab for schools</a><a href="/computer-science-curriculum-for-schools/">Computer Science curriculum</a><a href="/ai-and-coding-for-schools/">AI and coding</a><a href="/teacher-training/">Teacher training</a><a href="/kids-hackathon/">Kids hackathon</a><a href="/build-your-programme/">Build your programme</a><a href="/blog/">Blog</a><a href="/teaching-guide.html">Teaching guide</a></nav>
     <span class="fine">&copy; 2026 Robonerd. Classroom visuals are illustrative.</span>
   </div>
 </footer>
@@ -1067,6 +1069,16 @@ if (total) $('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
     b.addEventListener('click', function () { via = b.getAttribute('data-via'); });
   });
 
+  try {
+    var plan = JSON.parse(sessionStorage.getItem('robonerd_plan') || 'null');
+    if (plan && plan.text) {
+      if (form.elements.message && !form.elements.message.value) form.elements.message.value = plan.text;
+      if (form.elements.students && !form.elements.students.value) form.elements.students.value = String(plan.students || '');
+      var band = plan.g <= 2 ? '1-2' : plan.g <= 4 ? '3-4' : plan.g === 5 ? '5' : plan.g <= 7 ? '6-7' : '8-10';
+      var gb = form.querySelector('input[name=grades][value="' + band + '"]'); if (gb) gb.checked = true;
+      sessionStorage.removeItem('robonerd_plan');
+    }
+  } catch (e) {}
   function val(name) { var el = form.elements[name]; return el ? String(el.value || '').trim() : ''; }
   function setErr(id, msg) {
     var input = document.getElementById(id), err = document.getElementById(id + '-err');
