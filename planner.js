@@ -28,7 +28,7 @@
 
   function opts(g) {
     var k = D.kits[g - 1], out = k.mods.map(function (m) { return { id: m.id, name: m.name, desc: m.desc, items: m.items, kind: 'mod' }; });
-    (D.kits[g - 1].el || []).forEach(function (e) { out.push({ id: e.id, name: e.name, desc: 'Elective module for Grades 7–10.', p: e.p, items: [], kind: 'el' }); });
+    (D.kits[g - 1].el || []).forEach(function (e) { out.push({ id: e.id, name: e.name, desc: e.desc || 'Elective module for Grades 7–10.', p: e.p, items: e.items || [], kind: 'el' }); });
     return out;
   }
   function allMods(g) { var o = {}; opts(g).forEach(function (m) { if (m.kind === 'mod') o[m.id] = true; }); return o; }
@@ -39,16 +39,16 @@
     return tier(it) <= comp ? Math.max(it.s, GROUP) : it.s;
   }
   function groups(g, on) {
-    return [{ id: 'core', items: D.kits[g - 1].core.items }].concat(opts(g).filter(function (m) { return m.kind === 'mod' && on[m.id]; }));
+    return [{ id: 'core', items: D.kits[g - 1].core.items }].concat(opts(g).filter(function (m) { return on[m.id] && m.items.length; }));
   }
   function kitPrice(g, comp, on, ov) {
     var c = 0;
     groups(g, on).forEach(function (m) { m.items.forEach(function (it, i) { c += it.q * it.p / share(it, g + '-' + m.id + '-' + i, comp, ov); }); });
-    opts(g).forEach(function (m) { if (m.kind === 'el' && on[m.id]) c += m.p; });
+    opts(g).forEach(function (m) { if (m.kind === 'el' && on[m.id] && !m.items.length) c += m.p; });
     return c;
   }
   function modPrice(g, m) {
-    if (m.kind === 'el') return m.p;
+    if (!m.items.length) return m.p || 0;
     return m.items.reduce(function (a, it, i) { return a + it.q * it.p / share(it, g + '-' + m.id + '-' + i, S.comp, S.ov); }, 0);
   }
   function books(g, mix) { return g <= 2 ? 1 : (mix === 0 || mix === 100) ? 1 : 2; }
@@ -119,14 +119,14 @@
       m.items.forEach(function (it, i) {
         var key = g + '-' + m.id + '-' + i, sh = share(it, key, S.comp, S.ov), val = S.ov[key] || 'auto';
         var tag = sh <= 1 ? 'Each student' : sh >= S.students ? '1 per class' : '1 per ' + sh;
-        var sel = [['auto', 'Kit setting'], ['1', 'Each student'], ['2', '1 per 2'], ['4', '1 per 4'], ['6', '1 per 6'], ['class', '1 per class']].map(function (o) {
+        var sel = [['auto', 'Kit setting'], ['1', 'Each student'], ['2', '1 per 2'], ['3', '1 per 3'], ['4', '1 per 4'], ['5', '1 per 5'], ['6', '1 per 6'], ['8', '1 per 8'], ['10', '1 per 10'], ['class', '1 per class']].map(function (o) {
           return '<option value="' + o[0] + '"' + (o[0] === val ? ' selected' : '') + '>' + o[1] + '</option>';
         }).join('');
-        rows.push('<li><span>' + esc((it.q > 1 ? it.q + ' × ' : '') + it.n) + '</span><span class="pl-part-r"><em class="' + (sh > 1 ? 'sh' : 'own') + '">' + tag + '</em>' +
+        rows.push('<li><span>' + esc((it.q > 1 ? it.q + ' × ' : '') + it.n + (m.kind === 'el' ? ' (' + m.name + ')' : '')) + '</span><span class="pl-part-r"><em class="' + (sh > 1 ? 'sh' : 'own') + '">' + tag + '</em>' +
           '<select aria-label="Sharing for ' + esc(it.n) + '" data-part="' + key + '"' + (val === 'auto' ? '' : ' class="set"') + '>' + sel + '</select></span></li>');
       });
     });
-    if (!cs) chosen.forEach(function (m) { if (m.kind === 'el') rows.push('<li><span>' + esc(m.name) + ' module parts</span><span class="pl-part-r"><em class="el">Elective</em></span></li>'); });
+    if (!cs) chosen.forEach(function (m) { if (m.kind === 'el' && !m.items.length) rows.push('<li><span>' + esc(m.name) + ' module parts</span><span class="pl-part-r"><em class="el">Elective</em></span></li>'); });
     $('#pl-parts').innerHTML = cs ? '<li><span>No kit: computer science runs in your computer lab.</span></li>' : rows.join('');
     $('#pl-reset').hidden = !Object.keys(S.ov).length;
     $('#pl-books').textContent = 'Plus the printed ' + bookName(g, S.mix) + ', teacher training, lesson plans for the teacher and a progress report for parents.';
