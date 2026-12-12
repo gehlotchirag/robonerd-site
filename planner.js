@@ -23,7 +23,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function inr(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
   function up10(n) { return Math.ceil(n / 10) * 10; }
-  function $(sel) { return root.querySelector(sel); }
+  var DUMMY = document.createElement('div');
+  function $(sel) { return root.querySelector(sel) || DUMMY; } // a missing box never stops the page
 
   function opts(g) {
     var k = D.kits[g - 1], out = k.mods.map(function (m) { return { id: m.id, name: m.name, desc: m.desc, items: m.items, kind: 'mod' }; });
