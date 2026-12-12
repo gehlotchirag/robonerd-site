@@ -103,9 +103,6 @@
 
     $('#pl-per').textContent = inr(pr.total);
     $('#pl-per-sub').textContent = 'Grade ' + g + ' · ' + (cs ? 'no kit' : SHARE[S.comp][0].toLowerCase());
-    $('#pl-class-h').textContent = 'For ' + S.students + ' students';
-    $('#pl-class').textContent = inr(pr.total * S.students);
-    $('#pl-kits').textContent = cs ? 'No kit needed' : nShared === 0 ? S.students + ' kits' : Math.ceil(S.students / GROUP) + ' groups of ' + GROUP;
     $('#pl-lessons').textContent = inc;
     $('#pl-periods').textContent = budget + ' periods · about ' + WEEKS + ' weeks';
     $('#pl-lines').innerHTML =
@@ -176,7 +173,7 @@
     var p = root._plan;
     return 'Plan from the website: Grade ' + p.g + ', ' + p.level + ' level' + (p.mix === 100 ? ', computer science only' : ', kit sharing ' + p.share) +
       (p.addons.length && p.mix < 100 ? ', extra projects: ' + p.addons.join(', ') : '') + ', ' + p.ppw + ' period' + (p.ppw > 1 ? 's' : '') + ' a week, ' +
-      (100 - p.mix) + '% robotics / ' + p.mix + '% computer science, ' + p.students + ' students. Shown price ' + inr(p.per) + ' per student (' + inr(p.total) + ' total).';
+      (100 - p.mix) + '% robotics / ' + p.mix + '% computer science, ' + p.students + ' students. Shown price ' + inr(p.per) + ' per student.';
   }
   function utmLine() {
     try {
