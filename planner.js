@@ -106,9 +106,8 @@
     $('#pl-lessons').textContent = inc;
     $('#pl-periods').textContent = budget + ' periods · about ' + WEEKS + ' weeks';
     $('#pl-lines').innerHTML =
-      '<div><span>Kit and project parts</span><b>' + (cs ? '—' : inr(pr.kit)) + '</b></div>' +
+      '<div><span>Kit and project parts (incl. GST)</span><b>' + (cs ? '—' : inr(pr.kit + pr.gst)) + '</b></div>' +
       '<div><span>Packing and delivery</span><b>' + (cs ? '—' : inr(pr.del)) + '</b></div>' +
-      '<div><span>GST 18% on kit and delivery</span><b>' + (cs ? '—' : inr(pr.gst)) + '</b></div>' +
       '<div><span>Books (' + books(g, S.mix) + ' × ' + inr(BOOK) + ', no GST)</span><b>' + inr(pr.books) + '</b></div>' +
       '<div><span>Teacher training</span><b>Included</b></div>';
 
