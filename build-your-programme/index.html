@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Build Your School Robotics Programme and Price | Robonerd</title>
+<meta name="description" content="Plan a Robotics and Computer Science programme for your school, Grades 1-10: pick projects, kit sharing and periods a week, and see the price per student and what each student gets.">
+<link rel="canonical" href="https://robonerd.in/build-your-programme/">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Robonerd">
+<meta property="og:title" content="Build Your School Robotics Programme and Price | Robonerd">
+<meta property="og:description" content="Plan a Robotics and Computer Science programme for your school, Grades 1-10: pick projects, kit sharing and periods a week, and see the price per student and what each student gets.">
+<meta property="og:url" content="https://robonerd.in/build-your-programme/">
+<meta property="og:image" content="https://robonerd.in/og.png">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,400..800&display=swap">
+<link rel="stylesheet" href="/css/pages.css?v=20261212">
+<link rel="stylesheet" href="/css/planner.css?v=20261212">
+<!-- Meta Pixel: loads only on the live domain so local testing does not fire -->
+<script>
+if (/^(www\.)?robonerd\.in$/.test(location.hostname)) {
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1656538272642995');
+fbq('track', 'PageView');
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1656538272642995&amp;ev=PageView&amp;noscript=1"></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://robonerd.in/"},{"@type":"ListItem","position":2,"name":"Build your programme","item":"https://robonerd.in/build-your-programme/"}]},{"@type":"WebPage","name":"Build Your School Robotics Programme and Price | Robonerd","url":"https://robonerd.in/build-your-programme/","description":"Plan a Robotics and Computer Science programme for your school, Grades 1-10: pick projects, kit sharing and periods a week, and see the price per student and what each student gets.","isPartOf":{"@type":"WebSite","name":"Robonerd","url":"https://robonerd.in/"}}]}
+</script>
+</head>
+<body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Robonerd home">
+      <img src="/img/logo.png" alt="" width="46" height="46">
+      <span><b>ROBONERD</b><small>Learn &middot; Build &middot; Innovate</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/robotics-lab-for-schools/" class="hide-m">Robotics</a>
+      <a href="/computer-science-curriculum-for-schools/" class="hide-m">Computer Science</a>
+      <a href="/teacher-training/" class="hide-m">Teachers</a>
+      <a href="/blog/" class="hide-m">Blog</a>
+      <a href="/#contact" class="btn small yellow">Book a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Build your programme</li></ol></nav>
+<section id="planner" style="padding-top:8px">
+  <div class="wrap">
+    <div class="head center"><span class="eyebrow">Plan your programme</span><h1 style="font:800 clamp(36px,5vw,56px)/1.05 var(--head);font-stretch:75%;color:var(--navy);margin:10px 0 12px">Build the programme your school wants</h1><p>Pick a level, choose what students build and how they share kits. See the price per student and exactly what each student gets.</p></div>
+    <div class="pl-grid" id="pl-levels" role="group" aria-label="Starting level"></div>
+    <div class="pl-wrap">
+      <div class="pl-ctrl">
+        <div class="pl-f"><span class="pl-lab">Grade</span><div class="pl-row" id="pl-grades" role="group" aria-label="Grade"></div></div>
+        <div class="pl-f"><span class="pl-lab">Kit sharing <em id="pl-share-note"></em></span><div class="pl-row" id="pl-share" role="group" aria-label="Kit sharing"></div><span class="pl-muted" style="font-size:13px">Shared parts go to groups of 4 students. Change any part under &ldquo;In the kit&rdquo;.</span></div>
+        <div class="pl-f"><span class="pl-lab">What students build</span><span class="pl-muted" style="font-size:13px">Every plan includes the grade&rsquo;s core projects. Add more:</span><div id="pl-addons" class="pl-f" style="gap:8px"></div></div>
+        <div class="pl-f"><span class="pl-lab">Periods a week</span><div class="pl-row" id="pl-ppw" role="group" aria-label="Periods a week"></div></div>
+        <div class="pl-f"><label class="pl-lab" for="pl-mix">Robotics &harr; Computer Science <em id="pl-mix-label"></em></label><input type="range" id="pl-mix" min="0" max="100" step="10"><span class="pl-ends"><span>All robotics</span><span>All computer science</span></span></div>
+        <div class="pl-f"><label class="pl-lab" for="pl-students">Students in this grade</label><input type="number" id="pl-students" min="1" max="5000" inputmode="numeric"></div>
+      </div>
+      <div class="pl-out">
+        <div class="pl-sum" aria-live="polite">
+          <div class="pl-kpis">
+            <div><small>Price per student</small><strong class="big" id="pl-per"></strong><span id="pl-per-sub"></span></div>
+            <div><small id="pl-class-h"></small><strong id="pl-class"></strong><span id="pl-kits"></span></div>
+            <div><small>Lessons this year</small><strong id="pl-lessons"></strong><span id="pl-periods"></span></div>
+          </div>
+          <div id="pl-lines"></div>
+        </div>
+        <div class="pl-card">
+          <h3>What each student gets</h3>
+          <div class="pl-two">
+            <div><span class="pl-k" style="color:var(--orange)">They will build</span><ul class="pl-list" id="pl-outcomes"></ul></div>
+            <div><span class="pl-k" style="color:var(--blue)">In the kit</span><ul class="pl-list" id="pl-parts"></ul><button type="button" id="pl-reset" hidden>Reset all parts to kit setting</button></div>
+          </div>
+          <p class="pl-muted" id="pl-books" style="font-size:13px"></p>
+        </div>
+        <div class="pl-two">
+          <div class="pl-card pl-track" style="--c:var(--orange)"><h3>Robotics lessons</h3><ul class="pl-list" id="pl-robo"></ul></div>
+          <div class="pl-card pl-track" style="--c:var(--teal)"><h3>Computer Science lessons</h3><ul class="pl-list" id="pl-cs"></ul></div>
+        </div>
+        <div class="pl-actions"><button type="button" class="btn yellow" id="pl-send">Book a demo with this plan</button><button type="button" class="btn line" id="pl-wa">Send on WhatsApp</button></div>
+        <p class="pl-muted" style="font-size:13px">Indicative price in Indian rupees, books and teacher training included. Your final plan and itemised quote come from us after a short call. Lessons that don&rsquo;t fit your periods are marked Extension, for clubs or next term.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="flinks" aria-label="Programme pages"><a href="/">Home</a><a href="/robotics-lab-for-schools/">Robotics lab for schools</a><a href="/computer-science-curriculum-for-schools/">Computer Science curriculum</a><a href="/ai-and-coding-for-schools/">AI and coding</a><a href="/teacher-training/">Teacher training</a><a href="/kids-hackathon/">Kids hackathon</a><a href="/build-your-programme/">Build your programme</a><a href="/blog/">Blog</a><a href="/teaching-guide.html">Teaching guide</a></nav>
+    <span><strong>ROBONERD</strong> &middot; Learn &middot; Build &middot; Innovate &middot; robonerd.in</span>
+    <span>Delivered with <a href="https://aicoach.guru" rel="noopener">AiCoach</a> &middot; <a href="https://aicoach.guru/privacy" rel="noopener">Privacy</a> &middot; <a href="https://aicoach.guru/terms" rel="noopener">Terms</a></span>
+    <span class="fine">&copy; 2026 Robonerd. Classroom visuals are illustrative.</span>
+  </div>
+</footer>
+<script src="/planner-data.js?v=20261212"></script>
+<script src="/planner.js?v=20261212"></script>
+</body>
+</html>
