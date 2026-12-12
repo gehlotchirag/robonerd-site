@@ -3,7 +3,7 @@
   var D = window.PLANNER, root = document.getElementById('planner');
   if (!D || !root) return;
 
-  var BOOK = 200, GROUP = 4, WEEKS = 30;
+  var BOOK = D.book || 200, GST = D.gst || 0.18, GROUP = 4, WEEKS = 30;
   var SHARE = [
     ['Hands-on', 'Own parts, only class tools shared'],
     ['Recommended', 'Share costly parts and tools'],
@@ -27,11 +27,11 @@
 
   function opts(g) {
     var k = D.kits[g - 1], out = k.mods.map(function (m) { return { id: m.id, name: m.name, desc: m.desc, items: m.items, kind: 'mod' }; });
-    if (g >= 7) D.electives.forEach(function (e) { out.push({ id: e.id, name: e.name, desc: 'Elective module for Grades 7–10.', p: e.p, items: [], kind: 'el' }); });
+    (D.kits[g - 1].el || []).forEach(function (e) { out.push({ id: e.id, name: e.name, desc: 'Elective module for Grades 7–10.', p: e.p, items: [], kind: 'el' }); });
     return out;
   }
   function allMods(g) { var o = {}; opts(g).forEach(function (m) { if (m.kind === 'mod') o[m.id] = true; }); return o; }
-  function tier(it) { return it.c ? 3 : (it.p >= 262.5 || it.s > 1) ? 1 : 2; } // 262.5 = Rs 150 part before markup
+  function tier(it) { return it.c ? 3 : it.k ? 1 : 2; }
   function share(it, key, comp, ov) {
     var o = ov[key];
     if (o && o !== 'auto') return o === 'class' ? S.students : +o;
@@ -55,8 +55,8 @@
     return g <= 2 ? 'combined Robotics + Computer Science book' : mix === 0 ? 'Robotics book' : mix === 100 ? 'Computer Science book' : 'Robotics and Computer Science books';
   }
   function perStudent(g, comp, on, ov, mix) {
-    var kit = mix === 100 ? 0 : kitPrice(g, comp, on, ov);
-    return { kit: kit, books: books(g, mix) * BOOK, total: up10(kit + books(g, mix) * BOOK) };
+    var kit = mix === 100 ? 0 : kitPrice(g, comp, on, ov), del = mix === 100 ? 0 : D.kits[g - 1].deliv, gst = (kit + del) * GST, bk = books(g, mix) * BOOK;
+    return { kit: kit, del: del, gst: gst, books: bk, total: up10(kit + del + gst + bk) };
   }
   function fit(list, budget) { var u = 0; return list.map(function (l) { var ok = u + l[1] <= budget; if (ok) u += l[1]; return { t: l[0], p: l[1], ok: ok }; }); }
 
@@ -86,7 +86,7 @@
 
     var os = opts(g);
     $('#pl-addons').innerHTML = os.length ? os.map(function (m) {
-      var on = !!S.on[m.id], v = up10(modPrice(g, m));
+      var on = !!S.on[m.id], v = up10(modPrice(g, m) * (1 + GST));
       return '<label class="pl-addon' + (on ? ' on' : '') + '"><input type="checkbox" data-addon="' + m.id + '"' + (on ? ' checked' : '') + '><span><span class="pl-addon-h"><b>' +
         esc(m.kind === 'el' ? 'Elective: ' + m.name : m.name) + '</b><em>' + (cs ? '' : v ? '+' + inr(v) + '/student' : 'Included') + '</em></span><span>' + esc(m.desc) + '</span></span></label>';
     }).join('') : '<p class="pl-muted">No extra projects for this grade yet. Drones, camera vision and robot arms start from Grade 7.</p>';
@@ -110,7 +110,9 @@
     $('#pl-periods').textContent = budget + ' periods · about ' + WEEKS + ' weeks';
     $('#pl-lines').innerHTML =
       '<div><span>Kit and project parts</span><b>' + (cs ? '—' : inr(pr.kit)) + '</b></div>' +
-      '<div><span>Books (' + books(g, S.mix) + ' × ' + inr(BOOK) + ')</span><b>' + inr(pr.books) + '</b></div>' +
+      '<div><span>Packing and delivery</span><b>' + (cs ? '—' : inr(pr.del)) + '</b></div>' +
+      '<div><span>GST 18% on kit and delivery</span><b>' + (cs ? '—' : inr(pr.gst)) + '</b></div>' +
+      '<div><span>Books (' + books(g, S.mix) + ' × ' + inr(BOOK) + ', no GST)</span><b>' + inr(pr.books) + '</b></div>' +
       '<div><span>Teacher training</span><b>Included</b></div>';
 
     var chosen = os.filter(function (m) { return S.on[m.id]; });
