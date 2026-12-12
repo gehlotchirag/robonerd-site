@@ -14,6 +14,22 @@
 <meta property="og:url" content="https://robonerd.in/">
 <meta property="og:image" content="https://robonerd.in/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Robonerd: a generation ready to create">
+<meta name="twitter:description" content="Robotics, coding and AI for schools, Grades 1-10. Curriculum, kits, teacher training and a kids hackathon.">
+<meta name="twitter:image" content="https://robonerd.in/og.png">
+<!-- Meta Pixel: loads only on the live domain so local testing does not fire -->
+<script>
+if (/^(www\.)?robonerd\.in$/.test(location.hostname)) {
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1656538272642995');
+fbq('track', 'PageView');
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1656538272642995&amp;ev=PageView&amp;noscript=1"></noscript>
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -338,6 +354,41 @@ footer .fine{flex-basis:100%;font-size:13px}
   .component p{font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* leads agent */
+.bar nav .nav-demo{white-space:nowrap;flex:none}
+@media (max-width:1180px){.bar nav{gap:18px}.bar nav a.hide-t{display:none}}
+.contact .lead-alt{font-size:16px;margin-top:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.leadf{grid-column:1/-1;position:relative;z-index:1;background:#fff;color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 24px 50px -30px rgba(0,0,0,.5)}
+.leadf h3{font-size:clamp(26px,3vw,32px);font-weight:800;margin-bottom:6px}
+.contact .leadf p{color:var(--muted);font-size:15px;margin:0}
+.contact .leadf .lf-intro{margin-bottom:18px}
+.lf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.lf-f{min-width:0;margin:0;padding:0;border:0}
+.lf-wide{grid-column:1/-1}
+.lf-f>label,.lf-f legend{display:block;padding:0;margin-bottom:6px;font:700 15px var(--head);color:var(--navy)}
+.lf-f .req{color:#C0392B}
+.lf-opt{font-weight:600;color:var(--muted)}
+.lf-f input[type=text],.lf-f input[type=tel],.lf-f input[type=email],.lf-f select,.lf-f textarea{width:100%;min-height:50px;border:2px solid var(--line);border-radius:12px;padding:11px 14px;font:400 16px 'Open Sans',system-ui,sans-serif;color:var(--ink);background:#fff}
+.lf-f textarea{resize:vertical;min-height:90px}
+.lf-f input:focus,.lf-f select:focus,.lf-f textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px var(--sky)}
+.lf-f [aria-invalid="true"]{border-color:#C0392B;background:#FFF7F6}
+.lf-checks{display:flex;flex-wrap:wrap;gap:8px}
+.lf-checks label{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 14px;border:2px solid var(--line);border-radius:12px;font:600 15px var(--head);color:var(--navy);cursor:pointer;background:#fff}
+.lf-checks label:has(input:checked){border-color:var(--blue);background:var(--sky)}
+.lf-checks input{width:18px;height:18px;margin:0;accent-color:var(--blue)}
+.contact .leadf .lf-hint{font-size:13.5px;margin-top:4px}
+.contact .leadf .lf-err{color:#B3261E;font-size:14px;font-weight:600;margin-top:5px}
+.lf-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.contact .leadf .lf-status{margin-top:12px;font-weight:600;color:var(--navy)}
+.contact .leadf .lf-status:empty{display:none}
+@media (max-width:640px){
+  .leadf{padding:22px 16px;border-radius:18px}
+  .lf-grid{grid-template-columns:1fr}
+  .lf-actions .btn{flex:1 1 100%}
+  .bar nav .nav-demo{max-width:none}
+}
 </style>
 </head>
 <body>
@@ -350,11 +401,13 @@ footer .fine{flex-basis:100%;font-size:13px}
     </a>
     <nav aria-label="Main">
       <a href="#curriculum">Curriculum</a>
+      <a href="#how-it-works" class="hide-m">How it works</a>
       <a href="#pricing" class="hide-m">Pricing</a>
       <a href="#teachers" class="hide-m">Teacher training</a>
-      <a href="#hackathon" class="hide-m">Hackathon</a>
+      <a href="#nep" class="hide-m hide-t">NEP 2020</a>
+      <a href="#hackathon" class="hide-m hide-t">Hackathon</a>
       <a href="#faq" class="hide-m">FAQ</a>
-      <a href="#contact" class="btn small yellow">Plan for your school</a>
+      <a href="#contact" class="btn small yellow nav-demo">Book a demo</a>
     </nav>
   </div>
 </header>
@@ -566,12 +619,100 @@ footer .fine{flex-basis:100%;font-size:13px}
       <div style="position:relative;z-index:1">
         <h2>Let&rsquo;s plan Robonerd <span>for your school.</span></h2>
         <p>Tell us your grades and roughly how many students. We will share a plan and an itemised quote, and can arrange a demo session.</p>
+        <p class="lead-alt">Fill in the short form below, or reach us directly.</p>
       </div>
       <div class="cbox">
         <a href="mailto:chirag@robonerd.in?subject=Robonerd%20for%20our%20school&body=School%20name%3A%0AGrades%3A%0AApprox.%20students%3A%0ACity%3A%0A"><svg viewBox="0 0 30 30"><rect x="3" y="6" width="24" height="18" rx="3"/><path d="m4 9 11 8 11-8"/></svg><span><small>Email us</small>chirag@robonerd.in</span></a>
         <a href="tel:+919820272106"><svg viewBox="0 0 30 30"><path d="M8 4h4l2 6-3 2a14 14 0 0 0 7 7l2-3 6 2v4a3 3 0 0 1-3 3A20 20 0 0 1 5 7a3 3 0 0 1 3-3Z"/></svg><span><small>Call us</small>+91 982 027 2106</span></a>
         <a href="https://wa.me/919820272106?text=Hi%20Robonerd%2C%20we%20would%20like%20to%20know%20more%20for%20our%20school." rel="noopener"><svg viewBox="0 0 30 30"><path d="M5 25l1.500-5A11 11 0 1 1 11 23.500L5 25Z"/><path d="M11 12c0 4 3 7 7 7l1.500-2-3-1.500-1 1c-1.500-.5-2.500-1.500-3-3l1-1L11.500 10 11 12Z"/></svg><span><small>WhatsApp</small>Chat with us</span></a>
       </div>
+      <form class="leadf" id="lead-form" novalidate aria-labelledby="lf-title">
+        <h3 id="lf-title">Book a demo or ask for a quote</h3>
+        <p class="lf-intro">Fields marked <span aria-hidden="true">*</span><span class="sr">with an asterisk</span> are required. Your details go straight into a WhatsApp message or email that you send yourself; this page does not store them.</p>
+        <div class="lf-grid">
+          <div class="lf-f">
+            <label for="lf-name">Your name <span class="req" aria-hidden="true">*</span></label>
+            <input id="lf-name" name="name" type="text" autocomplete="name" required aria-describedby="lf-name-err">
+            <p class="lf-err" id="lf-name-err" hidden></p>
+          </div>
+          <div class="lf-f">
+            <label for="lf-role">Your role <span class="req" aria-hidden="true">*</span></label>
+            <select id="lf-role" name="role" required aria-describedby="lf-role-err">
+              <option value="">Choose your role</option>
+              <option>Principal</option>
+              <option>Teacher</option>
+              <option>Trustee or management</option>
+              <option>Parent</option>
+              <option>Other</option>
+            </select>
+            <p class="lf-err" id="lf-role-err" hidden></p>
+          </div>
+          <div class="lf-f">
+            <label for="lf-school">School name <span class="req" aria-hidden="true">*</span></label>
+            <input id="lf-school" name="school" type="text" autocomplete="organization" required aria-describedby="lf-school-err">
+            <p class="lf-err" id="lf-school-err" hidden></p>
+          </div>
+          <div class="lf-f">
+            <label for="lf-city">City <span class="req" aria-hidden="true">*</span></label>
+            <input id="lf-city" name="city" type="text" autocomplete="address-level2" required aria-describedby="lf-city-err">
+            <p class="lf-err" id="lf-city-err" hidden></p>
+          </div>
+          <div class="lf-f">
+            <label for="lf-board">Board</label>
+            <select id="lf-board" name="board">
+              <option value="">Choose a board</option>
+              <option>CBSE</option>
+              <option>ICSE</option>
+              <option>State board</option>
+              <option>IB/Cambridge</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="lf-f">
+            <label for="lf-students">Approx. number of students</label>
+            <input id="lf-students" name="students" type="text" inputmode="numeric" autocomplete="off" placeholder="e.g. 400" aria-describedby="lf-students-err">
+            <p class="lf-err" id="lf-students-err" hidden></p>
+          </div>
+          <fieldset class="lf-f lf-wide">
+            <legend>Grades of interest</legend>
+            <div class="lf-checks">
+              <label><input type="checkbox" name="grades" value="1-2"> Grades 1&ndash;2</label>
+              <label><input type="checkbox" name="grades" value="3-4"> Grades 3&ndash;4</label>
+              <label><input type="checkbox" name="grades" value="5"> Grade 5</label>
+              <label><input type="checkbox" name="grades" value="6-7"> Grades 6&ndash;7</label>
+              <label><input type="checkbox" name="grades" value="8-10"> Grades 8&ndash;10</label>
+            </div>
+          </fieldset>
+          <div class="lf-f">
+            <label for="lf-phone">Mobile number <span class="req" aria-hidden="true">*</span></label>
+            <input id="lf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="98765 43210" required aria-describedby="lf-phone-hint lf-phone-err">
+            <p class="lf-hint" id="lf-phone-hint">Indian mobile, 10 digits.</p>
+            <p class="lf-err" id="lf-phone-err" hidden></p>
+          </div>
+          <div class="lf-f">
+            <label for="lf-email">Email <span class="lf-opt">(optional)</span></label>
+            <input id="lf-email" name="email" type="email" autocomplete="email" aria-describedby="lf-email-err">
+            <p class="lf-err" id="lf-email-err" hidden></p>
+          </div>
+          <fieldset class="lf-f lf-wide">
+            <legend>What would you like?</legend>
+            <div class="lf-checks">
+              <label><input type="radio" name="pref" value="Demo visit at the school" checked> Demo visit</label>
+              <label><input type="radio" name="pref" value="Online call"> Online call</label>
+              <label><input type="radio" name="pref" value="Quote only"> Quote only</label>
+            </div>
+          </fieldset>
+          <div class="lf-f lf-wide">
+            <label for="lf-msg">Message <span class="lf-opt">(optional)</span></label>
+            <textarea id="lf-msg" name="message" rows="3"></textarea>
+          </div>
+        </div>
+        <div class="lf-actions">
+          <button type="submit" class="btn yellow" data-via="whatsapp">Send on WhatsApp</button>
+          <button type="submit" class="btn line" data-via="email">Send by email</button>
+        </div>
+        <p class="lf-status" id="lf-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -650,6 +791,140 @@ window.addEventListener('hashchange', openLinkedLesson);
 openLinkedLesson();
 const total = D.robo.concat(D.cs).reduce((a, g) => a + g.l.length, 0);
 if (total) $('#n-proj').textContent = (Math.floor(total / 10) * 10) + '+';
+</script>
+<script>
+/* leads agent: demo form, UTM capture and Meta Pixel events. Nothing is stored or sent to a server. */
+(function () {
+  var WA_NUMBER = '919820272106';
+  var EMAIL = 'chirag@robonerd.in';
+  var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+
+  /* lead-msg:start */
+  function normalisePhone(raw) {
+    var d = String(raw || '').replace(/[\s\-().]/g, '');
+    if (/^\+91/.test(d)) d = d.slice(3);
+    else if (/^0091/.test(d)) d = d.slice(4);
+    else if (/^91\d{10}$/.test(d)) d = d.slice(2);
+    else if (/^0\d{10}$/.test(d)) d = d.slice(1);
+    return /^[6-9]\d{9}$/.test(d) ? '+91 ' + d.slice(0, 5) + ' ' + d.slice(5) : null;
+  }
+  function sourceLine(utm) {
+    if (!utm) return '';
+    var parts = UTM_KEYS.map(function (k) { return utm[k]; }).filter(Boolean);
+    return parts.length ? 'Source: ' + parts.join(' / ') : '';
+  }
+  function buildLeadMessage(d, utm) {
+    var lines = ['Hello Robonerd, I would like to plan Robonerd for our school.', ''];
+    function add(label, v) { if (v) lines.push(label + ': ' + v); }
+    add('Name', d.name);
+    add('Role', d.role);
+    add('School', d.school);
+    add('City', d.city);
+    add('Board', d.board);
+    add('Grades', d.grades && d.grades.length ? d.grades.map(function (g) { return g.indexOf('-') > -1 ? 'Grades ' + g : 'Grade ' + g; }).join(', ') : '');
+    add('Approx. students', d.students);
+    add('Mobile', d.phone);
+    add('Email', d.email);
+    add('Preferred', d.pref);
+    if (d.message) { lines.push('', 'Message:', d.message); }
+    var src = sourceLine(utm);
+    if (src) lines.push('', src);
+    return lines.join('\n');
+  }
+  function buildLinks(d, utm) {
+    var text = buildLeadMessage(d, utm);
+    return {
+      text: text,
+      whatsapp: 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text),
+      email: 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Robonerd demo request – ' + d.school + ', ' + d.city) + '&body=' + encodeURIComponent(text.replace(/\n/g, '\r\n'))
+    };
+  }
+  /* lead-msg:end */
+
+  function track(ev, params) {
+    try { if (typeof window.fbq === 'function') window.fbq('track', ev, params); } catch (e) {}
+  }
+
+  // Capture UTM parameters from the landing URL so they survive hash navigation and page changes.
+  var utm = null;
+  try {
+    var q = new URLSearchParams(location.search), found = {}, any = false;
+    UTM_KEYS.forEach(function (k) { var v = (q.get(k) || '').trim().slice(0, 100); if (v) { found[k] = v; any = true; } });
+    if (any) sessionStorage.setItem('robonerd_utm', JSON.stringify(found));
+    utm = JSON.parse(sessionStorage.getItem('robonerd_utm') || 'null');
+  } catch (e) {}
+
+  // Contact event for the existing direct email, phone and WhatsApp links.
+  document.querySelectorAll('#contact .cbox a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var h = a.getAttribute('href') || '';
+      track('Contact', { content_category: h.indexOf('mailto:') === 0 ? 'email' : h.indexOf('tel:') === 0 ? 'phone' : 'whatsapp' });
+    });
+  });
+
+  var form = document.getElementById('lead-form');
+  if (!form) return;
+  var status = document.getElementById('lf-status');
+  var via = 'whatsapp';
+  form.querySelectorAll('button[data-via]').forEach(function (b) {
+    b.addEventListener('click', function () { via = b.getAttribute('data-via'); });
+  });
+
+  function val(name) { var el = form.elements[name]; return el ? String(el.value || '').trim() : ''; }
+  function setErr(id, msg) {
+    var input = document.getElementById(id), err = document.getElementById(id + '-err');
+    if (input) { if (msg) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid'); }
+    if (err) { err.textContent = msg || ''; err.hidden = !msg; }
+    return !msg;
+  }
+  function validate() {
+    var checks = [
+      ['lf-name', val('name') ? '' : 'Please tell us your name.'],
+      ['lf-role', val('role') ? '' : 'Please choose your role.'],
+      ['lf-school', val('school') ? '' : 'Please add your school’s name.'],
+      ['lf-city', val('city') ? '' : 'Please add your city.'],
+      ['lf-students', !val('students') || /^[\d,\s\-+~]{1,12}$/.test(val('students')) ? '' : 'Please use a number, for example 400.'],
+      ['lf-phone', !val('phone') ? 'Please add a mobile number so we can reach you.' : normalisePhone(val('phone')) ? '' : 'Please enter a 10-digit Indian mobile number, for example 98765 43210.'],
+      ['lf-email', !val('email') || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email')) ? '' : 'Please check the email address, or leave it blank.']
+    ];
+    var first = null;
+    checks.forEach(function (c) { if (!setErr(c[0], c[1]) && !first) first = c[0]; });
+    return first;
+  }
+  form.addEventListener('input', function (e) {
+    if (e.target.getAttribute('aria-invalid') === 'true') setErr(e.target.id, '');
+  });
+  form.addEventListener('change', function (e) {
+    if (e.target.getAttribute('aria-invalid') === 'true') setErr(e.target.id, '');
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var channel = via; via = 'whatsapp';
+    var bad = validate();
+    if (bad) {
+      status.textContent = 'Please check the highlighted fields.';
+      document.getElementById(bad).focus();
+      return;
+    }
+    var d = {
+      name: val('name'), role: val('role'), school: val('school'), city: val('city'), board: val('board'),
+      grades: Array.prototype.slice.call(form.querySelectorAll('input[name=grades]:checked')).map(function (c) { return c.value; }),
+      students: val('students'), phone: normalisePhone(val('phone')), email: val('email'),
+      pref: (form.querySelector('input[name=pref]:checked') || {}).value || '', message: val('message')
+    };
+    var links = buildLinks(d, utm);
+    track('Lead', { content_name: 'robonerd_demo', content_category: channel });
+    if (channel === 'email') {
+      status.textContent = 'Opening your email app. Please press send there.';
+      location.href = links.email;
+    } else {
+      status.textContent = 'Opening WhatsApp. Please press send there.';
+      var w = window.open(links.whatsapp, '_blank');
+      if (w) { try { w.opener = null; } catch (err) {} } else { location.href = links.whatsapp; }
+    }
+  });
+})();
 </script>
 </body>
 </html>
